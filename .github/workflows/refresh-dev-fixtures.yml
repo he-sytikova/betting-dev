@@ -99,9 +99,9 @@ jobs:
             process.exit(0);
           }
           const waitMs = (421 * 60 + 30) * 1000 - (minute * 60 + moscow.getUTCSeconds()) * 1000;
-          const capMs = 225 * 60 * 1000; // не держим раннер дольше 3 ч 45 мин (таймаут job — 6 ч)
+          const capMs = 345 * 60 * 1000; // держим раннер до 5 ч 45 мин (таймаут job — 6 ч; прод публикует снимок ~02:40 МСК, ожидание ~262 мин)
           if (waitMs > capMs) {
-            console.log(`Wait of ${(waitMs / 60000).toFixed(0)} min exceeds the 225 min cap; leaving the flip to later triggers.`);
+            console.log(`Wait of ${(waitMs / 60000).toFixed(0)} min exceeds the 345 min cap; leaving the flip to later triggers.`);
             process.exit(0);
           }
           console.log(`Flip to ${downloaded.date} is pending; sleeping ${(waitMs / 60000).toFixed(1)} min until 07:01:30 Moscow.`);
