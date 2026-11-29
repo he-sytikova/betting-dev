@@ -108,6 +108,49 @@ class CommonTests(unittest.TestCase):
         self.assertEqual(normalize_team("Bodø/Glimt"), "bodo glimt")
         self.assertEqual(normalize_team("Rodina"), "rodina moscow")
 
+    def test_weekend_2026_11_29_aliases(self):
+        # Аудит no_line_match за 29.11.2026: варианты имён фикстур и всех
+        # четырёх БК должны сходиться к одной канонической форме. Ключи
+        # кириллицей проверяются в исходном написании БК (й/ё на входе).
+        pairs = [
+            ("Sassuolo Calcio", "Sassuolo"), ("SSC Napoli", "Napoli"),
+            ("VfL Wolfsburg", "Wolfsburg"), ("AD Ceuta", "Ceuta"),
+            ("Aalesunds FK", "Aalesund"), ("Vasteras SK", "Vasteras"),
+            ("Hammarby IF", "Hammarby"), ("Deportivo de A Coruna", "Deportivo La Coruna"),
+            ("Kristiansund BK", "Kristiansund"), ("FC Porto", "Porto"),
+            ("Basaksehir FK", "Istanbul Basaksehir"),
+            ("Atletico Paranaense", "Athletico"),
+            ("Atromitos Athens", "Atromitos"), ("Panathinaikos Athens", "Panathinaikos"),
+            ("Corum Belediyespor", "Corum FK"), ("Erzurumspor BB", "Erzurumspor FK"),
+            ("Tottenham Hotspur", "Tottenham"), ("Swansea City", "Swansea"),
+            ("Cardiff City", "Cardiff"), ("Olympique Lyonnais", "Lyon"),
+            ("Monza 1912", "Monza"), ("Udinese Calcio", "Udinese"),
+            ("Фрайбург", "Freiburg"), ("Лейпциг", "Leipzig"),
+            ("Неймеген", "NEC Nijmegen"), ("Твенте", "Twente"),
+            ("Ден Хааг", "ADO Den Haag"), ("Утрехт", "Utrecht"),
+            ("Сандерленд", "Sunderland"), ("Тоттенхэм", "Tottenham"),
+            ("Кристал Пэлас", "Crystal Palace"), ("Халл", "Hull City"),
+            ("Атромитос", "Atromitos"), ("Панатинаикос", "Panathinaikos"),
+            ("Чорум", "Чорумспор"), ("Коджаэлиспор", "Коджаелиспор"),
+            ("Эюспор", "Эюпспор"), ("Истанбул Башакшехир", "Istanbul Basaksehir"),
+            ("Вастерас", "Vasteras"), ("Хаммарбю", "Hammarby"),
+            ("Юргорден", "Djurgardens IF"), ("Хаккен", "BK Hacken"),
+            ("Эльфсборг", "IF Elfsborg"), ("Гаис Гетеборг", "GAIS"),
+            ("Сандефьорд", "Sandefjord"), ("Тромсе", "Tromso"),
+            ("Фредрикстад", "Fredrikstad FK"), ("Олесунд", "Aalesund"),
+            ("Валеренга", "Valerenga IF"), ("Зюидтироль", "Sudtirol"),
+            ("Боруссия Д", "Borussia Dortmund"), ("Ньюкасл", "Newcastle United"),
+            ("Кристиансунд", "Kristiansund"), ("Арис Салоники", "Aris"),
+            ("Интернасьонал РС", "Интернасьонал"),
+            ("РБ Брагантино Сп", "Брагантино"),
+            ("Мирассол Сп", "Mirassol"), ("Атлетико Паранаэнсе", "Athletico PR"),
+            ("Коритиба", "Coritiba Parana"), ("Фламенго РЖ", "Flamengo RJ"),
+            ("Виториа Ба", "Vitoria"), ("Сантос Сп", "Santos SP"),
+            ("Гремио Порту-Алегри", "Гремио"),
+        ]
+        for left, right in pairs:
+            self.assertEqual(normalize_team(left), normalize_team(right), f"{left!r} != {right!r}")
+
     def test_gzip_response(self):
         body = gzip.compress(b'{"events": []}')
         result = request_json("https://example.test", opener=lambda *a, **k: FakeResponse(body))
