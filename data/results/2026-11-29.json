@@ -1,6 +1,33 @@
 {
   "schema_version": 1,
   "date": "2026-11-29",
-  "generated_at_utc": "2026-11-29T07:19:34.460299Z",
-  "results": []
+  "generated_at_utc": "2026-11-29T07:26:38.081942Z",
+  "results": [
+    {
+      "event_id": "s9-99.775123607",
+      "time": "2026-11-29T05:30:00.000Z",
+      "league": "Hong Kong. Division 2",
+      "home": "GFC Friends",
+      "away": "Kowloon Cricket Club",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.775123608",
+      "time": "2026-11-29T05:30:00.000Z",
+      "league": "Hong Kong. Division 2",
+      "home": "Wanchai",
+      "away": "Yau Tsim Mong",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
