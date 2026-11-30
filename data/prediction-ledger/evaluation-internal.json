@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T12:27:37.646Z",
+  "generatedAt": "2026-11-30T15:41:21.476Z",
   "ledgerFiles": [
     "2026-11-01.jsonl",
     "2026-11-02.jsonl",
@@ -19,28 +19,34 @@
     "2026-11-20.jsonl",
     "2026-11-21.jsonl",
     "2026-11-22.jsonl",
-    "2026-11-23.jsonl"
+    "2026-11-23.jsonl",
+    "2026-11-24.jsonl",
+    "2026-11-26.jsonl",
+    "2026-11-27.jsonl",
+    "2026-11-28.jsonl",
+    "2026-11-29.jsonl",
+    "2026-11-30.jsonl"
   ],
   "dataset": "data/corners_cards_training.csv",
   "selectionPolicy": "latest capture strictly before kickoff per fixture; actuals from football-data.co.uk via the training dataset",
   "coverage": {
-    "ledgerRecords": 1558,
-    "uniquePreKickoffFixtures": 1120,
+    "ledgerRecords": 1972,
+    "uniquePreKickoffFixtures": 1533,
     "unresolvedLeague": 0,
     "unresolvedTeam": 0,
-    "noDatasetRow": 79,
-    "evaluated": 1041
+    "noDatasetRow": 131,
+    "evaluated": 1402
   },
   "models": {
     "corners-cards": {
       "markets": {
         "corners": {
           "7.5": {
-            "n": 319,
-            "logLoss": 0.52996,
-            "brier": 0.17336,
-            "meanPredicted": 0.7347,
-            "observedRate": 0.7743
+            "n": 437,
+            "logLoss": 0.53645,
+            "brier": 0.17619,
+            "meanPredicted": 0.7377,
+            "observedRate": 0.7689
           },
           "8.5": {
             "n": 180,
@@ -87,11 +93,11 @@
             "observedRate": 0.6667
           },
           "1.5": {
-            "n": 319,
-            "logLoss": 0.30482,
-            "brier": 0.08549,
-            "meanPredicted": 0.889,
-            "observedRate": 0.9028
+            "n": 437,
+            "logLoss": 0.29584,
+            "brier": 0.08239,
+            "meanPredicted": 0.8894,
+            "observedRate": 0.9062
           },
           "2.5": {
             "n": 180,
@@ -134,11 +140,11 @@
         "I1": {
           "corners": {
             "7.5": {
-              "n": 23,
-              "logLoss": 0.51203,
-              "brier": 0.16282,
-              "meanPredicted": 0.6941,
-              "observedRate": 0.8261
+              "n": 28,
+              "logLoss": 0.52209,
+              "brier": 0.16728,
+              "meanPredicted": 0.6953,
+              "observedRate": 0.8214
             },
             "8.5": {
               "n": 13,
@@ -185,11 +191,11 @@
               "observedRate": 0.6667
             },
             "1.5": {
-              "n": 23,
-              "logLoss": 0.75893,
-              "brier": 0.26406,
-              "meanPredicted": 0.8443,
-              "observedRate": 0.6522
+              "n": 28,
+              "logLoss": 0.71255,
+              "brier": 0.24545,
+              "meanPredicted": 0.8433,
+              "observedRate": 0.6786
             },
             "2.5": {
               "n": 13,
@@ -231,11 +237,11 @@
         "G1": {
           "corners": {
             "7.5": {
-              "n": 13,
-              "logLoss": 0.65231,
-              "brier": 0.22975,
-              "meanPredicted": 0.6191,
-              "observedRate": 0.6154
+              "n": 19,
+              "logLoss": 0.67134,
+              "brier": 0.23904,
+              "meanPredicted": 0.6178,
+              "observedRate": 0.5789
             },
             "8.5": {
               "n": 8,
@@ -275,11 +281,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 13,
-              "logLoss": 0.26985,
-              "brier": 0.07104,
-              "meanPredicted": 0.9448,
-              "observedRate": 0.9231
+              "n": 19,
+              "logLoss": 0.20236,
+              "brier": 0.0496,
+              "meanPredicted": 0.9451,
+              "observedRate": 0.9474
             },
             "2.5": {
               "n": 8,
@@ -321,11 +327,11 @@
         "T1": {
           "corners": {
             "7.5": {
-              "n": 19,
-              "logLoss": 0.70627,
-              "brier": 0.25478,
-              "meanPredicted": 0.6953,
-              "observedRate": 0.5789
+              "n": 23,
+              "logLoss": 0.71513,
+              "brier": 0.2591,
+              "meanPredicted": 0.6923,
+              "observedRate": 0.5652
             },
             "8.5": {
               "n": 10,
@@ -365,11 +371,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 19,
-              "logLoss": 0.10887,
-              "brier": 0.01105,
-              "meanPredicted": 0.8971,
-              "observedRate": 1
+              "n": 23,
+              "logLoss": 0.17993,
+              "brier": 0.04036,
+              "meanPredicted": 0.8961,
+              "observedRate": 0.9565
             },
             "2.5": {
               "n": 10,
@@ -411,11 +417,11 @@
         "SP2": {
           "corners": {
             "7.5": {
-              "n": 26,
-              "logLoss": 0.52653,
-              "brier": 0.17046,
-              "meanPredicted": 0.6853,
-              "observedRate": 0.8077
+              "n": 33,
+              "logLoss": 0.53928,
+              "brier": 0.17655,
+              "meanPredicted": 0.6847,
+              "observedRate": 0.7879
             },
             "8.5": {
               "n": 17,
@@ -455,10 +461,10 @@
           },
           "cards": {
             "1.5": {
-              "n": 26,
-              "logLoss": 0.0365,
-              "brier": 0.00135,
-              "meanPredicted": 0.9642,
+              "n": 33,
+              "logLoss": 0.03472,
+              "brier": 0.00123,
+              "meanPredicted": 0.9659,
               "observedRate": 1
             },
             "2.5": {
@@ -591,11 +597,11 @@
         "F1": {
           "corners": {
             "7.5": {
-              "n": 19,
-              "logLoss": 0.6587,
-              "brier": 0.23315,
-              "meanPredicted": 0.6695,
-              "observedRate": 0.6316
+              "n": 27,
+              "logLoss": 0.64459,
+              "brier": 0.22603,
+              "meanPredicted": 0.6646,
+              "observedRate": 0.6667
             },
             "8.5": {
               "n": 10,
@@ -635,11 +641,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 19,
-              "logLoss": 0.45921,
-              "brier": 0.13879,
-              "meanPredicted": 0.8524,
-              "observedRate": 0.8421
+              "n": 27,
+              "logLoss": 0.48142,
+              "brier": 0.15111,
+              "meanPredicted": 0.851,
+              "observedRate": 0.8148
             },
             "2.5": {
               "n": 10,
@@ -681,11 +687,11 @@
         "SP1": {
           "corners": {
             "7.5": {
-              "n": 19,
-              "logLoss": 0.54244,
-              "brier": 0.18078,
-              "meanPredicted": 0.7173,
-              "observedRate": 0.7368
+              "n": 26,
+              "logLoss": 0.58285,
+              "brier": 0.19935,
+              "meanPredicted": 0.7147,
+              "observedRate": 0.6923
             },
             "8.5": {
               "n": 10,
@@ -725,10 +731,10 @@
           },
           "cards": {
             "1.5": {
-              "n": 19,
-              "logLoss": 0.08626,
-              "brier": 0.00694,
-              "meanPredicted": 0.9174,
+              "n": 26,
+              "logLoss": 0.08495,
+              "brier": 0.00673,
+              "meanPredicted": 0.9186,
               "observedRate": 1
             },
             "2.5": {
@@ -771,11 +777,11 @@
         "E0": {
           "corners": {
             "7.5": {
-              "n": 21,
-              "logLoss": 0.54838,
-              "brier": 0.18112,
-              "meanPredicted": 0.7788,
-              "observedRate": 0.7619
+              "n": 26,
+              "logLoss": 0.53945,
+              "brier": 0.17724,
+              "meanPredicted": 0.7749,
+              "observedRate": 0.7692
             },
             "8.5": {
               "n": 11,
@@ -815,11 +821,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 21,
-              "logLoss": 0.33522,
-              "brier": 0.09039,
-              "meanPredicted": 0.881,
-              "observedRate": 0.9048
+              "n": 26,
+              "logLoss": 0.29093,
+              "brier": 0.07498,
+              "meanPredicted": 0.8848,
+              "observedRate": 0.9231
             },
             "2.5": {
               "n": 11,
@@ -861,11 +867,11 @@
         "P1": {
           "corners": {
             "7.5": {
-              "n": 10,
-              "logLoss": 0.46378,
-              "brier": 0.14026,
-              "meanPredicted": 0.6781,
-              "observedRate": 0.9
+              "n": 17,
+              "logLoss": 0.49231,
+              "brier": 0.15302,
+              "meanPredicted": 0.6736,
+              "observedRate": 0.8824
             },
             "8.5": {
               "n": 10,
@@ -905,10 +911,10 @@
           },
           "cards": {
             "1.5": {
-              "n": 10,
-              "logLoss": 0.08638,
-              "brier": 0.00711,
-              "meanPredicted": 0.9174,
+              "n": 17,
+              "logLoss": 0.08888,
+              "brier": 0.0075,
+              "meanPredicted": 0.9151,
               "observedRate": 1
             },
             "2.5": {
@@ -951,11 +957,11 @@
         "E2": {
           "corners": {
             "7.5": {
-              "n": 20,
-              "logLoss": 0.52544,
-              "brier": 0.1666,
-              "meanPredicted": 0.8408,
-              "observedRate": 0.8
+              "n": 34,
+              "logLoss": 0.5257,
+              "brier": 0.1683,
+              "meanPredicted": 0.8409,
+              "observedRate": 0.7941
             },
             "8.5": {
               "n": 8,
@@ -995,11 +1001,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 20,
-              "logLoss": 0.39589,
-              "brier": 0.12136,
-              "meanPredicted": 0.8659,
-              "observedRate": 0.85
+              "n": 34,
+              "logLoss": 0.3462,
+              "brier": 0.10023,
+              "meanPredicted": 0.8709,
+              "observedRate": 0.8824
             },
             "2.5": {
               "n": 8,
@@ -1041,11 +1047,11 @@
         "E3": {
           "corners": {
             "7.5": {
-              "n": 17,
-              "logLoss": 0.49616,
-              "brier": 0.15628,
+              "n": 27,
+              "logLoss": 0.48611,
+              "brier": 0.15352,
               "meanPredicted": 0.7759,
-              "observedRate": 0.8235
+              "observedRate": 0.8148
             },
             "8.5": {
               "n": 8,
@@ -1085,11 +1091,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 17,
-              "logLoss": 0.24245,
-              "brier": 0.0587,
-              "meanPredicted": 0.8712,
-              "observedRate": 0.9412
+              "n": 27,
+              "logLoss": 0.2721,
+              "brier": 0.07019,
+              "meanPredicted": 0.872,
+              "observedRate": 0.9259
             },
             "2.5": {
               "n": 8,
@@ -1131,11 +1137,11 @@
         "E1": {
           "corners": {
             "7.5": {
-              "n": 36,
-              "logLoss": 0.52873,
-              "brier": 0.17313,
-              "meanPredicted": 0.8214,
-              "observedRate": 0.7778
+              "n": 52,
+              "logLoss": 0.51016,
+              "brier": 0.16543,
+              "meanPredicted": 0.8208,
+              "observedRate": 0.7885
             },
             "8.5": {
               "n": 24,
@@ -1175,11 +1181,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 36,
-              "logLoss": 0.41606,
-              "brier": 0.12255,
-              "meanPredicted": 0.879,
-              "observedRate": 0.8611
+              "n": 52,
+              "logLoss": 0.32814,
+              "brier": 0.08955,
+              "meanPredicted": 0.8787,
+              "observedRate": 0.9038
             },
             "2.5": {
               "n": 24,
@@ -1221,11 +1227,11 @@
         "D2": {
           "corners": {
             "7.5": {
-              "n": 18,
-              "logLoss": 0.32389,
-              "brier": 0.08221,
-              "meanPredicted": 0.7721,
-              "observedRate": 0.9444
+              "n": 21,
+              "logLoss": 0.31342,
+              "brier": 0.0776,
+              "meanPredicted": 0.773,
+              "observedRate": 0.9524
             },
             "8.5": {
               "n": 9,
@@ -1265,11 +1271,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 18,
-              "logLoss": 0.21344,
-              "brier": 0.05205,
-              "meanPredicted": 0.8994,
-              "observedRate": 0.9444
+              "n": 21,
+              "logLoss": 0.30447,
+              "brier": 0.08447,
+              "meanPredicted": 0.8998,
+              "observedRate": 0.9048
             },
             "2.5": {
               "n": 9,
@@ -1311,10 +1317,10 @@
         "I2": {
           "corners": {
             "7.5": {
-              "n": 20,
-              "logLoss": 0.52965,
-              "brier": 0.17179,
-              "meanPredicted": 0.686,
+              "n": 30,
+              "logLoss": 0.53652,
+              "brier": 0.17468,
+              "meanPredicted": 0.6892,
               "observedRate": 0.8
             },
             "8.5": {
@@ -1355,11 +1361,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 20,
-              "logLoss": 0.41544,
-              "brier": 0.12645,
-              "meanPredicted": 0.8948,
-              "observedRate": 0.85
+              "n": 30,
+              "logLoss": 0.38601,
+              "brier": 0.11451,
+              "meanPredicted": 0.8941,
+              "observedRate": 0.8667
             },
             "2.5": {
               "n": 10,
@@ -1401,10 +1407,10 @@
         "D1": {
           "corners": {
             "7.5": {
-              "n": 18,
-              "logLoss": 0.56966,
-              "brier": 0.18727,
-              "meanPredicted": 0.7422,
+              "n": 27,
+              "logLoss": 0.54476,
+              "brier": 0.17802,
+              "meanPredicted": 0.7416,
               "observedRate": 0.7778
             },
             "8.5": {
@@ -1445,11 +1451,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 18,
-              "logLoss": 0.36413,
-              "brier": 0.1026,
-              "meanPredicted": 0.8638,
-              "observedRate": 0.8889
+              "n": 27,
+              "logLoss": 0.2905,
+              "brier": 0.07439,
+              "meanPredicted": 0.8647,
+              "observedRate": 0.9259
             },
             "2.5": {
               "n": 9,
@@ -1581,11 +1587,11 @@
         "SC0": {
           "corners": {
             "7.5": {
-              "n": 10,
-              "logLoss": 0.15221,
-              "brier": 0.0205,
-              "meanPredicted": 0.8592,
-              "observedRate": 1
+              "n": 17,
+              "logLoss": 0.37661,
+              "brier": 0.1075,
+              "meanPredicted": 0.8622,
+              "observedRate": 0.8824
             },
             "8.5": {
               "n": 5,
@@ -1625,11 +1631,11 @@
           },
           "cards": {
             "1.5": {
-              "n": 10,
-              "logLoss": 0.31459,
-              "brier": 0.08798,
-              "meanPredicted": 0.8729,
-              "observedRate": 0.9
+              "n": 17,
+              "logLoss": 0.45881,
+              "brier": 0.14412,
+              "meanPredicted": 0.8774,
+              "observedRate": 0.8235
             },
             "2.5": {
               "n": 5,
@@ -1673,107 +1679,107 @@
     "goals": {
       "markets": {
         "1x2": {
-          "n": 222,
-          "logLoss": 0.9435,
-          "brier": 0.55725,
-          "meanPredicted": 0.4218,
-          "observedRate": 0.4685
+          "n": 221,
+          "logLoss": 0.94417,
+          "brier": 0.55773,
+          "meanPredicted": 0.4223,
+          "observedRate": 0.4706
         },
         "dc_1X": {
-          "n": 222,
-          "logLoss": 0.53949,
-          "brier": 0.18198,
-          "meanPredicted": 0.6661,
-          "observedRate": 0.6802
+          "n": 221,
+          "logLoss": 0.53834,
+          "brier": 0.18144,
+          "meanPredicted": 0.6667,
+          "observedRate": 0.6833
         },
         "dc_12": {
-          "n": 222,
-          "logLoss": 0.50926,
-          "brier": 0.16499,
+          "n": 221,
+          "logLoss": 0.51031,
+          "brier": 0.16547,
           "meanPredicted": 0.7556,
-          "observedRate": 0.7883
+          "observedRate": 0.7873
         },
         "dc_X2": {
-          "n": 222,
-          "logLoss": 0.60848,
-          "brier": 0.21027,
-          "meanPredicted": 0.5782,
-          "observedRate": 0.5315
+          "n": 221,
+          "logLoss": 0.60958,
+          "brier": 0.2108,
+          "meanPredicted": 0.5777,
+          "observedRate": 0.5294
         },
         "goalTotals": {
           "1.5": {
-            "n": 404,
-            "logLoss": 0.55144,
-            "brier": 0.18278,
-            "meanPredicted": 0.7848,
-            "observedRate": 0.7574
+            "n": 529,
+            "logLoss": 0.53777,
+            "brier": 0.17644,
+            "meanPredicted": 0.7838,
+            "observedRate": 0.7694
           },
           "2.5": {
-            "n": 222,
-            "logLoss": 0.67861,
-            "brier": 0.24299,
-            "meanPredicted": 0.5438,
-            "observedRate": 0.527
+            "n": 221,
+            "logLoss": 0.67742,
+            "brier": 0.24241,
+            "meanPredicted": 0.5435,
+            "observedRate": 0.5294
           },
           "3.5": {
-            "n": 222,
-            "logLoss": 0.59172,
-            "brier": 0.20112,
-            "meanPredicted": 0.3252,
-            "observedRate": 0.2883
+            "n": 221,
+            "logLoss": 0.59219,
+            "brier": 0.20135,
+            "meanPredicted": 0.3249,
+            "observedRate": 0.2896
           },
           "4.5": {
-            "n": 222,
-            "logLoss": 0.44405,
-            "brier": 0.13777,
-            "meanPredicted": 0.1681,
-            "observedRate": 0.1757
+            "n": 221,
+            "logLoss": 0.44498,
+            "brier": 0.13819,
+            "meanPredicted": 0.1679,
+            "observedRate": 0.1765
           }
         },
         "homeTeamGoals": {
           "0.5": {
-            "n": 404,
-            "logLoss": 0.4974,
-            "brier": 0.16237,
-            "meanPredicted": 0.7797,
-            "observedRate": 0.7822
+            "n": 529,
+            "logLoss": 0.48476,
+            "brier": 0.15663,
+            "meanPredicted": 0.7779,
+            "observedRate": 0.794
           },
           "1.5": {
-            "n": 222,
-            "logLoss": 0.63073,
-            "brier": 0.21897,
-            "meanPredicted": 0.446,
-            "observedRate": 0.4369
+            "n": 221,
+            "logLoss": 0.6312,
+            "brier": 0.2192,
+            "meanPredicted": 0.4461,
+            "observedRate": 0.4389
           },
           "2.5": {
-            "n": 222,
-            "logLoss": 0.50161,
-            "brier": 0.16337,
-            "meanPredicted": 0.2079,
-            "observedRate": 0.2252
+            "n": 221,
+            "logLoss": 0.50305,
+            "brier": 0.16398,
+            "meanPredicted": 0.2081,
+            "observedRate": 0.2262
           }
         },
         "awayTeamGoals": {
           "0.5": {
-            "n": 404,
-            "logLoss": 0.58498,
-            "brier": 0.19972,
-            "meanPredicted": 0.7088,
-            "observedRate": 0.7005
+            "n": 529,
+            "logLoss": 0.6018,
+            "brier": 0.2059,
+            "meanPredicted": 0.7098,
+            "observedRate": 0.6862
           },
           "1.5": {
-            "n": 222,
-            "logLoss": 0.62314,
-            "brier": 0.21787,
-            "meanPredicted": 0.3767,
-            "observedRate": 0.3874
+            "n": 221,
+            "logLoss": 0.62301,
+            "brier": 0.21783,
+            "meanPredicted": 0.376,
+            "observedRate": 0.3846
           },
           "2.5": {
-            "n": 222,
-            "logLoss": 0.40621,
-            "brier": 0.12158,
-            "meanPredicted": 0.1563,
-            "observedRate": 0.1441
+            "n": 221,
+            "logLoss": 0.40671,
+            "brier": 0.12184,
+            "meanPredicted": 0.1559,
+            "observedRate": 0.1448
           }
         }
       },
@@ -1809,11 +1815,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 13,
-              "logLoss": 0.54587,
-              "brier": 0.17921,
-              "meanPredicted": 0.7734,
-              "observedRate": 0.7692
+              "n": 19,
+              "logLoss": 0.56695,
+              "brier": 0.18982,
+              "meanPredicted": 0.7592,
+              "observedRate": 0.7368
             },
             "2.5": {
               "n": 8,
@@ -1839,11 +1845,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 13,
-              "logLoss": 0.37688,
-              "brier": 0.11552,
-              "meanPredicted": 0.7762,
-              "observedRate": 0.8462
+              "n": 19,
+              "logLoss": 0.45534,
+              "brier": 0.14993,
+              "meanPredicted": 0.7546,
+              "observedRate": 0.7368
             },
             "1.5": {
               "n": 8,
@@ -1862,11 +1868,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 13,
-              "logLoss": 0.59473,
-              "brier": 0.20956,
-              "meanPredicted": 0.6558,
-              "observedRate": 0.6154
+              "n": 19,
+              "logLoss": 0.63139,
+              "brier": 0.22608,
+              "meanPredicted": 0.6737,
+              "observedRate": 0.5789
             },
             "1.5": {
               "n": 8,
@@ -1915,11 +1921,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 19,
-              "logLoss": 0.50579,
-              "brier": 0.16338,
-              "meanPredicted": 0.8051,
-              "observedRate": 0.7895
+              "n": 23,
+              "logLoss": 0.45807,
+              "brier": 0.14292,
+              "meanPredicted": 0.8035,
+              "observedRate": 0.8261
             },
             "2.5": {
               "n": 10,
@@ -1945,11 +1951,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 19,
-              "logLoss": 0.56014,
-              "brier": 0.19555,
-              "meanPredicted": 0.7911,
-              "observedRate": 0.6842
+              "n": 23,
+              "logLoss": 0.50401,
+              "brier": 0.17048,
+              "meanPredicted": 0.7916,
+              "observedRate": 0.7391
             },
             "1.5": {
               "n": 10,
@@ -1968,11 +1974,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 19,
-              "logLoss": 0.53149,
-              "brier": 0.17712,
-              "meanPredicted": 0.7096,
-              "observedRate": 0.7368
+              "n": 23,
+              "logLoss": 0.51254,
+              "brier": 0.16833,
+              "meanPredicted": 0.7064,
+              "observedRate": 0.7391
             },
             "1.5": {
               "n": 10,
@@ -2021,11 +2027,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 26,
-              "logLoss": 0.49201,
-              "brier": 0.15643,
-              "meanPredicted": 0.7507,
-              "observedRate": 0.8077
+              "n": 33,
+              "logLoss": 0.54262,
+              "brier": 0.17965,
+              "meanPredicted": 0.7482,
+              "observedRate": 0.7576
             },
             "2.5": {
               "n": 17,
@@ -2051,11 +2057,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 26,
-              "logLoss": 0.41315,
-              "brier": 0.12454,
-              "meanPredicted": 0.7707,
-              "observedRate": 0.8462
+              "n": 33,
+              "logLoss": 0.45357,
+              "brier": 0.14218,
+              "meanPredicted": 0.7622,
+              "observedRate": 0.8182
             },
             "1.5": {
               "n": 17,
@@ -2074,11 +2080,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 26,
-              "logLoss": 0.64283,
-              "brier": 0.22541,
-              "meanPredicted": 0.679,
-              "observedRate": 0.6538
+              "n": 33,
+              "logLoss": 0.69858,
+              "brier": 0.25248,
+              "meanPredicted": 0.6871,
+              "observedRate": 0.5758
             },
             "1.5": {
               "n": 17,
@@ -2127,11 +2133,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 22,
-              "logLoss": 0.43556,
-              "brier": 0.12992,
-              "meanPredicted": 0.8043,
-              "observedRate": 0.8636
+              "n": 27,
+              "logLoss": 0.43829,
+              "brier": 0.13309,
+              "meanPredicted": 0.8085,
+              "observedRate": 0.8519
             },
             "2.5": {
               "n": 12,
@@ -2157,11 +2163,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 22,
-              "logLoss": 0.42969,
-              "brier": 0.13195,
-              "meanPredicted": 0.7858,
-              "observedRate": 0.8636
+              "n": 27,
+              "logLoss": 0.41689,
+              "brier": 0.12938,
+              "meanPredicted": 0.7893,
+              "observedRate": 0.8519
             },
             "1.5": {
               "n": 12,
@@ -2180,11 +2186,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 22,
-              "logLoss": 0.59399,
-              "brier": 0.20345,
-              "meanPredicted": 0.7245,
-              "observedRate": 0.6364
+              "n": 27,
+              "logLoss": 0.65817,
+              "brier": 0.23189,
+              "meanPredicted": 0.7177,
+              "observedRate": 0.5556
             },
             "1.5": {
               "n": 12,
@@ -2339,11 +2345,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 19,
-              "logLoss": 0.54327,
-              "brier": 0.17422,
-              "meanPredicted": 0.7823,
-              "observedRate": 0.7895
+              "n": 27,
+              "logLoss": 0.50187,
+              "brier": 0.15751,
+              "meanPredicted": 0.7793,
+              "observedRate": 0.8148
             },
             "2.5": {
               "n": 10,
@@ -2369,11 +2375,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 19,
-              "logLoss": 0.59849,
-              "brier": 0.21085,
-              "meanPredicted": 0.7798,
-              "observedRate": 0.6842
+              "n": 27,
+              "logLoss": 0.51073,
+              "brier": 0.1702,
+              "meanPredicted": 0.7695,
+              "observedRate": 0.7778
             },
             "1.5": {
               "n": 10,
@@ -2392,11 +2398,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 19,
-              "logLoss": 0.43663,
-              "brier": 0.13103,
-              "meanPredicted": 0.7035,
-              "observedRate": 0.8421
+              "n": 27,
+              "logLoss": 0.45347,
+              "brier": 0.1393,
+              "meanPredicted": 0.7102,
+              "observedRate": 0.8148
             },
             "1.5": {
               "n": 10,
@@ -2445,11 +2451,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 19,
-              "logLoss": 0.56328,
-              "brier": 0.18983,
-              "meanPredicted": 0.7954,
-              "observedRate": 0.7368
+              "n": 26,
+              "logLoss": 0.47129,
+              "brier": 0.14975,
+              "meanPredicted": 0.7973,
+              "observedRate": 0.8077
             },
             "2.5": {
               "n": 10,
@@ -2475,11 +2481,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 19,
-              "logLoss": 0.57021,
-              "brier": 0.19711,
-              "meanPredicted": 0.7841,
-              "observedRate": 0.6842
+              "n": 26,
+              "logLoss": 0.50033,
+              "brier": 0.16533,
+              "meanPredicted": 0.7725,
+              "observedRate": 0.7692
             },
             "1.5": {
               "n": 10,
@@ -2498,11 +2504,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 19,
-              "logLoss": 0.52069,
-              "brier": 0.17387,
-              "meanPredicted": 0.7194,
-              "observedRate": 0.7368
+              "n": 26,
+              "logLoss": 0.45918,
+              "brier": 0.14651,
+              "meanPredicted": 0.7291,
+              "observedRate": 0.8077
             },
             "1.5": {
               "n": 10,
@@ -2551,11 +2557,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 21,
-              "logLoss": 0.54425,
-              "brier": 0.17912,
-              "meanPredicted": 0.7709,
-              "observedRate": 0.7619
+              "n": 26,
+              "logLoss": 0.49271,
+              "brier": 0.15592,
+              "meanPredicted": 0.7685,
+              "observedRate": 0.8077
             },
             "2.5": {
               "n": 11,
@@ -2581,11 +2587,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 21,
-              "logLoss": 0.40024,
-              "brier": 0.11664,
-              "meanPredicted": 0.7691,
-              "observedRate": 0.9048
+              "n": 26,
+              "logLoss": 0.42741,
+              "brier": 0.12781,
+              "meanPredicted": 0.77,
+              "observedRate": 0.8846
             },
             "1.5": {
               "n": 11,
@@ -2604,11 +2610,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 21,
-              "logLoss": 0.71553,
-              "brier": 0.25809,
-              "meanPredicted": 0.6989,
-              "observedRate": 0.5238
+              "n": 26,
+              "logLoss": 0.66346,
+              "brier": 0.23441,
+              "meanPredicted": 0.6983,
+              "observedRate": 0.5769
             },
             "1.5": {
               "n": 11,
@@ -2657,11 +2663,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 10,
-              "logLoss": 1.02344,
-              "brier": 0.38446,
-              "meanPredicted": 0.77,
-              "observedRate": 0.4
+              "n": 17,
+              "logLoss": 0.79446,
+              "brier": 0.2851,
+              "meanPredicted": 0.756,
+              "observedRate": 0.5882
             },
             "2.5": {
               "n": 10,
@@ -2687,11 +2693,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 10,
-              "logLoss": 0.46544,
-              "brier": 0.15269,
-              "meanPredicted": 0.7376,
-              "observedRate": 0.8
+              "n": 17,
+              "logLoss": 0.5288,
+              "brier": 0.17516,
+              "meanPredicted": 0.7492,
+              "observedRate": 0.7647
             },
             "1.5": {
               "n": 10,
@@ -2710,11 +2716,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 10,
-              "logLoss": 0.64603,
-              "brier": 0.23629,
-              "meanPredicted": 0.6975,
-              "observedRate": 0.5
+              "n": 17,
+              "logLoss": 0.6168,
+              "brier": 0.21825,
+              "meanPredicted": 0.6852,
+              "observedRate": 0.5882
             },
             "1.5": {
               "n": 10,
@@ -2869,11 +2875,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 20,
-              "logLoss": 0.549,
-              "brier": 0.18236,
-              "meanPredicted": 0.7818,
-              "observedRate": 0.75
+              "n": 34,
+              "logLoss": 0.53335,
+              "brier": 0.17544,
+              "meanPredicted": 0.7795,
+              "observedRate": 0.7647
             },
             "2.5": {
               "n": 8,
@@ -2899,11 +2905,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 20,
-              "logLoss": 0.63563,
-              "brier": 0.21324,
-              "meanPredicted": 0.7873,
-              "observedRate": 0.7
+              "n": 34,
+              "logLoss": 0.59441,
+              "brier": 0.19784,
+              "meanPredicted": 0.7786,
+              "observedRate": 0.7353
             },
             "1.5": {
               "n": 8,
@@ -2922,11 +2928,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 20,
-              "logLoss": 0.57693,
-              "brier": 0.19127,
-              "meanPredicted": 0.7098,
-              "observedRate": 0.8
+              "n": 34,
+              "logLoss": 0.58294,
+              "brier": 0.19751,
+              "meanPredicted": 0.7168,
+              "observedRate": 0.7353
             },
             "1.5": {
               "n": 8,
@@ -2975,11 +2981,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 17,
-              "logLoss": 0.68956,
-              "brier": 0.2442,
-              "meanPredicted": 0.7466,
-              "observedRate": 0.6471
+              "n": 27,
+              "logLoss": 0.58952,
+              "brier": 0.19842,
+              "meanPredicted": 0.75,
+              "observedRate": 0.7407
             },
             "2.5": {
               "n": 8,
@@ -3005,11 +3011,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 17,
-              "logLoss": 0.56994,
-              "brier": 0.18874,
-              "meanPredicted": 0.7612,
-              "observedRate": 0.7647
+              "n": 27,
+              "logLoss": 0.52684,
+              "brier": 0.1715,
+              "meanPredicted": 0.7522,
+              "observedRate": 0.7778
             },
             "1.5": {
               "n": 8,
@@ -3028,11 +3034,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 17,
-              "logLoss": 0.56405,
-              "brier": 0.19037,
-              "meanPredicted": 0.6898,
-              "observedRate": 0.7059
+              "n": 27,
+              "logLoss": 0.60355,
+              "brier": 0.20585,
+              "meanPredicted": 0.7018,
+              "observedRate": 0.7037
             },
             "1.5": {
               "n": 8,
@@ -3081,11 +3087,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 36,
-              "logLoss": 0.49472,
-              "brier": 0.15796,
-              "meanPredicted": 0.7774,
-              "observedRate": 0.8056
+              "n": 52,
+              "logLoss": 0.56464,
+              "brier": 0.18861,
+              "meanPredicted": 0.7798,
+              "observedRate": 0.75
             },
             "2.5": {
               "n": 24,
@@ -3111,11 +3117,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 36,
-              "logLoss": 0.44398,
-              "brier": 0.13881,
-              "meanPredicted": 0.7628,
-              "observedRate": 0.8333
+              "n": 52,
+              "logLoss": 0.46807,
+              "brier": 0.14732,
+              "meanPredicted": 0.7756,
+              "observedRate": 0.8269
             },
             "1.5": {
               "n": 24,
@@ -3134,11 +3140,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 36,
-              "logLoss": 0.64369,
-              "brier": 0.2179,
-              "meanPredicted": 0.7183,
-              "observedRate": 0.7222
+              "n": 52,
+              "logLoss": 0.68756,
+              "brier": 0.23954,
+              "meanPredicted": 0.709,
+              "observedRate": 0.6538
             },
             "1.5": {
               "n": 24,
@@ -3187,11 +3193,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 23,
-              "logLoss": 0.60272,
-              "brier": 0.20776,
-              "meanPredicted": 0.7515,
-              "observedRate": 0.6957
+              "n": 25,
+              "logLoss": 0.5779,
+              "brier": 0.19633,
+              "meanPredicted": 0.7512,
+              "observedRate": 0.72
             },
             "2.5": {
               "n": 10,
@@ -3217,11 +3223,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 23,
-              "logLoss": 0.53357,
-              "brier": 0.17949,
-              "meanPredicted": 0.7858,
-              "observedRate": 0.7391
+              "n": 25,
+              "logLoss": 0.52536,
+              "brier": 0.17552,
+              "meanPredicted": 0.7758,
+              "observedRate": 0.76
             },
             "1.5": {
               "n": 10,
@@ -3240,11 +3246,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 23,
-              "logLoss": 0.58549,
-              "brier": 0.19928,
-              "meanPredicted": 0.656,
-              "observedRate": 0.7391
+              "n": 25,
+              "logLoss": 0.63958,
+              "brier": 0.21948,
+              "meanPredicted": 0.663,
+              "observedRate": 0.72
             },
             "1.5": {
               "n": 10,
@@ -3293,11 +3299,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 18,
-              "logLoss": 0.45402,
-              "brier": 0.14054,
-              "meanPredicted": 0.8147,
-              "observedRate": 0.8333
+              "n": 21,
+              "logLoss": 0.48361,
+              "brier": 0.15381,
+              "meanPredicted": 0.814,
+              "observedRate": 0.8095
             },
             "2.5": {
               "n": 9,
@@ -3323,11 +3329,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 18,
-              "logLoss": 0.48696,
-              "brier": 0.15782,
-              "meanPredicted": 0.8163,
-              "observedRate": 0.7778
+              "n": 21,
+              "logLoss": 0.4944,
+              "brier": 0.16208,
+              "meanPredicted": 0.812,
+              "observedRate": 0.7619
             },
             "1.5": {
               "n": 9,
@@ -3346,10 +3352,10 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 18,
-              "logLoss": 0.59817,
-              "brier": 0.20832,
-              "meanPredicted": 0.7236,
+              "n": 21,
+              "logLoss": 0.58169,
+              "brier": 0.20175,
+              "meanPredicted": 0.7289,
               "observedRate": 0.6667
             },
             "1.5": {
@@ -3399,11 +3405,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 18,
-              "logLoss": 0.32564,
-              "brier": 0.09435,
-              "meanPredicted": 0.8749,
-              "observedRate": 0.8889
+              "n": 24,
+              "logLoss": 0.41444,
+              "brier": 0.13116,
+              "meanPredicted": 0.8751,
+              "observedRate": 0.8333
             },
             "2.5": {
               "n": 9,
@@ -3429,11 +3435,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 18,
-              "logLoss": 0.35557,
-              "brier": 0.10554,
-              "meanPredicted": 0.8291,
-              "observedRate": 0.8889
+              "n": 24,
+              "logLoss": 0.36464,
+              "brier": 0.11122,
+              "meanPredicted": 0.8322,
+              "observedRate": 0.875
             },
             "1.5": {
               "n": 9,
@@ -3452,11 +3458,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 18,
-              "logLoss": 0.28805,
-              "brier": 0.07403,
-              "meanPredicted": 0.7709,
-              "observedRate": 0.9444
+              "n": 24,
+              "logLoss": 0.36278,
+              "brier": 0.10627,
+              "meanPredicted": 0.7688,
+              "observedRate": 0.875
             },
             "1.5": {
               "n": 9,
@@ -3505,11 +3511,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 20,
-              "logLoss": 0.65164,
-              "brier": 0.22973,
-              "meanPredicted": 0.7431,
-              "observedRate": 0.65
+              "n": 30,
+              "logLoss": 0.5995,
+              "brier": 0.20593,
+              "meanPredicted": 0.743,
+              "observedRate": 0.7
             },
             "2.5": {
               "n": 10,
@@ -3535,11 +3541,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 20,
-              "logLoss": 0.56115,
-              "brier": 0.18658,
-              "meanPredicted": 0.7526,
-              "observedRate": 0.75
+              "n": 30,
+              "logLoss": 0.50141,
+              "brier": 0.16102,
+              "meanPredicted": 0.7515,
+              "observedRate": 0.8
             },
             "1.5": {
               "n": 10,
@@ -3558,10 +3564,10 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 20,
-              "logLoss": 0.58447,
-              "brier": 0.20053,
-              "meanPredicted": 0.6944,
+              "n": 30,
+              "logLoss": 0.58655,
+              "brier": 0.20079,
+              "meanPredicted": 0.6939,
               "observedRate": 0.7
             },
             "1.5": {
@@ -3611,11 +3617,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 18,
-              "logLoss": 0.62062,
-              "brier": 0.21138,
-              "meanPredicted": 0.8597,
-              "observedRate": 0.7222
+              "n": 27,
+              "logLoss": 0.57417,
+              "brier": 0.18225,
+              "meanPredicted": 0.8561,
+              "observedRate": 0.7778
             },
             "2.5": {
               "n": 9,
@@ -3641,11 +3647,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 18,
-              "logLoss": 0.34766,
-              "brier": 0.10861,
-              "meanPredicted": 0.8167,
-              "observedRate": 0.8333
+              "n": 27,
+              "logLoss": 0.3826,
+              "brier": 0.11941,
+              "meanPredicted": 0.8179,
+              "observedRate": 0.8148
             },
             "1.5": {
               "n": 9,
@@ -3664,11 +3670,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 18,
-              "logLoss": 0.63428,
-              "brier": 0.2257,
-              "meanPredicted": 0.7592,
-              "observedRate": 0.6667
+              "n": 27,
+              "logLoss": 0.6924,
+              "brier": 0.22521,
+              "meanPredicted": 0.7599,
+              "observedRate": 0.7037
             },
             "1.5": {
               "n": 9,
@@ -3823,11 +3829,11 @@
           },
           "goalTotals": {
             "1.5": {
-              "n": 10,
-              "logLoss": 0.45282,
-              "brier": 0.12343,
-              "meanPredicted": 0.804,
-              "observedRate": 0.9
+              "n": 17,
+              "logLoss": 0.36348,
+              "brier": 0.09125,
+              "meanPredicted": 0.7986,
+              "observedRate": 0.9412
             },
             "2.5": {
               "n": 5,
@@ -3853,11 +3859,11 @@
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 10,
-              "logLoss": 0.52545,
-              "brier": 0.18183,
-              "meanPredicted": 0.7845,
-              "observedRate": 0.7
+              "n": 17,
+              "logLoss": 0.39208,
+              "brier": 0.12198,
+              "meanPredicted": 0.7991,
+              "observedRate": 0.8235
             },
             "1.5": {
               "n": 5,
@@ -3876,11 +3882,11 @@
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 10,
-              "logLoss": 0.37845,
-              "brier": 0.10711,
-              "meanPredicted": 0.6998,
-              "observedRate": 0.9
+              "n": 17,
+              "logLoss": 0.50057,
+              "brier": 0.16112,
+              "meanPredicted": 0.6882,
+              "observedRate": 0.8235
             },
             "1.5": {
               "n": 5,
@@ -4006,107 +4012,107 @@
         },
         "USA": {
           "1x2": {
-            "n": 7,
-            "logLoss": 0.87746,
-            "brier": 0.51083,
-            "meanPredicted": 0.4243,
-            "observedRate": 0.2857
+            "n": 6,
+            "logLoss": 0.89136,
+            "brier": 0.52057,
+            "meanPredicted": 0.4442,
+            "observedRate": 0.3333
           },
           "dc_1X": {
-            "n": 7,
-            "logLoss": 0.60073,
-            "brier": 0.21076,
-            "meanPredicted": 0.6551,
-            "observedRate": 0.4286
+            "n": 6,
+            "logLoss": 0.56851,
+            "brier": 0.19584,
+            "meanPredicted": 0.673,
+            "observedRate": 0.5
           },
           "dc_12": {
-            "n": 7,
-            "logLoss": 0.44853,
-            "brier": 0.1354,
-            "meanPredicted": 0.7693,
-            "observedRate": 0.8571
+            "n": 6,
+            "logLoss": 0.47689,
+            "brier": 0.14812,
+            "meanPredicted": 0.7713,
+            "observedRate": 0.8333
           },
           "dc_X2": {
-            "n": 7,
-            "logLoss": 0.511,
-            "brier": 0.16472,
-            "meanPredicted": 0.5757,
-            "observedRate": 0.7143
+            "n": 6,
+            "logLoss": 0.53552,
+            "brier": 0.17667,
+            "meanPredicted": 0.5558,
+            "observedRate": 0.6667
           },
           "goalTotals": {
             "1.5": {
-              "n": 12,
-              "logLoss": 0.58559,
-              "brier": 0.19382,
-              "meanPredicted": 0.8368,
-              "observedRate": 0.75
+              "n": 11,
+              "logLoss": 0.62167,
+              "brier": 0.20875,
+              "meanPredicted": 0.8376,
+              "observedRate": 0.7273
             },
             "2.5": {
-              "n": 7,
-              "logLoss": 0.70257,
-              "brier": 0.25516,
-              "meanPredicted": 0.6214,
-              "observedRate": 0.4286
+              "n": 6,
+              "logLoss": 0.66273,
+              "brier": 0.23567,
+              "meanPredicted": 0.6233,
+              "observedRate": 0.5
             },
             "3.5": {
-              "n": 7,
-              "logLoss": 0.62457,
-              "brier": 0.21711,
-              "meanPredicted": 0.4011,
-              "observedRate": 0.4286
+              "n": 6,
+              "logLoss": 0.6471,
+              "brier": 0.22833,
+              "meanPredicted": 0.4035,
+              "observedRate": 0.5
             },
             "4.5": {
-              "n": 7,
-              "logLoss": 0.72185,
-              "brier": 0.26357,
-              "meanPredicted": 0.224,
-              "observedRate": 0.4286
+              "n": 6,
+              "logLoss": 0.80266,
+              "brier": 0.30007,
+              "meanPredicted": 0.2262,
+              "observedRate": 0.5
             }
           },
           "homeTeamGoals": {
             "0.5": {
-              "n": 12,
-              "logLoss": 0.7762,
-              "brier": 0.27311,
-              "meanPredicted": 0.8222,
-              "observedRate": 0.5833
+              "n": 11,
+              "logLoss": 0.71927,
+              "brier": 0.24625,
+              "meanPredicted": 0.8284,
+              "observedRate": 0.6364
             },
             "1.5": {
-              "n": 7,
-              "logLoss": 0.52572,
-              "brier": 0.1694,
-              "meanPredicted": 0.4999,
-              "observedRate": 0.4286
+              "n": 6,
+              "logLoss": 0.52541,
+              "brier": 0.16961,
+              "meanPredicted": 0.5148,
+              "observedRate": 0.5
             },
             "2.5": {
-              "n": 7,
-              "logLoss": 0.57553,
-              "brier": 0.20529,
-              "meanPredicted": 0.2517,
-              "observedRate": 0.4286
+              "n": 6,
+              "logLoss": 0.6408,
+              "brier": 0.2348,
+              "meanPredicted": 0.2657,
+              "observedRate": 0.5
             }
           },
           "awayTeamGoals": {
             "0.5": {
-              "n": 12,
-              "logLoss": 0.57289,
-              "brier": 0.19267,
-              "meanPredicted": 0.7554,
-              "observedRate": 0.75
+              "n": 11,
+              "logLoss": 0.60759,
+              "brier": 0.20743,
+              "meanPredicted": 0.749,
+              "observedRate": 0.7273
             },
             "1.5": {
-              "n": 7,
-              "logLoss": 0.66573,
-              "brier": 0.23671,
-              "meanPredicted": 0.4397,
-              "observedRate": 0.5714
+              "n": 6,
+              "logLoss": 0.66834,
+              "brier": 0.23809,
+              "meanPredicted": 0.426,
+              "observedRate": 0.5
             },
             "2.5": {
-              "n": 7,
-              "logLoss": 0.70091,
-              "brier": 0.23747,
-              "meanPredicted": 0.1937,
-              "observedRate": 0.2857
+              "n": 6,
+              "logLoss": 0.76844,
+              "brier": 0.26613,
+              "meanPredicted": 0.1833,
+              "observedRate": 0.3333
             }
           }
         }
@@ -4116,11 +4122,11 @@
       "markets": {
         "fouls": {
           "20.5": {
-            "n": 318,
-            "logLoss": 0.51146,
-            "brier": 0.17037,
-            "meanPredicted": 0.755,
-            "observedRate": 0.739
+            "n": 436,
+            "logLoss": 0.50249,
+            "brier": 0.16711,
+            "meanPredicted": 0.7512,
+            "observedRate": 0.7477
           },
           "22.5": {
             "n": 179,
@@ -4153,11 +4159,11 @@
         },
         "shots": {
           "19.5": {
-            "n": 318,
-            "logLoss": 0.31921,
-            "brier": 0.08815,
-            "meanPredicted": 0.8239,
-            "observedRate": 0.8836
+            "n": 436,
+            "logLoss": 0.31647,
+            "brier": 0.08774,
+            "meanPredicted": 0.8267,
+            "observedRate": 0.8876
           },
           "21.5": {
             "n": 179,
@@ -4190,11 +4196,11 @@
         },
         "sot": {
           "7.5": {
-            "n": 318,
-            "logLoss": 0.63912,
-            "brier": 0.22313,
-            "meanPredicted": 0.7125,
-            "observedRate": 0.6478
+            "n": 436,
+            "logLoss": 0.62032,
+            "brier": 0.21433,
+            "meanPredicted": 0.7086,
+            "observedRate": 0.6651
           },
           "8.5": {
             "n": 179,
@@ -4230,10 +4236,10 @@
         "G1": {
           "fouls": {
             "20.5": {
-              "n": 13,
-              "logLoss": 0.04734,
-              "brier": 0.00297,
-              "meanPredicted": 0.9542,
+              "n": 19,
+              "logLoss": 0.04248,
+              "brier": 0.00241,
+              "meanPredicted": 0.9588,
               "observedRate": 1
             },
             "22.5": {
@@ -4267,11 +4273,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 13,
-              "logLoss": 0.58575,
-              "brier": 0.20491,
-              "meanPredicted": 0.7622,
-              "observedRate": 0.6923
+              "n": 19,
+              "logLoss": 0.63823,
+              "brier": 0.22615,
+              "meanPredicted": 0.7386,
+              "observedRate": 0.6316
             },
             "21.5": {
               "n": 8,
@@ -4304,11 +4310,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 13,
-              "logLoss": 0.8152,
-              "brier": 0.30934,
-              "meanPredicted": 0.6753,
-              "observedRate": 0.3077
+              "n": 19,
+              "logLoss": 0.77547,
+              "brier": 0.28968,
+              "meanPredicted": 0.6509,
+              "observedRate": 0.3684
             },
             "8.5": {
               "n": 8,
@@ -4343,11 +4349,11 @@
         "T1": {
           "fouls": {
             "20.5": {
-              "n": 19,
-              "logLoss": 0.57947,
-              "brier": 0.19916,
-              "meanPredicted": 0.8376,
-              "observedRate": 0.7368
+              "n": 23,
+              "logLoss": 0.51731,
+              "brier": 0.17269,
+              "meanPredicted": 0.8324,
+              "observedRate": 0.7826
             },
             "22.5": {
               "n": 10,
@@ -4380,11 +4386,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 19,
-              "logLoss": 0.31497,
-              "brier": 0.09036,
-              "meanPredicted": 0.8641,
-              "observedRate": 0.8947
+              "n": 23,
+              "logLoss": 0.28941,
+              "brier": 0.07919,
+              "meanPredicted": 0.8611,
+              "observedRate": 0.913
             },
             "21.5": {
               "n": 10,
@@ -4417,11 +4423,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 19,
-              "logLoss": 0.48326,
-              "brier": 0.15543,
-              "meanPredicted": 0.7536,
-              "observedRate": 0.7895
+              "n": 23,
+              "logLoss": 0.47917,
+              "brier": 0.15344,
+              "meanPredicted": 0.7459,
+              "observedRate": 0.7826
             },
             "8.5": {
               "n": 10,
@@ -4456,11 +4462,11 @@
         "SP2": {
           "fouls": {
             "20.5": {
-              "n": 26,
-              "logLoss": 0.20456,
-              "brier": 0.04706,
-              "meanPredicted": 0.8901,
-              "observedRate": 0.9615
+              "n": 33,
+              "logLoss": 0.18652,
+              "brier": 0.03998,
+              "meanPredicted": 0.8896,
+              "observedRate": 0.9697
             },
             "22.5": {
               "n": 17,
@@ -4493,11 +4499,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 26,
-              "logLoss": 0.33335,
-              "brier": 0.09533,
-              "meanPredicted": 0.8099,
-              "observedRate": 0.8846
+              "n": 33,
+              "logLoss": 0.35956,
+              "brier": 0.1044,
+              "meanPredicted": 0.8081,
+              "observedRate": 0.8788
             },
             "21.5": {
               "n": 17,
@@ -4530,11 +4536,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 26,
-              "logLoss": 0.64307,
-              "brier": 0.22599,
-              "meanPredicted": 0.6934,
-              "observedRate": 0.6154
+              "n": 33,
+              "logLoss": 0.65414,
+              "brier": 0.2314,
+              "meanPredicted": 0.6902,
+              "observedRate": 0.6061
             },
             "8.5": {
               "n": 17,
@@ -4569,11 +4575,11 @@
         "I1": {
           "fouls": {
             "20.5": {
-              "n": 22,
-              "logLoss": 0.60322,
-              "brier": 0.21016,
-              "meanPredicted": 0.6124,
-              "observedRate": 0.6364
+              "n": 27,
+              "logLoss": 0.60276,
+              "brier": 0.20926,
+              "meanPredicted": 0.6007,
+              "observedRate": 0.5926
             },
             "22.5": {
               "n": 12,
@@ -4606,11 +4612,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 22,
-              "logLoss": 0.46832,
-              "brier": 0.12889,
-              "meanPredicted": 0.8847,
-              "observedRate": 0.8636
+              "n": 27,
+              "logLoss": 0.40692,
+              "brier": 0.10848,
+              "meanPredicted": 0.8827,
+              "observedRate": 0.8889
             },
             "21.5": {
               "n": 12,
@@ -4643,11 +4649,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 22,
-              "logLoss": 0.49971,
-              "brier": 0.16229,
-              "meanPredicted": 0.7759,
-              "observedRate": 0.7727
+              "n": 27,
+              "logLoss": 0.50547,
+              "brier": 0.16435,
+              "meanPredicted": 0.7714,
+              "observedRate": 0.7778
             },
             "8.5": {
               "n": 12,
@@ -4795,11 +4801,11 @@
         "F1": {
           "fouls": {
             "20.5": {
-              "n": 19,
-              "logLoss": 0.34123,
-              "brier": 0.09644,
-              "meanPredicted": 0.7573,
-              "observedRate": 0.8947
+              "n": 27,
+              "logLoss": 0.32806,
+              "brier": 0.09112,
+              "meanPredicted": 0.7604,
+              "observedRate": 0.8889
             },
             "22.5": {
               "n": 10,
@@ -4832,11 +4838,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 19,
-              "logLoss": 0.43337,
-              "brier": 0.13131,
-              "meanPredicted": 0.8133,
-              "observedRate": 0.8421
+              "n": 27,
+              "logLoss": 0.3724,
+              "brier": 0.10527,
+              "meanPredicted": 0.8088,
+              "observedRate": 0.8889
             },
             "21.5": {
               "n": 10,
@@ -4869,11 +4875,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 19,
-              "logLoss": 0.65345,
-              "brier": 0.22878,
-              "meanPredicted": 0.7184,
-              "observedRate": 0.6842
+              "n": 27,
+              "logLoss": 0.56353,
+              "brier": 0.18736,
+              "meanPredicted": 0.715,
+              "observedRate": 0.7778
             },
             "8.5": {
               "n": 10,
@@ -4908,11 +4914,11 @@
         "SP1": {
           "fouls": {
             "20.5": {
-              "n": 19,
-              "logLoss": 0.85118,
-              "brier": 0.30894,
-              "meanPredicted": 0.7706,
-              "observedRate": 0.5789
+              "n": 26,
+              "logLoss": 0.78739,
+              "brier": 0.28254,
+              "meanPredicted": 0.7641,
+              "observedRate": 0.6154
             },
             "22.5": {
               "n": 10,
@@ -4945,11 +4951,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 19,
-              "logLoss": 0.24761,
-              "brier": 0.05969,
-              "meanPredicted": 0.8486,
-              "observedRate": 0.9474
+              "n": 26,
+              "logLoss": 0.27498,
+              "brier": 0.0723,
+              "meanPredicted": 0.8516,
+              "observedRate": 0.9231
             },
             "21.5": {
               "n": 10,
@@ -4982,11 +4988,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 19,
-              "logLoss": 0.58199,
-              "brier": 0.19613,
-              "meanPredicted": 0.7488,
-              "observedRate": 0.7368
+              "n": 26,
+              "logLoss": 0.52898,
+              "brier": 0.17325,
+              "meanPredicted": 0.7498,
+              "observedRate": 0.7692
             },
             "8.5": {
               "n": 10,
@@ -5021,11 +5027,11 @@
         "E0": {
           "fouls": {
             "20.5": {
-              "n": 21,
-              "logLoss": 0.53044,
-              "brier": 0.17417,
-              "meanPredicted": 0.6889,
-              "observedRate": 0.7619
+              "n": 26,
+              "logLoss": 0.48532,
+              "brier": 0.1535,
+              "meanPredicted": 0.6997,
+              "observedRate": 0.8077
             },
             "22.5": {
               "n": 11,
@@ -5058,11 +5064,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 21,
-              "logLoss": 0.21946,
-              "brier": 0.05017,
-              "meanPredicted": 0.8541,
-              "observedRate": 0.9524
+              "n": 26,
+              "logLoss": 0.262,
+              "brier": 0.06814,
+              "meanPredicted": 0.8511,
+              "observedRate": 0.9231
             },
             "21.5": {
               "n": 11,
@@ -5095,11 +5101,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 21,
-              "logLoss": 0.64897,
-              "brier": 0.22271,
-              "meanPredicted": 0.6923,
-              "observedRate": 0.7143
+              "n": 26,
+              "logLoss": 0.59828,
+              "brier": 0.19971,
+              "meanPredicted": 0.6902,
+              "observedRate": 0.7692
             },
             "8.5": {
               "n": 11,
@@ -5134,11 +5140,11 @@
         "P1": {
           "fouls": {
             "20.5": {
-              "n": 10,
-              "logLoss": 0.49169,
-              "brier": 0.1581,
-              "meanPredicted": 0.8301,
-              "observedRate": 0.8
+              "n": 17,
+              "logLoss": 0.37523,
+              "brier": 0.11028,
+              "meanPredicted": 0.8248,
+              "observedRate": 0.8824
             },
             "22.5": {
               "n": 10,
@@ -5171,11 +5177,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 10,
-              "logLoss": 0.31265,
-              "brier": 0.08319,
-              "meanPredicted": 0.7837,
-              "observedRate": 0.9
+              "n": 17,
+              "logLoss": 0.29076,
+              "brier": 0.07139,
+              "meanPredicted": 0.7795,
+              "observedRate": 0.9412
             },
             "21.5": {
               "n": 10,
@@ -5208,11 +5214,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 10,
-              "logLoss": 0.71511,
-              "brier": 0.26147,
-              "meanPredicted": 0.6642,
-              "observedRate": 0.5
+              "n": 17,
+              "logLoss": 0.65008,
+              "brier": 0.23046,
+              "meanPredicted": 0.6558,
+              "observedRate": 0.5882
             },
             "8.5": {
               "n": 10,
@@ -5247,11 +5253,11 @@
         "E2": {
           "fouls": {
             "20.5": {
-              "n": 20,
-              "logLoss": 0.67582,
-              "brier": 0.23785,
-              "meanPredicted": 0.7282,
-              "observedRate": 0.6
+              "n": 34,
+              "logLoss": 0.57599,
+              "brier": 0.19596,
+              "meanPredicted": 0.7411,
+              "observedRate": 0.7059
             },
             "22.5": {
               "n": 8,
@@ -5284,11 +5290,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 20,
-              "logLoss": 0.31742,
-              "brier": 0.08982,
-              "meanPredicted": 0.8619,
-              "observedRate": 0.9
+              "n": 34,
+              "logLoss": 0.29451,
+              "brier": 0.08009,
+              "meanPredicted": 0.8544,
+              "observedRate": 0.9118
             },
             "21.5": {
               "n": 8,
@@ -5321,11 +5327,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 20,
-              "logLoss": 0.6477,
-              "brier": 0.22944,
-              "meanPredicted": 0.7102,
-              "observedRate": 0.6
+              "n": 34,
+              "logLoss": 0.6602,
+              "brier": 0.23525,
+              "meanPredicted": 0.6971,
+              "observedRate": 0.5882
             },
             "8.5": {
               "n": 8,
@@ -5360,11 +5366,11 @@
         "E3": {
           "fouls": {
             "20.5": {
-              "n": 17,
-              "logLoss": 0.54212,
-              "brier": 0.17981,
-              "meanPredicted": 0.7206,
-              "observedRate": 0.7059
+              "n": 27,
+              "logLoss": 0.60665,
+              "brier": 0.21022,
+              "meanPredicted": 0.7253,
+              "observedRate": 0.6296
             },
             "22.5": {
               "n": 8,
@@ -5397,11 +5403,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 17,
-              "logLoss": 0.30731,
-              "brier": 0.0783,
-              "meanPredicted": 0.7941,
-              "observedRate": 0.9412
+              "n": 27,
+              "logLoss": 0.37798,
+              "brier": 0.10905,
+              "meanPredicted": 0.7822,
+              "observedRate": 0.8889
             },
             "21.5": {
               "n": 8,
@@ -5434,11 +5440,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 17,
-              "logLoss": 0.74595,
-              "brier": 0.27434,
-              "meanPredicted": 0.6395,
-              "observedRate": 0.4706
+              "n": 27,
+              "logLoss": 0.70619,
+              "brier": 0.25555,
+              "meanPredicted": 0.6343,
+              "observedRate": 0.5185
             },
             "8.5": {
               "n": 8,
@@ -5473,11 +5479,11 @@
         "E1": {
           "fouls": {
             "20.5": {
-              "n": 36,
-              "logLoss": 0.64005,
-              "brier": 0.22353,
-              "meanPredicted": 0.6509,
-              "observedRate": 0.6111
+              "n": 52,
+              "logLoss": 0.68556,
+              "brier": 0.24502,
+              "meanPredicted": 0.6375,
+              "observedRate": 0.5962
             },
             "22.5": {
               "n": 24,
@@ -5510,11 +5516,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 36,
-              "logLoss": 0.25238,
-              "brier": 0.06233,
-              "meanPredicted": 0.8562,
-              "observedRate": 0.9444
+              "n": 52,
+              "logLoss": 0.27376,
+              "brier": 0.07232,
+              "meanPredicted": 0.8522,
+              "observedRate": 0.9231
             },
             "21.5": {
               "n": 24,
@@ -5547,11 +5553,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 36,
-              "logLoss": 0.83503,
-              "brier": 0.30949,
-              "meanPredicted": 0.7134,
-              "observedRate": 0.5
+              "n": 52,
+              "logLoss": 0.77174,
+              "brier": 0.28302,
+              "meanPredicted": 0.7069,
+              "observedRate": 0.5192
             },
             "8.5": {
               "n": 24,
@@ -5586,11 +5592,11 @@
         "D2": {
           "fouls": {
             "20.5": {
-              "n": 18,
-              "logLoss": 0.68546,
-              "brier": 0.24465,
-              "meanPredicted": 0.6633,
-              "observedRate": 0.5556
+              "n": 21,
+              "logLoss": 0.65047,
+              "brier": 0.22793,
+              "meanPredicted": 0.6606,
+              "observedRate": 0.619
             },
             "22.5": {
               "n": 9,
@@ -5623,11 +5629,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 18,
-              "logLoss": 0.26277,
-              "brier": 0.05959,
-              "meanPredicted": 0.9228,
-              "observedRate": 0.9444
+              "n": 21,
+              "logLoss": 0.23356,
+              "brier": 0.05163,
+              "meanPredicted": 0.9258,
+              "observedRate": 0.9524
             },
             "21.5": {
               "n": 9,
@@ -5660,11 +5666,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 18,
-              "logLoss": 0.5026,
-              "brier": 0.15698,
-              "meanPredicted": 0.8043,
-              "observedRate": 0.8333
+              "n": 21,
+              "logLoss": 0.63887,
+              "brier": 0.20877,
+              "meanPredicted": 0.8041,
+              "observedRate": 0.7619
             },
             "8.5": {
               "n": 9,
@@ -5699,10 +5705,10 @@
         "I2": {
           "fouls": {
             "20.5": {
-              "n": 20,
-              "logLoss": 0.52266,
-              "brier": 0.1648,
-              "meanPredicted": 0.8311,
+              "n": 30,
+              "logLoss": 0.51495,
+              "brier": 0.16296,
+              "meanPredicted": 0.8246,
               "observedRate": 0.8
             },
             "22.5": {
@@ -5736,11 +5742,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 20,
-              "logLoss": 0.21635,
-              "brier": 0.05103,
-              "meanPredicted": 0.8696,
-              "observedRate": 0.95
+              "n": 30,
+              "logLoss": 0.19582,
+              "brier": 0.04167,
+              "meanPredicted": 0.8658,
+              "observedRate": 0.9667
             },
             "21.5": {
               "n": 10,
@@ -5773,11 +5779,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 20,
-              "logLoss": 0.53432,
-              "brier": 0.17544,
-              "meanPredicted": 0.6836,
-              "observedRate": 0.75
+              "n": 30,
+              "logLoss": 0.50047,
+              "brier": 0.1591,
+              "meanPredicted": 0.6769,
+              "observedRate": 0.8
             },
             "8.5": {
               "n": 10,
@@ -5812,11 +5818,11 @@
         "D1": {
           "fouls": {
             "20.5": {
-              "n": 18,
-              "logLoss": 0.57066,
-              "brier": 0.19138,
-              "meanPredicted": 0.5889,
-              "observedRate": 0.6111
+              "n": 27,
+              "logLoss": 0.61989,
+              "brier": 0.21422,
+              "meanPredicted": 0.5916,
+              "observedRate": 0.6296
             },
             "22.5": {
               "n": 9,
@@ -5849,11 +5855,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 18,
-              "logLoss": 0.18697,
-              "brier": 0.04733,
-              "meanPredicted": 0.91,
-              "observedRate": 0.9444
+              "n": 27,
+              "logLoss": 0.15194,
+              "brier": 0.03401,
+              "meanPredicted": 0.914,
+              "observedRate": 0.963
             },
             "21.5": {
               "n": 9,
@@ -5886,11 +5892,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 18,
-              "logLoss": 0.54058,
-              "brier": 0.17373,
-              "meanPredicted": 0.8214,
-              "observedRate": 0.7778
+              "n": 27,
+              "logLoss": 0.49696,
+              "brier": 0.15475,
+              "meanPredicted": 0.8241,
+              "observedRate": 0.8148
             },
             "8.5": {
               "n": 9,
@@ -6038,11 +6044,11 @@
         "SC0": {
           "fouls": {
             "20.5": {
-              "n": 10,
-              "logLoss": 0.59116,
-              "brier": 0.20343,
-              "meanPredicted": 0.7244,
-              "observedRate": 0.7
+              "n": 17,
+              "logLoss": 0.54103,
+              "brier": 0.18446,
+              "meanPredicted": 0.7488,
+              "observedRate": 0.7059
             },
             "22.5": {
               "n": 5,
@@ -6075,11 +6081,11 @@
           },
           "shots": {
             "19.5": {
-              "n": 10,
-              "logLoss": 0.12053,
-              "brier": 0.01391,
-              "meanPredicted": 0.8871,
-              "observedRate": 1
+              "n": 17,
+              "logLoss": 0.23947,
+              "brier": 0.05925,
+              "meanPredicted": 0.8909,
+              "observedRate": 0.9412
             },
             "21.5": {
               "n": 5,
@@ -6112,11 +6118,11 @@
           },
           "sot": {
             "7.5": {
-              "n": 10,
-              "logLoss": 0.37899,
-              "brier": 0.10809,
-              "meanPredicted": 0.7579,
-              "observedRate": 0.9
+              "n": 17,
+              "logLoss": 0.46221,
+              "brier": 0.14622,
+              "meanPredicted": 0.7546,
+              "observedRate": 0.8235
             },
             "8.5": {
               "n": 5,
