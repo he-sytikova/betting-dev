@@ -1,1630 +1,860 @@
 {
- "date": "2026-12-01",
- "generatedAt": "2026-11-30T15:16:53.991876+00:00",
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-01T04:02:14.844699+00:00",
  "fixtures": [
   {
-   "eventId": "s9-99.775373441",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Brazil. Copa Sao Paulo de Futebol Youth. Women",
-   "home": "Vasco da Gama U20 (Women)",
-   "away": "Taruma U20 (Women)"
-  },
-  {
-   "eventId": "s9-99.775367528",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Honduras. Liga Nacional. Reserve League",
-   "home": "CA Independiente Siguatepeque II",
-   "away": "Platense Puerto Cortes II"
-  },
-  {
-   "eventId": "s9-99.775524208",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Honduras. Liga Nacional. Reserve League",
-   "home": "Club Deportivo Olimpia II",
-   "away": "Estrella Roja II"
-  },
-  {
-   "eventId": "s9-99.775367531",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Honduras. Liga Nacional. Reserve League",
-   "home": "Deportivo Choloma II",
-   "away": "Real C.D. Espana II"
-  },
-  {
-   "eventId": "s9-99.775375553",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Honduras. Liga Nacional. Reserve League",
-   "home": "Lobos UPNFM II",
-   "away": "Juticalpa II"
-  },
-  {
-   "eventId": "s9-99.775367534",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Honduras. Liga Nacional. Reserve League",
-   "home": "Marathon II",
-   "away": "Genesis II"
-  },
-  {
-   "eventId": "s9-99.775367537",
-   "time": "2026-11-30T21:00:00+00:00",
-   "league": "Honduras. Liga Nacional. Reserve League",
-   "home": "Olancho II",
-   "away": "Motagua II"
-  },
-  {
-   "eventId": "s9-99.775376075",
-   "time": "2026-11-30T22:00:00+00:00",
-   "league": "Brazil. Fares Lopes Cup",
-   "home": "Vila Real",
-   "away": "CEFAT"
-  },
-  {
-   "eventId": "s9-99.775062550",
-   "time": "2026-11-30T22:05:00+00:00",
-   "league": "Jamaica. National Premier League",
-   "home": "Waterhouse",
-   "away": "Molynes United"
-  },
-  {
-   "eventId": "s9-99.775365487",
-   "time": "2026-11-30T23:00:00+00:00",
-   "league": "Brazil. Campeonato Paulista. U20",
-   "home": "Sociedade Esportiva Palmeiras U20",
-   "away": "Corinthians Paulista U20"
-  },
-  {
-   "eventId": "s9-99.775371051",
-   "time": "2026-11-30T23:00:00+00:00",
-   "league": "Brazil. Copa Sao Paulo de Futebol Youth. Women",
-   "home": "Associacao Ferroviaria de Esportes U20 (Women)",
-   "away": "Centro Olimpico U20 (Women)"
-  },
-  {
-   "eventId": "s9-99.775519687",
-   "time": "2026-11-30T23:00:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "Bolivia (Women)",
-   "away": "Uruguay (Women)"
-  },
-  {
-   "eventId": "s9-99.774745055",
-   "time": "2026-11-30T23:30:00+00:00",
-   "league": "Uruguay Cup",
-   "home": "Danubio",
-   "away": "Juventud de Las Piedras"
-  },
-  {
-   "eventId": "s9-99.775367117",
-   "time": "2026-12-01T00:00:00+00:00",
-   "league": "Brazil. Copa Sao Paulo de Futebol Youth. Women",
-   "home": "Sociedade Esportiva Palmeiras U20 (Women)",
-   "away": "Clube de Regatas do Flamengo U20 (Women)"
-  },
-  {
-   "eventId": "s9-99.775368172",
-   "time": "2026-12-01T00:30:00+00:00",
-   "league": "Aruba Championship",
-   "home": "SV River Plate",
-   "away": "SV La Fama"
-  },
-  {
-   "eventId": "s9-99.775366001",
-   "time": "2026-12-01T01:00:00+00:00",
-   "league": "Jamaica. National Premier League",
-   "home": "Arnett Gardens",
-   "away": "Chapelton Maroons"
-  },
-  {
-   "eventId": "s9-99.775451138",
-   "time": "2026-12-01T04:00:00+00:00",
-   "league": "Cuba. Liga de Barrios",
-   "home": "Halcones",
-   "away": "Santa Felicia"
-  },
-  {
-   "eventId": "s9-99.775530969",
-   "time": "2026-12-01T07:00:00+00:00",
-   "league": "Ethiopia. Higher League. Women",
-   "home": "Wolaitta Dicha (Women)",
-   "away": "Lemi Kura (Women)"
-  },
-  {
-   "eventId": "s9-99.775506165",
-   "time": "2026-12-01T07:00:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "Thailand (Women)",
-   "away": "Malawi (Women)"
-  },
-  {
-   "eventId": "s9-99.775524211",
-   "time": "2026-12-01T08:30:00+00:00",
-   "league": "Bangladesh. Federation Cup",
-   "home": "Bangladesh Police",
-   "away": "Mohammedan Dhaka"
-  },
-  {
-   "eventId": "s9-99.775536594",
-   "time": "2026-12-01T08:30:00+00:00",
-   "league": "Bangladesh. Federation Cup",
-   "home": "PWD SC",
-   "away": "Dhaka Wanderers"
-  },
-  {
-   "eventId": "s9-99.775536501",
-   "time": "2026-12-01T08:30:00+00:00",
-   "league": "Thailand Championship U21",
-   "home": "Chonburi U21",
-   "away": "BG Pathum United U21"
-  },
-  {
-   "eventId": "s9-99.775536504",
-   "time": "2026-12-01T08:30:00+00:00",
-   "league": "Thailand Championship U21",
-   "home": "Khon Kaen United U21",
-   "away": "Suphanburi U21"
-  },
-  {
-   "eventId": "s9-99.774519834",
-   "time": "2026-12-01T08:30:00+00:00",
-   "league": "Vietnam. V-League. Division 2",
-   "home": "Hue",
-   "away": "PVF-CAND"
-  },
-  {
-   "eventId": "s9-99.774518560",
-   "time": "2026-12-01T08:30:00+00:00",
-   "league": "Vietnam. V-League. Division 2",
-   "home": "Long An",
-   "away": "Lam Dong"
-  },
-  {
-   "eventId": "s9-99.775536498",
-   "time": "2026-12-01T09:00:00+00:00",
-   "league": "Thailand Championship U21",
-   "home": "Bangkok United U21",
-   "away": "Prachuap U21"
-  },
-  {
-   "eventId": "s9-99.774082954",
-   "time": "2026-12-01T09:30:00+00:00",
-   "league": "Coppa Italia Primavera",
-   "home": "Lecce U20",
-   "away": "Cagliari Calcio U20"
-  },
-  {
-   "eventId": "s9-99.775530311",
-   "time": "2026-12-01T09:30:00+00:00",
-   "league": "India. Delhi. Premier League",
-   "home": "Hindustan",
-   "away": "Noida City"
-  },
-  {
-   "eventId": "s9-99.775472456",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "AFC Champions League Elite",
-   "home": "Kashiwa Reysol",
-   "away": "Hanoi Police"
-  },
-  {
-   "eventId": "s9-99.775472453",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "AFC Champions League Elite",
-   "home": "Pohang Steelers",
-   "away": "Shanghai Port"
-  },
-  {
-   "eventId": "s9-99.775472450",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "AFC Champions League Elite",
-   "home": "Vissel Kobe",
-   "away": "Newcastle Jets"
-  },
-  {
-   "eventId": "s9-99.774712985",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "Armenia. First League",
-   "home": "CSKA Yerevan II",
-   "away": "Ararat Armenia II"
-  },
-  {
-   "eventId": "s9-99.775524223",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "Azerbaijan Cup",
-   "home": "Karvan FK",
-   "away": "Zira"
-  },
-  {
-   "eventId": "s9-99.774083492",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "Coppa Italia Primavera",
-   "home": "Lazio U20",
-   "away": "Cremonese U19"
-  },
-  {
-   "eventId": "s9-99.775527553",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "Turkish Cup",
-   "home": "Gemlik Sumerbey",
-   "away": "Caykur Rizespor"
-  },
-  {
-   "eventId": "s9-99.775308980",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "Ukraine. Premier League 2",
-   "home": "Kudrivka U21",
-   "away": "Kharkiv U21"
-  },
-  {
-   "eventId": "s9-99.775308981",
-   "time": "2026-12-01T10:00:00+00:00",
-   "league": "Ukraine. Premier League 2",
-   "home": "Shakhtar Donetsk U21",
-   "away": "Bukovyna Chernivtsi U21"
-  },
-  {
-   "eventId": "s9-99.775521760",
-   "time": "2026-12-01T10:30:00+00:00",
-   "league": "India. Bangalore. Super Division",
-   "home": "MEG & Centre",
-   "away": "Bangalore Dream United"
-  },
-  {
-   "eventId": "s9-99.775165825",
-   "time": "2026-12-01T10:30:00+00:00",
-   "league": "India. I-League",
-   "home": "Real Kashmir",
-   "away": "Samaleswari"
-  },
-  {
-   "eventId": "s9-99.775530963",
-   "time": "2026-12-01T10:30:00+00:00",
-   "league": "Turkish Cup",
-   "home": "Manisa",
-   "away": "Sebat Genclikspor"
-  },
-  {
-   "eventId": "s9-99.775536601",
-   "time": "2026-12-01T10:30:00+00:00",
-   "league": "UEFA European U19 Championship. Qualification. Women",
-   "home": "Austria U19 (Women)",
-   "away": "Northern Ireland U19 (Women)"
-  },
-  {
-   "eventId": "s9-99.774712986",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Armenia. First League",
-   "home": "Olympia Yerevan",
-   "away": "Ararat Yerevan II"
-  },
-  {
-   "eventId": "s9-99.775525777",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Iraq. Premier Division League",
-   "home": "Al Ramadi",
-   "away": "Al Jaish Baghdad"
-  },
-  {
-   "eventId": "s9-99.775509629",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Iraq. Premier Division League",
-   "home": "Al-Masafi",
-   "away": "Al Hashd Al Shaabi"
-  },
-  {
-   "eventId": "s9-99.775525780",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Iraq. Premier Division League",
-   "home": "Peshmarga",
-   "away": "Amanat Baghdad"
-  },
-  {
-   "eventId": "s9-99.775475097",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Poland Cup",
-   "home": "GPTS Avia Swidnik",
-   "away": "Gornik Zabrze"
-  },
-  {
-   "eventId": "s9-99.774319354",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Portugal Championship U23",
-   "home": "Academico Viseu U23",
-   "away": "Santa Clara U23"
-  },
-  {
-   "eventId": "s9-99.774319357",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Portugal Championship U23",
-   "home": "Gil Vicente U23",
-   "away": "Torreense U23"
-  },
-  {
-   "eventId": "s9-99.774319915",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Portugal Championship U23",
-   "home": "Marítimo U23",
-   "away": "Farense U23"
-  },
-  {
-   "eventId": "s9-99.775512913",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Republic of North Macedonia. First League",
-   "home": "Skopje",
-   "away": "Shkendija Haracine"
-  },
-  {
-   "eventId": "s9-99.775534760",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "UEFA European U19 Championship. Qualification. Women",
-   "home": "France U19 (Women)",
-   "away": "Croatia U19 (Women)"
-  },
-  {
-   "eventId": "s9-99.774519831",
-   "time": "2026-12-01T11:00:00+00:00",
-   "league": "Vietnam. V-League. Division 2",
-   "home": "Hung Yen",
-   "away": "Van Hien University"
-  },
-  {
-   "eventId": "s9-99.774508510",
-   "time": "2026-12-01T11:30:00+00:00",
-   "league": "Iran. Azadegan League",
-   "home": "Ario Eslamshahr",
-   "away": "Niroye Zamini"
-  },
-  {
-   "eventId": "s9-99.774509199",
-   "time": "2026-12-01T11:30:00+00:00",
-   "league": "Iran. Azadegan League",
-   "home": "Mes Rafsanjan",
-   "away": "Fard Alborz"
-  },
-  {
-   "eventId": "s9-99.775536613",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Azerbaijan Cup",
-   "home": "Sabah Baku",
-   "away": "İmisli"
-  },
-  {
-   "eventId": "s9-99.775493659",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "England. Development League U21",
-   "home": "Sheffield Wednesday U21",
-   "away": "Barnsley U21"
-  },
-  {
-   "eventId": "s9-99.775519690",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "Serbia (Women)",
-   "away": "Hungary (Women)"
-  },
-  {
-   "eventId": "s9-99.775523680",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Indonesia. League Cup",
-   "home": "Isenmulang Kalteng",
-   "away": "RANS Nusantara"
-  },
-  {
-   "eventId": "s9-99.775536616",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Indonesia. League Cup",
-   "home": "Persijap Jepara",
-   "away": "Madura United"
-  },
-  {
-   "eventId": "s9-99.775534812",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Mashhad",
-   "away": "Beitar Haifa Jacob"
-  },
-  {
-   "eventId": "s9-99.775517074",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Kosovo. Superleague U19",
-   "home": "Malisheva U19",
-   "away": "Ballkani U19"
-  },
-  {
-   "eventId": "s9-99.775449730",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Netherlands Championship U19",
-   "home": "N.E.C. U19",
-   "away": "Sparta Rotterdam U19"
-  },
-  {
-   "eventId": "s9-99.775511163",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Republic of North Macedonia. First League",
-   "home": "Bregalnica Stip",
-   "away": "Sileks"
-  },
-  {
-   "eventId": "s9-99.774919922",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Serbia. 1st League",
-   "home": "Metalac Gornji Milanovac",
-   "away": "Vozdovac"
-  },
-  {
-   "eventId": "s9-99.775295044",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Homs Al Fidaa",
-   "away": "Damascus Al-Ahli"
-  },
-  {
-   "eventId": "s9-99.775530960",
-   "time": "2026-12-01T12:00:00+00:00",
-   "league": "Turkish Cup",
-   "home": "Balikesirspor",
-   "away": "İstanbulspor"
-  },
-  {
-   "eventId": "s9-99.775473141",
-   "time": "2026-12-01T12:15:00+00:00",
-   "league": "AFC Champions League Elite",
-   "home": "Beijing Guoan",
-   "away": "Ratchaburi"
-  },
-  {
-   "eventId": "s9-99.775473144",
-   "time": "2026-12-01T12:15:00+00:00",
-   "league": "AFC Champions League Elite",
-   "home": "Buriram United",
-   "away": "Kyoto Sanga"
-  },
-  {
-   "eventId": "s9-99.775474474",
-   "time": "2026-12-01T12:15:00+00:00",
-   "league": "AFC Champions League Elite",
-   "home": "Darul Takzim",
-   "away": "Daejeon Hana Citizen"
-  },
-  {
-   "eventId": "s9-99.775198107",
-   "time": "2026-12-01T12:20:00+00:00",
-   "league": "Saudi Arabia. Division 1",
-   "home": "Al-Bukayriyah",
-   "away": "Al-Ula"
-  },
-  {
-   "eventId": "s9-99.775219453",
-   "time": "2026-12-01T12:20:00+00:00",
-   "league": "Saudi Arabia. Division 1",
-   "home": "Al-Ta'ee",
-   "away": "Al Jabalain"
-  },
-  {
-   "eventId": "s9-99.775222388",
-   "time": "2026-12-01T12:25:00+00:00",
-   "league": "Saudi Arabia. Division 1",
-   "home": "Al Jandal",
-   "away": "Jeddah Club"
-  },
-  {
-   "eventId": "s9-99.775485942",
-   "time": "2026-12-01T12:30:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Hapoel Dir Hana",
-   "away": "Bnei Maghar"
-  },
-  {
-   "eventId": "s9-99.775485948",
-   "time": "2026-12-01T12:30:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Maccabi Ahva Shaab",
-   "away": "Tzeirei Kafr Kanna"
-  },
-  {
-   "eventId": "s9-99.775485945",
-   "time": "2026-12-01T12:30:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Shafaram",
-   "away": "Hapoel Bnei Sumei"
-  },
-  {
-   "eventId": "s9-99.775530957",
-   "time": "2026-12-01T12:30:00+00:00",
-   "league": "Turkish Cup",
-   "home": "Gaziantep",
-   "away": "Aliaga AS"
-  },
-  {
-   "eventId": "s9-99.775512262",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Algeria. Ligue 1",
-   "home": "Olympique Akbou",
-   "away": "CR Temouchent"
-  },
-  {
-   "eventId": "s9-99.775517480",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Algeria. Ligue 2",
-   "home": "RC Arba",
-   "away": "MC Saida"
-  },
-  {
-   "eventId": "s9-99.775385321",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Championship Congo DR. League 1",
-   "home": "AS Dauphins Noirs",
-   "away": "Celeste Mbandakos"
-  },
-  {
-   "eventId": "s9-99.775389006",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Championship Congo DR. League 1",
-   "home": "Etoile du Congo de Buta",
-   "away": "AC Rangers"
-  },
-  {
-   "eventId": "s9-99.775389377",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Championship Congo DR. League 1",
-   "home": "Manika",
-   "away": "Simba Kolwezi"
-  },
-  {
-   "eventId": "s9-99.774083494",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Coppa Italia Primavera",
-   "home": "Monza U20",
-   "away": "Virtus Entella U19"
-  },
-  {
-   "eventId": "s9-99.775493097",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "England. Central League Cup",
-   "home": "Preston North End II",
-   "away": "Blackpool II"
-  },
-  {
-   "eventId": "s9-99.775493094",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "England. Central League Cup",
-   "home": "Wigan Athletic II",
-   "away": "Wrexham II"
-  },
-  {
-   "eventId": "s9-99.775493653",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "England. Development League U21",
-   "home": "Charlton Athletic U21",
-   "away": "Queens Park Rangers U21"
-  },
-  {
-   "eventId": "s9-99.775493656",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "England. Development League U21",
-   "home": "Coventry City U21",
-   "away": "Bristol City U21"
-  },
-  {
-   "eventId": "s9-99.775496860",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "England. Development League U21",
-   "home": "Huddersfield Town U21",
-   "away": "Fleetwood Town U21"
-  },
-  {
-   "eventId": "s9-99.775488252",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "England. Development League U21",
-   "home": "Hull City U21",
-   "away": "Sheffield United U21"
-  },
-  {
-   "eventId": "s9-99.775521757",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Ethiopia. Higher League. Women",
-   "home": "Akaki Kality (Women)",
-   "away": "Addis Ababa Ketema (Women)"
-  },
-  {
-   "eventId": "s9-99.775165079",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "India. I-League",
-   "home": "Chanmari",
-   "away": "Mohammedan Kolkata"
-  },
-  {
-   "eventId": "s9-99.774510487",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Iran. Azadegan League",
-   "home": "Naft Gachsaran",
-   "away": "Naft Masjed Soleyman"
-  },
-  {
-   "eventId": "s9-99.774511219",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Iran. Azadegan League",
-   "home": "Pars Jonoubi Jam",
-   "away": "Kara Gostar"
-  },
-  {
-   "eventId": "s9-99.775536507",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Liberia Championship. First Division. Women",
-   "home": "Determine Girls (Women)",
-   "away": "Small Town (Women)"
-  },
-  {
-   "eventId": "s9-99.775453046",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Al Taawun Ajdabiya",
-   "away": "Al Tahaddy"
-  },
-  {
-   "eventId": "s9-99.775486002",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "Republic of the Congo. League 1",
-   "home": "Real Kondzo",
-   "away": "Etoile du Congo"
-  },
-  {
-   "eventId": "s9-99.775504378",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "UEFA European U19 Championship. Qualification. Women",
-   "home": "Iceland U19 (Women)",
-   "away": "Belgium U19 (Women)"
-  },
-  {
-   "eventId": "s9-99.775534763",
-   "time": "2026-12-01T13:00:00+00:00",
-   "league": "UEFA European U19 Championship. Qualification. Women",
-   "home": "Netherlands U19 (Women)",
-   "away": "Slovenia U19 (Women)"
-  },
-  {
-   "eventId": "s9-99.775525774",
-   "time": "2026-12-01T13:30:00+00:00",
-   "league": "India Championship. Women",
-   "home": "Hops (Women)",
-   "away": "Nita FA (Women)"
-  },
-  {
-   "eventId": "s9-99.775486014",
-   "time": "2026-12-01T13:30:00+00:00",
-   "league": "South Africa. Nedbank Cup",
-   "home": "Gomora United",
-   "away": "North West University"
-  },
-  {
-   "eventId": "s9-99.775527590",
-   "time": "2026-12-01T13:30:00+00:00",
-   "league": "South Africa. Nedbank Cup",
-   "home": "Midlands Wanderers",
-   "away": "Lerumo Lions"
-  },
-  {
-   "eventId": "s9-99.775527587",
-   "time": "2026-12-01T13:30:00+00:00",
-   "league": "South Africa. Nedbank Cup",
-   "home": "ORBIT College",
-   "away": "Cape Town City"
-  },
-  {
-   "eventId": "s9-99.775503213",
-   "time": "2026-12-01T13:45:00+00:00",
-   "league": "Saudi Arabia Championship U21",
-   "home": "Al-Ansar Medina U21",
-   "away": "Al-Riyadh U21"
-  },
-  {
-   "eventId": "s9-99.775523344",
-   "time": "2026-12-01T14:00:00+00:00",
-   "league": "Jordan Championship U20",
-   "home": "Ittihad Al-Ramtha U20",
-   "away": "Sahl Horan U20"
-  },
-  {
-   "eventId": "s9-99.775534088",
-   "time": "2026-12-01T14:00:00+00:00",
-   "league": "World Cup Qualification. Women",
-   "home": "Papua New Guinea (Women)",
-   "away": "Taiwan (Women)"
-  },
-  {
-   "eventId": "s9-99.775498628",
-   "time": "2026-12-01T14:15:00+00:00",
-   "league": "Qatar. Qatargas League",
-   "home": "Al Shamal II",
-   "away": "Umm Salal"
-  },
-  {
-   "eventId": "s9-99.775210146",
-   "time": "2026-12-01T14:20:00+00:00",
-   "league": "Kuwait. Premier League",
-   "home": "Al Tadamun",
-   "away": "Al-Arabi Kuwait"
-  },
-  {
-   "eventId": "s9-99.774083495",
-   "time": "2026-12-01T14:30:00+00:00",
-   "league": "Coppa Italia Primavera",
-   "home": "Genoa C.F.C. U20",
-   "away": "Empoli U20"
-  },
-  {
-   "eventId": "s9-99.775204216",
-   "time": "2026-12-01T14:30:00+00:00",
-   "league": "Saudi Arabia. Division 1",
-   "home": "Al Adalh",
-   "away": "Al-Raed"
-  },
-  {
-   "eventId": "s9-99.775526982",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Azerbaijan Cup",
-   "home": "Turan Tovuz",
-   "away": "Kapaz"
-  },
-  {
-   "eventId": "s9-99.773963254",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Egypt. League Cup",
-   "home": "National Bank of Egypt",
-   "away": "Smouha"
-  },
-  {
-   "eventId": "s9-99.774968497",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "South Korea (Women)",
-   "away": "Belgium (Women)"
-  },
-  {
-   "eventId": "s9-99.775167052",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Georgia Championship",
-   "home": "Iberia 1999",
-   "away": "Dinamo Batumi"
-  },
-  {
-   "eventId": "s9-99.775501148",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Hapoel Hod HaSharon",
-   "away": "Beitar Ramat Gan"
-  },
-  {
-   "eventId": "s9-99.775501135",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Hapoel Kafr Qasim Shouaa",
-   "away": "Hapoel Kiryat Ono"
-  },
-  {
-   "eventId": "s9-99.775516494",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Maccabi Ironi Netivot",
-   "away": "Ihud Tzeirey Abu Gosh"
-  },
-  {
-   "eventId": "s9-99.775513018",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Shikun Hamizrach",
-   "away": "Hapoel Bnei Ashdod"
-  },
-  {
-   "eventId": "s9-99.775519684",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Portugal Championship U23",
-   "home": "Leixoes U23",
-   "away": "Moreirense U23"
-  },
-  {
-   "eventId": "s9-99.775524214",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Portugal Championship U23",
-   "home": "Vizela U23",
-   "away": "Braga U23"
-  },
-  {
-   "eventId": "s9-99.775486005",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Republic of the Congo. League 1",
-   "home": "JST Brazzaville",
-   "away": "CSM Diables Noirs"
-  },
-  {
-   "eventId": "s9-99.775079132",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Romanian Cup",
-   "home": "Concordia Chiajna",
-   "away": "CFR Cluj"
-  },
-  {
-   "eventId": "s9-99.775079628",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Romanian Cup",
-   "home": "Petrolul Ploiesti",
-   "away": "ACS Sepsi OSK Sfantul Gheorghe"
-  },
-  {
-   "eventId": "s9-99.775530966",
-   "time": "2026-12-01T15:00:00+00:00",
-   "league": "Turkish Cup",
-   "home": "Isparta 32",
-   "away": "Alanyaspor"
-  },
-  {
-   "eventId": "s9-99.775508637",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Algeria. Ligue 1",
-   "home": "Ben Aknoun",
-   "away": "Oran"
-  },
-  {
-   "eventId": "s9-99.775088060",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Algeria. Ligue 1",
-   "home": "JS Saoura",
-   "away": "JS Kabylie"
-  },
-  {
-   "eventId": "s9-99.775535860",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Baltic Cup. Women",
-   "home": "Estonia (Women)",
-   "away": "Lithuania (Women)"
-  },
-  {
-   "eventId": "s9-99.774956985",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "Ivory Coast (Women)",
-   "away": "Senegal (Women)"
-  },
-  {
-   "eventId": "s9-99.775506614",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "Northern Ireland (Women)",
-   "away": "Greece (Women)"
-  },
-  {
-   "eventId": "s9-99.775497550",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Israel. Liga Alef. South",
-   "home": "Hapoel Azor",
-   "away": "MS Dimona"
-  },
-  {
-   "eventId": "s9-99.775536510",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "Liberia Championship. First Division. Women",
-   "home": "Shaita Angels (Women)",
-   "away": "Rover Ladies (Women)"
-  },
-  {
-   "eventId": "s9-99.775499768",
-   "time": "2026-12-01T16:00:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Slovenia (Women)",
-   "away": "Netherlands (Women)"
-  },
-  {
-   "eventId": "s9-99.775522665",
-   "time": "2026-12-01T16:30:00+00:00",
-   "league": "Qatar. Qatargas League",
-   "home": "Al-Khor",
-   "away": "Muaither"
-  },
-  {
-   "eventId": "s9-99.775289165",
-   "time": "2026-12-01T16:30:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Finland (Women)",
-   "away": "Italy (Women)"
-  },
-  {
-   "eventId": "s9-99.775503738",
-   "time": "2026-12-01T16:30:00+00:00",
-   "league": "World Cup Qualification. Women",
-   "home": "Uzbekistan (Women)",
-   "away": "Ghana (Women)"
-  },
-  {
-   "eventId": "s9-99.775210149",
-   "time": "2026-12-01T16:35:00+00:00",
-   "league": "Kuwait. Premier League",
-   "home": "Al Kuwait SC",
-   "away": "Al-Salmiya"
-  },
-  {
-   "eventId": "s9-99.775408038",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Austria. WFV. Landesliga",
-   "home": "Gerasdorf",
-   "away": "Red Star Penzing"
-  },
-  {
-   "eventId": "s9-99.775488698",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Bosnia and Herzegovina. Premier League",
-   "home": "Radnik Bijeljina",
-   "away": "Celik Zenica"
-  },
-  {
-   "eventId": "s9-99.775496845",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Cyprus. First Division",
-   "home": "AEK Larnaca",
-   "away": "AEL Limassol"
-  },
-  {
-   "eventId": "s9-99.775493662",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "England. Development League U21",
-   "home": "Cardiff City U21",
-   "away": "Colchester United U21"
-  },
-  {
-   "eventId": "s9-99.768513816",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Germany DFB Pokal",
-   "home": "Holstein",
-   "away": "1. Koln"
-  },
-  {
-   "eventId": "s9-99.768513822",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Germany DFB Pokal",
-   "home": "VfB Stuttgart",
-   "away": "Dynamo Dresden"
-  },
-  {
-   "eventId": "s9-99.775450784",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Netherlands Championship U19",
-   "home": "Ajax U19",
-   "away": "Feyenoord U19"
-  },
-  {
-   "eventId": "s9-99.775520983",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Portugal Championship U23",
-   "home": "Penafiel U23",
-   "away": "Estoril U23"
-  },
-  {
-   "eventId": "s9-99.774804258",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "Romanian Cup",
-   "home": "Progresul Spartac Bucuresti",
-   "away": "Universitatea Cluj"
-  },
-  {
-   "eventId": "s9-99.775289162",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Poland (Women)",
-   "away": "Republic of Ireland (Women)"
-  },
-  {
-   "eventId": "s9-99.775289159",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Portugal (Women)",
-   "away": "Iceland (Women)"
-  },
-  {
-   "eventId": "s9-99.775031834",
-   "time": "2026-12-01T17:00:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Ukraine (Women)",
-   "away": "England (Women)"
-  },
-  {
-   "eventId": "s9-99.775451614",
-   "time": "2026-12-01T17:30:00+00:00",
-   "league": "Netherlands Championship U19",
-   "home": "PEC Zwolle U19",
-   "away": "PSV Eindhoven U19"
-  },
-  {
-   "eventId": "s9-99.775530954",
-   "time": "2026-12-01T17:30:00+00:00",
-   "league": "Turkish Cup",
-   "home": "Karabuk Idman Yurdu",
-   "away": "Konyaspor"
-  },
-  {
-   "eventId": "s9-99.775501138",
-   "time": "2026-12-01T17:45:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Beitar Petah Tikva",
-   "away": "Maccabi Ironi Amishav PT"
-  },
-  {
-   "eventId": "s9-99.773963886",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Egypt. League Cup",
-   "home": "Pyramids",
-   "away": "Modern Sport"
-  },
-  {
-   "eventId": "s9-99.775492714",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Maccabi Bnei Abu Snan",
-   "away": "Hapoel Bne Bina"
-  },
-  {
-   "eventId": "s9-99.775501132",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Ironi Beit Dagan",
-   "away": "Beitar Kfar Saba"
-  },
-  {
-   "eventId": "s9-99.774803842",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Romanian Cup",
-   "home": "Bihor Oradea",
-   "away": "Arges Pitesti"
-  },
-  {
-   "eventId": "s9-99.775083348",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Romanian Cup",
-   "home": "Corona Brasov",
-   "away": "CS Gloria Bistrita"
-  },
-  {
-   "eventId": "s9-99.774851727",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Romanian Cup",
-   "home": "FCSB",
-   "away": "Csikszereda Miercurea Ciuc"
-  },
-  {
-   "eventId": "s9-99.775215519",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "Antequera",
-   "away": "Levante UD"
-  },
-  {
-   "eventId": "s9-99.775215523",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "Reus Reddis",
-   "away": "Racing de Santander"
-  },
-  {
-   "eventId": "s9-99.775528138",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "Swiss Cup",
-   "home": "Bruhl",
-   "away": "Aarau"
-  },
-  {
-   "eventId": "s9-99.775533585",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "UEFA European U19 Championship. Qualification. Women",
-   "home": "Germany U19 (Women)",
-   "away": "Norway U19 (Women)"
-  },
-  {
-   "eventId": "s9-99.775298529",
-   "time": "2026-12-01T18:00:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Switzerland (Women)",
-   "away": "Austria (Women)"
-  },
-  {
-   "eventId": "s9-99.775501143",
-   "time": "2026-12-01T18:15:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "MS Bnei Jaffa Ortodoxim",
-   "away": "Beitar Tel Aviv Holon"
-  },
-  {
-   "eventId": "s9-99.775518561",
-   "time": "2026-12-01T18:30:00+00:00",
-   "league": "Friendlies. National Teams. Women",
-   "home": "Morocco (Women)",
-   "away": "Venezuela (Women)"
-  },
-  {
-   "eventId": "s9-99.773254515",
-   "time": "2026-12-01T18:30:00+00:00",
-   "league": "Germany. Oberliga Hamburg",
-   "home": "TuS Dassendorf",
-   "away": "TBS Pinneberg"
-  },
-  {
-   "eventId": "s9-99.775503219",
-   "time": "2026-12-01T18:30:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Maccabi Ramat Hasharon",
-   "away": "Bnei Yehud-Monosson"
-  },
-  {
-   "eventId": "s9-99.775216339",
-   "time": "2026-12-01T18:30:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "Huesca",
-   "away": "Girona"
-  },
-  {
-   "eventId": "s9-99.775534809",
-   "time": "2026-12-01T18:45:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "AS Holon Mor",
-   "away": "Hapoel Lod"
-  },
-  {
-   "eventId": "s9-99.775507910",
-   "time": "2026-12-01T19:00:00+00:00",
+   "eventId": "s9-99.775514432",
+   "time": "2026-12-01T21:15:00+00:00",
    "league": "Bolivia. Primera Division",
-   "home": "Real Oruro",
-   "away": "ABB"
+   "home": "Real Tomayapo",
+   "away": "Guabira"
   },
   {
-   "eventId": "s9-99.775448473",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "CAF Confederation Cup",
-   "home": "CR Belouizdad",
-   "away": "AS Douanes Nouakchott"
+   "eventId": "s9-99.771859935",
+   "time": "2026-12-01T22:00:00+00:00",
+   "league": "CONCACAF Caribbean Cup",
+   "home": "Club Sando",
+   "away": "Violette"
   },
   {
-   "eventId": "s9-99.774301890",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "Denmark. Landspokal",
-   "home": "Nykobing",
-   "away": "Brondby"
+   "eventId": "s9-99.775666789",
+   "time": "2026-12-01T22:00:00+00:00",
+   "league": "CONCACAF. Women Championship",
+   "home": "Canada (Women)",
+   "away": "Mexico (Women)"
   },
   {
-   "eventId": "s9-99.774949955",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "England. League One",
-   "home": "Leyton Orient",
-   "away": "Peterborough United"
+   "eventId": "s9-99.775583179",
+   "time": "2026-12-01T22:00:00+00:00",
+   "league": "Mexico. Division 4",
+   "home": "Cordobes II",
+   "away": "Ajolotes Lerma"
   },
   {
-   "eventId": "s9-99.775495158",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "England. Premier League Cup U21",
-   "home": "Wycombe Wanderers U21",
-   "away": "Derby County U21"
+   "eventId": "s9-99.774738796",
+   "time": "2026-12-01T23:20:00+00:00",
+   "league": "Colombia. Categoria Primera A",
+   "home": "Atletico Bucaramanga",
+   "away": "Deportivo Cali"
   },
   {
-   "eventId": "s9-99.775536513",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "Premier League International Cup",
-   "home": "Manchester City U21",
-   "away": "Dinamo Zagreb U21"
+   "eventId": "s9-99.775506683",
+   "time": "2026-12-01T23:30:00+00:00",
+   "league": "Bolivia. Primera Division",
+   "home": "Club Bamin Real Potosi",
+   "away": "Universitario de Vinto"
   },
   {
-   "eventId": "s9-99.775204227",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "Albacete Balompie",
-   "away": "Las Palmas"
+   "eventId": "s9-99.775604956",
+   "time": "2026-12-01T23:30:00+00:00",
+   "league": "Copa Venezuela",
+   "home": "Deportivo Tachira",
+   "away": "Anzoategui"
   },
   {
-   "eventId": "s9-99.775211755",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "SD Ponferradina",
-   "away": "Andorra Andorra la Vella"
+   "eventId": "s9-99.775653106",
+   "time": "2026-12-02T00:00:00+00:00",
+   "league": "Brazil. Copa Sao Paulo de Futebol Youth. Women",
+   "home": "Santos U20 (Women)",
+   "away": "Botafogo U20 (Women)"
   },
   {
-   "eventId": "s9-99.775528963",
-   "time": "2026-12-01T19:00:00+00:00",
-   "league": "World Cup Qualification. Women",
-   "home": "South Africa (Women)",
-   "away": "Ecuador (Women)"
+   "eventId": "s9-99.771861922",
+   "time": "2026-12-02T00:00:00+00:00",
+   "league": "CONCACAF Caribbean Cup",
+   "home": "Portmore United",
+   "away": "Mount Pleasant Academy"
   },
   {
-   "eventId": "s9-99.775501096",
-   "time": "2026-12-01T19:15:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Wales (Women)",
-   "away": "Norway (Women)"
+   "eventId": "s9-99.775597239",
+   "time": "2026-12-02T00:00:00+00:00",
+   "league": "Mexico. Division 4",
+   "home": "Orishas Tepeji",
+   "away": "Iguala"
   },
   {
-   "eventId": "s9-99.775302033",
-   "time": "2026-12-01T19:25:00+00:00",
-   "league": "World Cup Qualification 2027. Europe. Women",
-   "home": "Scotland (Women)",
-   "away": "Sweden (Women)"
+   "eventId": "s9-99.775619328",
+   "time": "2026-12-02T01:30:00+00:00",
+   "league": "CONCACAF. Women Championship",
+   "home": "USA (Women)",
+   "away": "Jamaica (Women)"
   },
   {
-   "eventId": "s9-99.775489659",
-   "time": "2026-12-01T19:30:00+00:00",
+   "eventId": "s9-99.774758839",
+   "time": "2026-12-02T01:30:00+00:00",
+   "league": "Colombia. Categoria Primera A",
+   "home": "America de Cali",
+   "away": "Millonarios"
+  },
+  {
+   "eventId": "s9-99.774159664",
+   "time": "2026-12-02T08:00:00+00:00",
+   "league": "India. Bangalore. Super Division",
+   "home": "HAL",
+   "away": "Real Bengaluru"
+  },
+  {
+   "eventId": "s9-99.775550747",
+   "time": "2026-12-02T08:35:00+00:00",
+   "league": "Friendlies. National Teams. Women",
+   "home": "Australia (Women)",
+   "away": "Colombia (Women)"
+  },
+  {
+   "eventId": "s9-99.775550114",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "AFC Champions League Elite",
+   "home": "Jeonbuk Hyundai Motors",
+   "away": "Gamba Osaka"
+  },
+  {
+   "eventId": "s9-99.774713400",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "Armenia. First League",
+   "home": "Andranik",
+   "away": "Sardarapat II"
+  },
+  {
+   "eventId": "s9-99.774712987",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "Armenia. First League",
+   "home": "Lernayin Artsakh",
+   "away": "Mika"
+  },
+  {
+   "eventId": "s9-99.774712988",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "Armenia. First League",
+   "home": "Pyunik Academia",
+   "away": "Bentonit"
+  },
+  {
+   "eventId": "s9-99.775279537",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "South Korea. K League 2",
+   "home": "Daegu",
+   "away": "Hwaseong"
+  },
+  {
+   "eventId": "s9-99.775279534",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "South Korea. K League 2",
+   "home": "Seoul E-Land",
+   "away": "Busan IPark"
+  },
+  {
+   "eventId": "s9-99.775077231",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "Ukraine Championship U19",
+   "home": "Dynamo Kyiv U19",
+   "away": "Obolon Kyiv U19"
+  },
+  {
+   "eventId": "s9-99.775077507",
+   "time": "2026-12-02T10:00:00+00:00",
+   "league": "Ukraine Championship U19",
+   "home": "LNZ Cherkasy U19",
+   "away": "Shakhtar Donetsk U19"
+  },
+  {
+   "eventId": "s9-99.775402858",
+   "time": "2026-12-02T10:30:00+00:00",
+   "league": "Hong Kong. Premier League U22",
+   "home": "Shatin U22",
+   "away": "Lee Man U22"
+  },
+  {
+   "eventId": "s9-99.774713402",
+   "time": "2026-12-02T11:00:00+00:00",
+   "league": "Armenia. First League",
+   "home": "Noah Yerevan II",
+   "away": "Avshar Ararat"
+  },
+  {
+   "eventId": "s9-99.774713401",
+   "time": "2026-12-02T11:00:00+00:00",
+   "league": "Armenia. First League",
+   "home": "Urartu II",
+   "away": "Shirak II"
+  },
+  {
+   "eventId": "s9-99.775646213",
+   "time": "2026-12-02T11:00:00+00:00",
+   "league": "Friendlies. National Teams. Women",
+   "home": "Azerbaijan (Women)",
+   "away": "Saudi Arabia (Women)"
+  },
+  {
+   "eventId": "s9-99.775515290",
+   "time": "2026-12-02T11:00:00+00:00",
+   "league": "Poland Cup",
+   "home": "Siarka Tarnobrzeg",
+   "away": "Stal Rzeszow"
+  },
+  {
+   "eventId": "s9-99.775078402",
+   "time": "2026-12-02T11:00:00+00:00",
+   "league": "Ukraine Championship U19",
+   "home": "Rukh Lviv U19",
+   "away": "Kharkiv U19"
+  },
+  {
+   "eventId": "s9-99.774257015",
+   "time": "2026-12-02T11:00:00+00:00",
+   "league": "Ukraine. Premier League",
+   "home": "Dynamo Kyiv",
+   "away": "Levyy Bereg Kyiv"
+  },
+  {
+   "eventId": "s9-99.775563578",
+   "time": "2026-12-02T12:00:00+00:00",
+   "league": "Azerbaijan Cup",
+   "home": "Neftchi Baku",
+   "away": "Shafa Baku"
+  },
+  {
+   "eventId": "s9-99.775489650",
+   "time": "2026-12-02T12:00:00+00:00",
    "league": "Bosnia and Herzegovina. Premier League",
-   "home": "Zeljeznicar",
-   "away": "Sloga Doboj"
+   "home": "BSK Banja Luka",
+   "away": "Siroki Brijeg"
   },
   {
-   "eventId": "s9-99.775528135",
-   "time": "2026-12-01T19:30:00+00:00",
-   "league": "Swiss Cup",
-   "home": "Lausanne-Sport",
-   "away": "Grasshopper Club Zurich"
+   "eventId": "s9-99.775480913",
+   "time": "2026-12-02T12:00:00+00:00",
+   "league": "Croatian Cup",
+   "home": "NK Slavonija Požega",
+   "away": "Hajduk Split"
   },
   {
-   "eventId": "s9-99.775213224",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Chatham Town",
-   "away": "St Albans City"
+   "eventId": "s9-99.775292427",
+   "time": "2026-12-02T12:00:00+00:00",
+   "league": "Montenegro. Second League",
+   "home": "Jedinstvo Bijelo Polje",
+   "away": "Berane"
   },
   {
-   "eventId": "s9-99.775217884",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Cheshunt",
-   "away": "Dartford"
+   "eventId": "s9-99.775550111",
+   "time": "2026-12-02T12:15:00+00:00",
+   "league": "AFC Champions League Elite",
+   "home": "Port",
+   "away": "Kashima Antlers"
   },
   {
-   "eventId": "s9-99.775209276",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Leatherhead",
-   "away": "Eastbourne Borough"
+   "eventId": "s9-99.774301884",
+   "time": "2026-12-02T12:30:00+00:00",
+   "league": "Denmark. Landspokal",
+   "home": "Brabrand",
+   "away": "AGF Aarhus"
   },
   {
-   "eventId": "s9-99.775505519",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Isthmian League. 1st Division. South Central",
-   "home": "Bedfont Sports",
-   "away": "Hayes & Yeading United"
+   "eventId": "s9-99.775403026",
+   "time": "2026-12-02T12:30:00+00:00",
+   "league": "Hong Kong. Premier League U22",
+   "home": "Southern District U22",
+   "away": "Kowloon City U22"
   },
   {
-   "eventId": "s9-99.775505522",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Isthmian League. 1st Division. South Central",
-   "home": "Portchester",
-   "away": "Littlehampton Town"
+   "eventId": "s9-99.774841455",
+   "time": "2026-12-02T13:00:00+00:00",
+   "league": "Iran. Pro League",
+   "home": "Foolad Khuzestan",
+   "away": "Tractor Tabriz"
   },
   {
-   "eventId": "s9-99.774949940",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Barnsley",
-   "away": "Wycombe Wanderers"
+   "eventId": "s9-99.775545673",
+   "time": "2026-12-02T13:00:00+00:00",
+   "league": "Montenegro. First League U19",
+   "home": "Iskra Danilovgrad U19",
+   "away": "Sutjeska Niksic U19"
   },
   {
-   "eventId": "s9-99.774949952",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Blackpool",
-   "away": "Luton Town"
+   "eventId": "s9-99.774611664",
+   "time": "2026-12-02T13:00:00+00:00",
+   "league": "Zambia. Super League",
+   "home": "Zanaco",
+   "away": "Nchanga Rangers"
   },
   {
-   "eventId": "s9-99.774949937",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Bradford City",
-   "away": "Milton Keynes Dons"
+   "eventId": "s9-99.774083934",
+   "time": "2026-12-02T13:30:00+00:00",
+   "league": "Coppa Italia Primavera",
+   "home": "AlbinoLeffe U20",
+   "away": "Pro Vercelli 1892 U19"
   },
   {
-   "eventId": "s9-99.774949967",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Burton Albion",
-   "away": "Wigan Athletic"
+   "eventId": "s9-99.774083938",
+   "time": "2026-12-02T13:30:00+00:00",
+   "league": "Coppa Italia Primavera",
+   "home": "Milan U20",
+   "away": "Como U20"
   },
   {
-   "eventId": "s9-99.774949961",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Cambridge United",
-   "away": "Leicester City"
+   "eventId": "s9-99.774084402",
+   "time": "2026-12-02T13:30:00+00:00",
+   "league": "Coppa Italia Primavera",
+   "home": "Sampdoria U19",
+   "away": "Renate U19"
   },
   {
-   "eventId": "s9-99.774949946",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Huddersfield Town",
-   "away": "Stevenage"
+   "eventId": "s9-99.774032268",
+   "time": "2026-12-02T13:30:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "Pro Palazzolo",
+   "away": "Club Milano"
   },
   {
-   "eventId": "s9-99.774949958",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Mansfield Town",
-   "away": "Stockport County"
+   "eventId": "s9-99.775453789",
+   "time": "2026-12-02T13:30:00+00:00",
+   "league": "Libya. Premier League",
+   "home": "Al-Ittihad Misurata",
+   "away": "Al Bashaer Club"
   },
   {
-   "eventId": "s9-99.774949964",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Notts County",
-   "away": "Wimbledon"
+   "eventId": "s9-99.775545674",
+   "time": "2026-12-02T13:30:00+00:00",
+   "league": "Montenegro. First League U19",
+   "home": "Mladost DG U19",
+   "away": "Arsenal Tivat U19"
   },
   {
-   "eventId": "s9-99.774949934",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Oxford United",
-   "away": "Sheffield Wednesday"
+   "eventId": "s9-99.775527647",
+   "time": "2026-12-02T14:00:00+00:00",
+   "league": "Belarus. Qualification",
+   "home": "Arsenal Dzerzhinsk",
+   "away": "Slutsk"
   },
   {
-   "eventId": "s9-99.774949943",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League One",
-   "home": "Plymouth Argyle",
-   "away": "Bromley"
+   "eventId": "s9-99.774083939",
+   "time": "2026-12-02T14:00:00+00:00",
+   "league": "Coppa Italia Primavera",
+   "home": "Napoli U19",
+   "away": "Bari U19"
   },
   {
-   "eventId": "s9-99.774951869",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Accrington Stanley",
-   "away": "Crewe Alexandra"
+   "eventId": "s9-99.775516412",
+   "time": "2026-12-02T14:00:00+00:00",
+   "league": "Poland Cup",
+   "home": "GKS Tychy",
+   "away": "Chrobry Glogow"
   },
   {
-   "eventId": "s9-99.774951863",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Barnet",
-   "away": "Rotherham United"
+   "eventId": "s9-99.775525768",
+   "time": "2026-12-02T14:00:00+00:00",
+   "league": "Portugal Championship U23",
+   "home": "UD Leiria U23",
+   "away": "Felgueiras 1932 U23"
   },
   {
-   "eventId": "s9-99.774950888",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Cheltenham Town",
-   "away": "Rochdale"
+   "eventId": "s9-99.774770486",
+   "time": "2026-12-02T14:30:00+00:00",
+   "league": "Cameroon. Elite One",
+   "home": "Panthere du Nde",
+   "away": "Coton Sport de Garoua"
   },
   {
-   "eventId": "s9-99.774951860",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Chesterfield",
-   "away": "Exeter City"
+   "eventId": "s9-99.775564454",
+   "time": "2026-12-02T15:00:00+00:00",
+   "league": "Azerbaijan Cup",
+   "home": "Sumqayit",
+   "away": "Qarabag"
   },
   {
-   "eventId": "s9-99.774951854",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Crawley Town",
-   "away": "Port Vale"
+   "eventId": "s9-99.773964654",
+   "time": "2026-12-02T15:00:00+00:00",
+   "league": "Egypt. League Cup",
+   "home": "Ceramica Cleopatra",
+   "away": "Ghazl El Mahalla"
   },
   {
-   "eventId": "s9-99.774951872",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Gillingham",
-   "away": "Swindon Town"
+   "eventId": "s9-99.773964957",
+   "time": "2026-12-02T15:00:00+00:00",
+   "league": "Egypt. League Cup",
+   "home": "El Gouna",
+   "away": "ENPPI"
   },
   {
-   "eventId": "s9-99.774951875",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Grimsby Town",
-   "away": "Colchester United"
+   "eventId": "s9-99.775521753",
+   "time": "2026-12-02T15:00:00+00:00",
+   "league": "Portugal Championship U23",
+   "home": "Estrela Amadora U23",
+   "away": "Rio Ave U23"
   },
   {
-   "eventId": "s9-99.774950885",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Newport County",
-   "away": "Walsall"
+   "eventId": "s9-99.775520374",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Cyprus. First Division",
+   "home": "Karmiotissa Pano Polemidion",
+   "away": "APOEL"
   },
   {
-   "eventId": "s9-99.774951866",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Northampton Town",
-   "away": "Fleetwood Town"
+   "eventId": "s9-99.775487857",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Czech Republic Cup",
+   "home": "Zlin",
+   "away": "Viktoria Plzen"
   },
   {
-   "eventId": "s9-99.774951851",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "Oldham Athletic",
-   "away": "Bristol Rovers"
+   "eventId": "s9-99.766744330",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "AEK Athens",
+   "away": "Asteras Tripolis"
   },
   {
-   "eventId": "s9-99.774951857",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. League Two",
-   "home": "York City",
-   "away": "Shrewsbury Town"
+   "eventId": "s9-99.766744339",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "Aris",
+   "away": "Panserraikos"
   },
   {
-   "eventId": "s9-99.775461398",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. National League North",
-   "home": "Harborough Town",
-   "away": "Radcliffe"
+   "eventId": "s9-99.766744348",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "Atromitos",
+   "away": "Nestos Chrysoupoli"
   },
   {
-   "eventId": "s9-99.775475564",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. National League North",
-   "home": "Marine",
-   "away": "Bedford Town"
+   "eventId": "s9-99.766744342",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "Kifisias",
+   "away": "AEL 1964"
   },
   {
-   "eventId": "s9-99.775461395",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. National League North",
-   "home": "Southport",
-   "away": "Macclesfield Town"
+   "eventId": "s9-99.766744327",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "Niki Volos",
+   "away": "GS Marko"
   },
   {
-   "eventId": "s9-99.775501126",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Bourne Town",
-   "away": "Long Eaton United"
+   "eventId": "s9-99.766744336",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "OFI Crete",
+   "away": "Volos NFC"
   },
   {
-   "eventId": "s9-99.775495912",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Bridlington Town",
-   "away": "Guisborough Town"
+   "eventId": "s9-99.774074117",
+   "time": "2026-12-02T16:00:00+00:00",
+   "league": "Slovenia. 2. SNL",
+   "home": "Brezice",
+   "away": "ND Ilirija Ljubljana"
   },
   {
-   "eventId": "s9-99.775495161",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Clitheroe",
-   "away": "Bootle"
+   "eventId": "s9-99.774717317",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Austria. WFV. Landesliga",
+   "home": "1. Simmeringer",
+   "away": "LAC-Inter"
   },
   {
-   "eventId": "s9-99.775499165",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Stafford Rangers",
-   "away": "Hanley Town"
+   "eventId": "s9-99.775489656",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Bosnia and Herzegovina. Premier League",
+   "home": "Sarajevo",
+   "away": "Velez Mostar"
   },
   {
-   "eventId": "s9-99.775202305",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Warrington Town",
-   "away": "Bury"
+   "eventId": "s9-99.775518556",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Cyprus. First Division",
+   "home": "Apollon Limassol",
+   "away": "Omonia Aradippou"
   },
   {
-   "eventId": "s9-99.775501712",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. South Division 1. South",
-   "home": "Falmouth Town",
-   "away": "Inkberrow"
+   "eventId": "s9-99.775513437",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Cyprus. First Division",
+   "home": "Olympiakos Nicosia",
+   "away": "Anorthosis"
   },
   {
-   "eventId": "s9-99.775204881",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Alvechurch",
-   "away": "Hitchin Town"
+   "eventId": "s9-99.773742387",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Czech Republic. Chance Liga",
+   "home": "Slovan Liberec",
+   "away": "Banik Ostrava"
   },
   {
-   "eventId": "s9-99.775196111",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Bishop's Stortford",
-   "away": "Stourbridge"
-  },
-  {
-   "eventId": "s9-99.775207783",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Berkhamsted",
-   "away": "Basingstoke Town"
-  },
-  {
-   "eventId": "s9-99.771940646",
-   "time": "2026-12-01T19:45:00+00:00",
+   "eventId": "s9-99.768515946",
+   "time": "2026-12-02T17:00:00+00:00",
    "league": "Germany DFB Pokal",
-   "home": "Bayern Munich",
-   "away": "Hertha BSC"
+   "home": "1. Kaiserslautern",
+   "away": "Freiburg"
   },
   {
-   "eventId": "s9-99.768529237",
-   "time": "2026-12-01T19:45:00+00:00",
+   "eventId": "s9-99.768513819",
+   "time": "2026-12-02T17:00:00+00:00",
    "league": "Germany DFB Pokal",
-   "home": "Borussia Monchengladbach",
-   "away": "Darmstadt 98"
+   "home": "Bayer 04 Leverkusen",
+   "away": "RasenBallsport Leipzig"
   },
   {
-   "eventId": "s9-99.775002785",
-   "time": "2026-12-01T19:45:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Ballymena United",
-   "away": "Larne"
+   "eventId": "s9-99.766744333",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "Kalamata",
+   "away": "P.A.O.K."
   },
   {
-   "eventId": "s9-99.772003175",
-   "time": "2026-12-01T20:00:00+00:00",
-   "league": "Coppa Italia",
-   "home": "Internazionale Milano",
-   "away": "Genoa"
+   "eventId": "s9-99.766744345",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Greek Cup",
+   "home": "Olympiacos Piraeus",
+   "away": "Panathinaikos"
   },
   {
-   "eventId": "s9-99.774949949",
-   "time": "2026-12-01T20:00:00+00:00",
-   "league": "England. League One",
-   "home": "Reading",
-   "away": "Doncaster Rovers"
+   "eventId": "s9-99.775516409",
+   "time": "2026-12-02T17:00:00+00:00",
+   "league": "Poland Cup",
+   "home": "Odra Opole",
+   "away": "Ruch Chorzow"
   },
   {
-   "eventId": "s9-99.773078017",
-   "time": "2026-12-01T20:00:00+00:00",
+   "eventId": "s9-99.775489395",
+   "time": "2026-12-02T17:30:00+00:00",
+   "league": "Germany Bundesliga U19",
+   "home": "Havelse U19",
+   "away": "Paderborn 07 U19"
+  },
+  {
+   "eventId": "s9-99.775085162",
+   "time": "2026-12-02T17:30:00+00:00",
+   "league": "Romanian Cup",
+   "home": "Minerul Lupeni",
+   "away": "Botosani"
+  },
+  {
+   "eventId": "s9-99.775134886",
+   "time": "2026-12-02T17:30:00+00:00",
+   "league": "Romanian Cup",
+   "home": "Rapid Bucuresti",
+   "away": "UTA Arad"
+  },
+  {
+   "eventId": "s9-99.775134883",
+   "time": "2026-12-02T17:30:00+00:00",
+   "league": "Romanian Cup",
+   "home": "Stiinta Poli Timisoara",
+   "away": "Corvinul Hunedoara"
+  },
+  {
+   "eventId": "s9-99.775274985",
+   "time": "2026-12-02T17:30:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "AD Ceuta",
+   "away": "Cadiz"
+  },
+  {
+   "eventId": "s9-99.773967566",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Egypt. League Cup",
+   "home": "Petrojet",
+   "away": "Abu Qair Semad"
+  },
+  {
+   "eventId": "s9-99.773965763",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Egypt. League Cup",
+   "home": "ZED",
+   "away": "Wadi Degla"
+  },
+  {
+   "eventId": "s9-99.774179987",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Germany. Oberliga Rheinland-Pfalz",
+   "home": "Hertha Wiesbach",
+   "away": "Auersmacher"
+  },
+  {
+   "eventId": "s9-99.774346595",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Germany. Regionalliga Bayern",
+   "home": "Bayern Munich II",
+   "away": "DJK Vilzing"
+  },
+  {
+   "eventId": "s9-99.775204884",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Portugal. Segunda Liga",
+   "home": "S.L. Benfica II",
+   "away": "Aves"
+  },
+  {
+   "eventId": "s9-99.775274988",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Club Portugalete",
+   "away": "Deportivo de A Coruna"
+  },
+  {
+   "eventId": "s9-99.775253101",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Sant Andreu",
+   "away": "Eibar"
+  },
+  {
+   "eventId": "s9-99.773454999",
+   "time": "2026-12-02T18:00:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Real Sociedad",
+   "away": "Real Madrid"
+  },
+  {
+   "eventId": "s9-99.774301887",
+   "time": "2026-12-02T18:30:00+00:00",
+   "league": "Denmark. Landspokal",
+   "home": "Copenhagen",
+   "away": "Midtjylland"
+  },
+  {
+   "eventId": "s9-99.775007971",
+   "time": "2026-12-02T18:30:00+00:00",
+   "league": "Israel. Premier League",
+   "home": "Maccabi Haifa",
+   "away": "Beitar Jerusalem"
+  },
+  {
+   "eventId": "s9-99.775576948",
+   "time": "2026-12-02T18:30:00+00:00",
+   "league": "Switzerland Cup",
+   "home": "St. Gallen",
+   "away": "Lugano"
+  },
+  {
+   "eventId": "s9-99.775506028",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Bolivia. Primera Division",
+   "home": "Always Ready",
+   "away": "Club Blooming"
+  },
+  {
+   "eventId": "s9-99.775253095",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Cultural y Deportiva Leonesa",
+   "away": "Castellon"
+  },
+  {
+   "eventId": "s9-99.775253092",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Eldense",
+   "away": "Tenerife"
+  },
+  {
+   "eventId": "s9-99.775253107",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Mirandes",
+   "away": "Leganes"
+  },
+  {
+   "eventId": "s9-99.775253104",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Sabadell",
+   "away": "Sporting de Gijon"
+  },
+  {
+   "eventId": "s9-99.775230698",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "UD Almeria",
+   "away": "Granada"
+  },
+  {
+   "eventId": "s9-99.775253098",
+   "time": "2026-12-02T19:00:00+00:00",
+   "league": "Spain Copa del Rey",
+   "home": "Zamora",
+   "away": "Real Valladolid"
+  },
+  {
+   "eventId": "s9-99.775489653",
+   "time": "2026-12-02T19:30:00+00:00",
+   "league": "Bosnia and Herzegovina. Premier League",
+   "home": "Zrinjski",
+   "away": "Borac Banja Luka"
+  },
+  {
+   "eventId": "s9-99.773077487",
+   "time": "2026-12-02T19:30:00+00:00",
    "league": "England. Premier League",
-   "home": "Coventry City",
-   "away": "Ipswich Town"
+   "home": "Chelsea",
+   "away": "Crystal Palace"
   },
   {
-   "eventId": "s9-99.775433790",
-   "time": "2026-12-01T20:00:00+00:00",
-   "league": "Northern Ireland. Reserve League",
-   "home": "Linfield II",
-   "away": "Larne II"
+   "eventId": "s9-99.773057939",
+   "time": "2026-12-02T19:30:00+00:00",
+   "league": "England. Premier League",
+   "home": "Hull City",
+   "away": "Nottingham Forest"
   },
   {
-   "eventId": "s9-99.775204224",
-   "time": "2026-12-01T20:00:00+00:00",
+   "eventId": "s9-99.773069822",
+   "time": "2026-12-02T19:30:00+00:00",
+   "league": "England. Premier League",
+   "home": "Liverpool",
+   "away": "Sunderland"
+  },
+  {
+   "eventId": "s9-99.773078003",
+   "time": "2026-12-02T19:30:00+00:00",
+   "league": "England. Premier League",
+   "home": "Manchester City",
+   "away": "Leeds United"
+  },
+  {
+   "eventId": "s9-99.775505170",
+   "time": "2026-12-02T19:30:00+00:00",
+   "league": "Ireland. FAI Intermediate Cup",
+   "home": "Kilbarrack United",
+   "away": "Arklow Town"
+  },
+  {
+   "eventId": "s9-99.775567059",
+   "time": "2026-12-02T19:30:00+00:00",
+   "league": "Switzerland Cup",
+   "home": "Young Boys",
+   "away": "Basel"
+  },
+  {
+   "eventId": "s9-99.768513825",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Germany DFB Pokal",
+   "home": "Eintracht Frankfurt",
+   "away": "Borussia Dortmund"
+  },
+  {
+   "eventId": "s9-99.768515943",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Germany DFB Pokal",
+   "home": "VfL Bochum",
+   "away": "Augsburg"
+  },
+  {
+   "eventId": "s9-99.773091173",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "Dundee",
+   "away": "Celtic"
+  },
+  {
+   "eventId": "s9-99.773091176",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "Falkirk",
+   "away": "Motherwell"
+  },
+  {
+   "eventId": "s9-99.773091677",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "Heart of Midlothian",
+   "away": "Aberdeen"
+  },
+  {
+   "eventId": "s9-99.773091179",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "Kilmarnock",
+   "away": "Hibernian"
+  },
+  {
+   "eventId": "s9-99.773091674",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "Rangers",
+   "away": "Dundee United"
+  },
+  {
+   "eventId": "s9-99.773091680",
+   "time": "2026-12-02T19:45:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "St. Johnstone",
+   "away": "St. Mirren"
+  },
+  {
+   "eventId": "s9-99.772003172",
+   "time": "2026-12-02T20:00:00+00:00",
+   "league": "Coppa Italia",
+   "home": "Como",
+   "away": "Cremonese"
+  },
+  {
+   "eventId": "s9-99.775516418",
+   "time": "2026-12-02T20:00:00+00:00",
+   "league": "Poland Cup",
+   "home": "KSP Polonia Warszawa",
+   "away": "Rakow Czestochowa"
+  },
+  {
+   "eventId": "s9-99.775479090",
+   "time": "2026-12-02T20:00:00+00:00",
    "league": "Spain Copa del Rey",
-   "home": "CE Europa",
-   "away": "Rayo Vallecano"
+   "home": "Arosa",
+   "away": "Celta"
   },
   {
-   "eventId": "s9-99.775204230",
-   "time": "2026-12-01T20:00:00+00:00",
+   "eventId": "s9-99.775466526",
+   "time": "2026-12-02T20:00:00+00:00",
    "league": "Spain Copa del Rey",
-   "home": "Cartagena",
-   "away": "Elche"
+   "home": "Rayo Majadahonda",
+   "away": "Mallorca"
   },
   {
-   "eventId": "s9-99.775204890",
-   "time": "2026-12-01T20:00:00+00:00",
+   "eventId": "s9-99.775458686",
+   "time": "2026-12-02T20:00:00+00:00",
    "league": "Spain Copa del Rey",
-   "home": "Extremadura",
-   "away": "Real Betis"
+   "home": "Sestao River Club",
+   "away": "Villarreal"
   },
   {
-   "eventId": "s9-99.775204233",
-   "time": "2026-12-01T20:00:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "Gimnastica de Torrelavega",
-   "away": "Deportivo Alaves"
+   "eventId": "s9-99.773077490",
+   "time": "2026-12-02T20:15:00+00:00",
+   "league": "England. Premier League",
+   "home": "Aston Villa",
+   "away": "Everton"
   },
   {
-   "eventId": "s9-99.775284419",
-   "time": "2026-12-01T20:00:00+00:00",
-   "league": "Spain Copa del Rey",
-   "home": "Numancia",
-   "away": "Athletic Bilbao"
+   "eventId": "s9-99.773078010",
+   "time": "2026-12-02T20:15:00+00:00",
+   "league": "England. Premier League",
+   "home": "Bournemouth",
+   "away": "Brighton & Hove Albion"
   },
   {
-   "eventId": "s9-99.775479153",
-   "time": "2026-12-01T20:15:00+00:00",
-   "league": "San Marino. Campionato Sammarinese",
-   "home": "Murata",
-   "away": "Fiorentino"
+   "eventId": "s9-99.773078007",
+   "time": "2026-12-02T20:15:00+00:00",
+   "league": "England. Premier League",
+   "home": "Brentford",
+   "away": "Arsenal"
   },
   {
-   "eventId": "s9-99.775479149",
-   "time": "2026-12-01T20:15:00+00:00",
-   "league": "San Marino. Campionato Sammarinese",
-   "home": "S.C. Faetano",
-   "away": "Folgore Falciano Calcio"
+   "eventId": "s9-99.773078013",
+   "time": "2026-12-02T20:15:00+00:00",
+   "league": "England. Premier League",
+   "home": "Newcastle United",
+   "away": "Manchester United"
   },
   {
-   "eventId": "s9-99.775479161",
-   "time": "2026-12-01T20:15:00+00:00",
-   "league": "San Marino. Campionato Sammarinese",
-   "home": "San Giovanni",
-   "away": "Juvenes-Dogana"
+   "eventId": "s9-99.775002799",
+   "time": "2026-12-02T20:15:00+00:00",
+   "league": "Portugal. Segunda Liga",
+   "home": "UD Leiria",
+   "away": "Sporting Clube de Portugal II"
+  },
+  {
+   "eventId": "s9-99.773455002",
+   "time": "2026-12-02T20:30:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Barcelona",
+   "away": "Atletico Madrid"
   }
  ]
 }
