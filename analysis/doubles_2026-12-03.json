@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T17:24:52.512Z",
+  "data_status": "ok",
+  "candidate_prices": [
+    {
+      "time": "2026-12-03T18:00:00.000Z",
+      "model_key": "model|SWE|varberg|orgryte",
+      "event_id": 656549,
+      "league": "Sweden - Allsvenskan",
+      "home": "Varberg",
+      "away": "Orgryte",
+      "model": "Голы",
+      "label": "ИТМ1 2.5",
+      "p_model": 0.8237823965202952,
+      "odds": 1.13,
+      "market_key": "IT_HOME_GOALS:2.5",
+      "bookmaker": "Fonbet",
+      "match_id": "70387833"
+    },
+    {
+      "time": "2026-12-03T18:00:00.000Z",
+      "model_key": "model|SWE|varberg|orgryte",
+      "event_id": 656549,
+      "league": "Sweden - Allsvenskan",
+      "home": "Varberg",
+      "away": "Orgryte",
+      "model": "Голы",
+      "label": "ИТМ2 2.5",
+      "p_model": 0.8148361584395529,
+      "odds": 1.12,
+      "market_key": "IT_AWAY_GOALS:2.5",
+      "bookmaker": "Fonbet",
+      "match_id": "70387833"
+    },
+    {
+      "time": "2026-12-03T18:00:00.000Z",
+      "model_key": "model|SWE|varberg|orgryte",
+      "event_id": 656549,
+      "league": "Sweden - Allsvenskan",
+      "home": "Varberg",
+      "away": "Orgryte",
+      "model": "Голы",
+      "label": "ИТБ2 0.5",
+      "p_model": 0.7714597025047617,
+      "odds": 1.3,
+      "market_key": "IT_AWAY_GOALS:0.5",
+      "bookmaker": "Fonbet",
+      "match_id": "70387833"
+    },
+    {
+      "time": "2026-12-03T18:00:00.000Z",
+      "model_key": "model|SWE|varberg|orgryte",
+      "event_id": 656549,
+      "league": "Sweden - Allsvenskan",
+      "home": "Varberg",
+      "away": "Orgryte",
+      "model": "Голы",
+      "label": "ИТБ1 0.5",
+      "p_model": 0.7630414079622142,
+      "odds": 1.28,
+      "market_key": "IT_HOME_GOALS:0.5",
+      "bookmaker": "Fonbet",
+      "match_id": "70387833"
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "model_key": "model|E0|tottenham|fulham",
+      "event_id": 209664,
+      "league": "England - Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "model": "Голы",
+      "label": "ИТМ2 2.5",
+      "p_model": 0.9005636129524072,
+      "odds": 1.046,
+      "market_key": "IT_AWAY_GOALS:2.5",
+      "bookmaker": "Marathonbet",
+      "match_id": "30012833"
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "model_key": "model|E0|tottenham|fulham",
+      "event_id": 209664,
+      "league": "England - Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "model": "Голы",
+      "label": "ТМ 4.5",
+      "p_model": 0.8746946779735978,
+      "odds": 1.077,
+      "market_key": "TOTAL_GOALS:4.5",
+      "bookmaker": "Marathonbet",
+      "match_id": "30012833"
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "model_key": "model|E0|tottenham|fulham",
+      "event_id": 209664,
+      "league": "England - Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "model": "Угловые",
+      "label": "ТБ 7.5",
+      "p_model": 0.8223347509893539,
+      "odds": 1.104,
+      "market_key": "TOTAL_CORNERS:7.5",
+      "bookmaker": "Marathonbet",
+      "match_id": "30012833"
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "model_key": "model|E0|tottenham|fulham",
+      "event_id": 209664,
+      "league": "England - Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "model": "Голы",
+      "label": "ИТМ1 2.5",
+      "p_model": 0.8038269857157028,
+      "odds": 1.28,
+      "market_key": "IT_HOME_GOALS:2.5",
+      "bookmaker": "Fonbet",
+      "match_id": "70186447"
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "model_key": "model|E0|tottenham|fulham",
+      "event_id": 209664,
+      "league": "England - Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "model": "Голы",
+      "label": "ИТМ1 2.5",
+      "p_model": 0.8038269857157028,
+      "odds": 1.3,
+      "market_key": "IT_HOME_GOALS:2.5",
+      "bookmaker": "Marathonbet",
+      "match_id": "30012833"
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "model_key": "model|E0|tottenham|fulham",
+      "event_id": 209664,
+      "league": "England - Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "model": "Голы",
+      "label": "ИТБ1 0.5",
+      "p_model": 0.7812733454346382,
+      "odds": 1.17,
+      "market_key": "IT_HOME_GOALS:0.5",
+      "bookmaker": "Fonbet",
+      "match_id": "70186447"
+    }
+  ],
+  "prepared_coupons": [
+    {
+      "coupon_id": "session4-single-1",
+      "type": "single",
+      "session_id": "session4",
+      "bookmaker": "Marathonbet",
+      "legs": [
+        {
+          "time": "2026-12-03T20:00:00.000Z",
+          "model_key": "model|E0|tottenham|fulham",
+          "event_id": 209664,
+          "league": "England - Premier League",
+          "home": "Tottenham",
+          "away": "Fulham",
+          "model": "Голы",
+          "label": "ИТМ1 2.5",
+          "p_model": 0.8038269857157028,
+          "bookmaker": "Marathonbet",
+          "match_id": "30012833",
+          "market_key": "IT_HOME_GOALS:2.5",
+          "odds": 1.3,
+          "fair": 0.7222222222222222,
+          "delta_pp": 8.160476349348055,
+          "ev": 1.0449750814304137,
+          "o_min_exact": 1.2813702678604648,
+          "o_min_step": 1.29
+        }
+      ],
+      "odds": 1.3,
+      "probability": 0.8038269857157028,
+      "ev": 1.0449750814304137,
+      "status": "prepared"
+    }
+  ],
+  "summary": {
+    "model_candidates": 18,
+    "candidate_prices": 10,
+    "eligible_prices_before_dedup": 1,
+    "eligible_legs": 1,
+    "double_candidates": 0,
+    "rejected": 71,
+    "rejection_reasons": {
+      "ev_below_threshold": 9,
+      "incomplete_market": 6,
+      "market_not_confirmed": 14,
+      "no_line_match": 42
+    },
+    "no_price": {
+      "total": 9,
+      "line_absent": 9,
+      "price_incomplete": 0,
+      "unmapped_market": 0,
+      "no_line_match": 0
+    },
+    "sessions": {
+      "session1": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session2": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session3": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session4": {
+        "eligible_legs": 1,
+        "singles": 1,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session5": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      }
+    }
+  },
+  "sources": {
+    "Fonbet": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-03T17:18:50.626132+00:00"
+    },
+    "Marathonbet": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-03T17:23:47.016455+00:00"
+    },
+    "Winline": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-03T17:24:28.271917+00:00"
+    },
+    "Tennisi": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-03T17:24:28.292448+00:00"
+    }
+  }
+}
