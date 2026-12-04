@@ -1,6 +1,20 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "generated_at_utc": "2026-12-04T09:41:26.944058Z",
-  "results": []
+  "generated_at_utc": "2026-12-04T09:44:52.396779Z",
+  "results": [
+    {
+      "event_id": "s9-99.776592533",
+      "time": "2026-12-04T09:30:00.000Z",
+      "league": "Georgia. National League 2",
+      "home": "Gareji Sagarejo",
+      "away": "SFC Shturmi",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
