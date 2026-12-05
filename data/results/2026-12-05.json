@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-05",
-  "generated_at_utc": "2026-12-05T13:19:52.348324Z",
+  "generated_at_utc": "2026-12-05T13:24:13.261660Z",
   "results": [
     {
       "event_id": "s9-99.776902206",
@@ -758,6 +758,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.776923085",
+      "time": "2026-12-05T11:00:00.000Z",
+      "league": "Vietnam. V-League. Division 2",
+      "home": "Xuan Thien Phu Tho",
+      "away": "Hue",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.776923086",
       "time": "2026-12-05T11:00:00.000Z",
       "league": "Portugal. Segunda Liga",
@@ -767,6 +780,19 @@
       "status": "finished",
       "home_goals": 1,
       "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.776923087",
+      "time": "2026-12-05T11:00:00.000Z",
+      "league": "Switzerland. 1. Liga Classic",
+      "home": "Thun Berner Oberland II",
+      "away": "Grasshopper Club Zurich II",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 2,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
@@ -832,6 +858,19 @@
       "status": "finished",
       "home_goals": 2,
       "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.776923116",
+      "time": "2026-12-05T11:00:00.000Z",
+      "league": "Spain. Tercera Division RFEF",
+      "home": "CD Cenicero",
+      "away": "Anguiano",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
