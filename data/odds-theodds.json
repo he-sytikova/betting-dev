@@ -1,198 +1,38 @@
 {
  "date": "2026-12-07",
- "fetchedAt": "2026-12-07T10:50:46.754064+00:00",
+ "fetchedAt": "2026-12-07T21:42:15.580246+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 105,
-  "remaining": 395
+  "used": 113,
+  "remaining": 387
  },
  "matches": [
   {
-   "home": "Burgos CF",
-   "away": "Cádiz CF",
-   "commenceTime": "2026-12-07T15:15:00Z",
-   "bookmakers": 15,
-   "markets": {
-    "totals": {
-     "2.25": {
-      "avg": {
-       "over": 1.9,
-       "under": 1.903
-      },
-      "max": {
-       "over": 1.94,
-       "under": 1.94
-      }
-     },
-     "2.5": {
-      "avg": {
-       "over": 2.06,
-       "under": 1.691
-      },
-      "max": {
-       "over": 2.24,
-       "under": 1.81
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_spain_segunda_division",
-   "leagueCode": "SP2"
-  },
-  {
-   "home": "Córdoba",
-   "away": "Las Palmas",
-   "commenceTime": "2026-12-07T17:30:00Z",
-   "bookmakers": 15,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.42,
-       "under": 2.68
-      },
-      "max": {
-       "over": 1.42,
-       "under": 2.68
-      }
-     },
-     "3.25": {
-      "avg": {
-       "over": 1.897,
-       "under": 1.9
-      },
-      "max": {
-       "over": 1.94,
-       "under": 1.94
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.092,
-       "under": 1.673
-      },
-      "max": {
-       "over": 2.2,
-       "under": 1.8
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_spain_segunda_division",
-   "leagueCode": "SP2"
-  },
-  {
-   "home": "Kasimpasa SK",
-   "away": "Goztepe",
-   "commenceTime": "2026-12-07T17:00:00Z",
-   "bookmakers": 15,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.845,
-       "under": 1.905
-      },
-      "max": {
-       "over": 1.98,
-       "under": 2.0
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_turkey_super_league",
-   "leagueCode": "T1"
-  },
-  {
-   "home": "Panetolikos Agrinio",
-   "away": "Atromitos Athens",
-   "commenceTime": "2026-12-07T17:00:00Z",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "commenceTime": "2026-12-07T19:48:00Z",
    "bookmakers": 12,
    "markets": {
     "totals": {
-     "2.0": {
+     "3.5": {
       "avg": {
-       "over": 1.8,
-       "under": 2.03
+       "over": 6.088,
+       "under": 1.124
       },
       "max": {
-       "over": 1.86,
-       "under": 2.08
+       "over": 7.5,
+       "under": 1.51
       }
      },
-     "2.5": {
+     "4.5": {
       "avg": {
-       "over": 2.253,
-       "under": 1.556
+       "over": 11.375,
+       "under": 1.042
       },
       "max": {
-       "over": 2.45,
-       "under": 1.6
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_greece_super_league",
-   "leagueCode": "G1"
-  },
-  {
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "commenceTime": "2026-12-07T17:30:00Z",
-   "bookmakers": 17,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.831,
-       "under": 1.968
-      },
-      "max": {
-       "over": 1.94,
-       "under": 2.05
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 2.14,
-       "under": 1.78
-      },
-      "max": {
-       "over": 2.14,
-       "under": 1.78
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_italy_serie_a",
-   "leagueCode": "I1"
-  },
-  {
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "commenceTime": "2026-12-07T19:45:00Z",
-   "bookmakers": 17,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.751,
-       "under": 2.067
-      },
-      "max": {
-       "over": 1.84,
-       "under": 2.14
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 2.02,
-       "under": 1.87
-      },
-      "max": {
-       "over": 2.02,
-       "under": 1.87
+       "over": 17.5,
+       "under": 1.06
       }
      }
     }
@@ -204,37 +44,17 @@
    "home": "Rodez AF",
    "away": "Stade de Reims",
    "commenceTime": "2026-12-07T19:45:00Z",
-   "bookmakers": 13,
+   "bookmakers": 6,
    "markets": {
     "totals": {
-     "2.5": {
+     "1.5": {
       "avg": {
-       "over": 1.596,
-       "under": 2.151
+       "over": 8.148,
+       "under": 1.12
       },
       "max": {
-       "over": 1.66,
-       "under": 2.3
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 1.993,
-       "under": 1.81
-      },
-      "max": {
-       "over": 2.02,
-       "under": 1.85
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.33,
-       "under": 1.56
-      },
-      "max": {
-       "over": 2.33,
-       "under": 1.56
+       "over": 13.0,
+       "under": 1.6
       }
      }
     }
@@ -246,47 +66,27 @@
    "home": "Hibernian",
    "away": "Rangers",
    "commenceTime": "2026-12-07T20:00:00Z",
-   "bookmakers": 14,
+   "bookmakers": 11,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.563,
-       "under": 2.263
+       "over": 2.313,
+       "under": 1.521
       },
       "max": {
-       "over": 1.68,
-       "under": 2.46
+       "over": 2.48,
+       "under": 1.68
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.78,
-       "under": 1.98
+       "over": 2.1,
+       "under": 1.78
       },
       "max": {
-       "over": 1.78,
-       "under": 1.98
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 2.015,
-       "under": 1.825
-      },
-      "max": {
-       "over": 2.07,
-       "under": 1.83
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.5,
-       "under": 1.49
-      },
-      "max": {
-       "over": 2.5,
-       "under": 1.49
+       "over": 2.1,
+       "under": 1.78
       }
      }
     }
@@ -298,17 +98,27 @@
    "home": "Sevilla",
    "away": "Málaga",
    "commenceTime": "2026-12-07T20:00:00Z",
-   "bookmakers": 14,
+   "bookmakers": 11,
    "markets": {
     "totals": {
-     "2.5": {
+     "5.5": {
       "avg": {
-       "over": 1.761,
-       "under": 2.066
+       "over": 2.181,
+       "under": 1.622
       },
       "max": {
-       "over": 1.84,
-       "under": 2.16
+       "over": 2.42,
+       "under": 1.7
+      }
+     },
+     "5.75": {
+      "avg": {
+       "over": 1.93,
+       "under": 1.93
+      },
+      "max": {
+       "over": 1.93,
+       "under": 1.93
       }
      }
     }
@@ -319,28 +129,28 @@
   {
    "home": "Alverca",
    "away": "Moreirense FC",
-   "commenceTime": "2026-12-07T20:15:00Z",
-   "bookmakers": 13,
+   "commenceTime": "2026-12-07T20:17:00Z",
+   "bookmakers": 11,
    "markets": {
     "totals": {
-     "2.25": {
+     "4.0": {
       "avg": {
-       "over": 1.93,
-       "under": 1.96
+       "over": 1.82,
+       "under": 2.05
       },
       "max": {
-       "over": 1.93,
-       "under": 1.96
+       "over": 1.82,
+       "under": 2.05
       }
      },
-     "2.5": {
+     "4.5": {
       "avg": {
-       "over": 2.084,
-       "under": 1.691
+       "over": 1.551,
+       "under": 2.254
       },
       "max": {
-       "over": 2.28,
-       "under": 1.75
+       "over": 1.66,
+       "under": 2.48
       }
      }
     }
