@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "generated_at_utc": "2026-12-09T05:41:16.811115Z",
-  "results": []
+  "generated_at_utc": "2026-12-09T17:54:03.353442Z",
+  "results": [
+    {
+      "event_id": "s9-99.778012912",
+      "time": "2026-12-09T04:00:00.000Z",
+      "league": "Cuba. Liga de Barrios",
+      "home": "Las Canas",
+      "away": "Tigres De Nunez",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778016819",
+      "time": "2026-12-09T04:30:00.000Z",
+      "league": "India. Mumbai. Premier League",
+      "home": "RS Sports Club",
+      "away": "Kalina Rangers",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 4,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778025019",
+      "time": "2026-12-09T05:30:00.000Z",
+      "league": "China. University League Guangdong",
+      "home": "Guangdong Medical University",
+      "away": "Guangzhou University of Chinese Medicine",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778025084",
+      "time": "2026-12-09T05:30:01.000Z",
+      "league": "China. University League Guangdong",
+      "home": "Guangzhou Institute of Science and Technology",
+      "away": "Guangdong Vocational and Technical University of Business and Technology",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
