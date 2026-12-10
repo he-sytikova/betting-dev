@@ -1,6 +1,72 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "generated_at_utc": "2026-12-10T09:32:59.355595Z",
-  "results": []
+  "generated_at_utc": "2026-12-10T10:24:00.049852Z",
+  "results": [
+    {
+      "event_id": "s9-99.778337633",
+      "time": "2026-12-10T08:00:00.000Z",
+      "league": "Thailand. League Cup",
+      "home": "Udon Banjan United",
+      "away": "Rayong",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778338143",
+      "time": "2026-12-10T08:00:00.000Z",
+      "league": "India. Shahu Chhatrapati KSA League",
+      "home": "Balgopal Talim Mandal",
+      "away": "Subhash Nagar",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778338325",
+      "time": "2026-12-10T08:00:00.000Z",
+      "league": "Indonesia. Pertiwi Cup. Women",
+      "home": "Persisam United (Women)",
+      "away": "RMK Utama (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778343878",
+      "time": "2026-12-10T08:15:00.000Z",
+      "league": "Indonesia. Bupati Cup Ketapang",
+      "home": "Samaira",
+      "away": "Benua Kayong",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778344104",
+      "time": "2026-12-10T08:30:00.000Z",
+      "league": "India. Guwahati Premier League",
+      "home": "Oil India",
+      "away": "DBI",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
