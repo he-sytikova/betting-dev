@@ -1,11 +1,44 @@
 {
- "date": "2026-12-09",
- "fetchedAt": "2026-12-09T23:20:06.367480+00:00",
+ "date": "2026-12-10",
+ "fetchedAt": "2026-12-10T16:13:36.177340+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 125,
-  "remaining": 375
+  "used": 126,
+  "remaining": 374
  },
- "matches": []
+ "matches": [
+  {
+   "home": "Leicester City",
+   "away": "Sheffield Wednesday",
+   "commenceTime": "2026-12-10T20:00:00Z",
+   "bookmakers": 10,
+   "markets": {
+    "totals": {
+     "3.25": {
+      "avg": {
+       "over": 1.835,
+       "under": 1.985
+      },
+      "max": {
+       "over": 1.86,
+       "under": 2.01
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.051,
+       "under": 1.708
+      },
+      "max": {
+       "over": 2.2,
+       "under": 1.8
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  }
+ ]
 }
