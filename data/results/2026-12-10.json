@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "generated_at_utc": "2026-12-10T10:24:00.049852Z",
+  "generated_at_utc": "2026-12-10T19:36:16.363145Z",
   "results": [
     {
       "event_id": "s9-99.778337633",
@@ -56,11 +56,89 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.778342559",
+      "time": "2026-12-10T08:30:00.000Z",
+      "league": "Indonesia. El Tari Memorial Cup",
+      "home": "Kristal Kupang",
+      "away": "Persekota Koepang",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778343022",
+      "time": "2026-12-10T08:30:00.000Z",
+      "league": "India. I-League. Third Division",
+      "home": "Godavari",
+      "away": "Garhwal Heroes",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.778344104",
       "time": "2026-12-10T08:30:00.000Z",
       "league": "India. Guwahati Premier League",
       "home": "Oil India",
       "away": "DBI",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778345532",
+      "time": "2026-12-10T08:30:00.000Z",
+      "league": "India. Calcutta. Second Division",
+      "home": "Muslim Institute",
+      "away": "North Entally United",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778349100",
+      "time": "2026-12-10T09:00:00.000Z",
+      "league": "Myanmar. League 2",
+      "home": "Elite Kings",
+      "away": "Royal Dagon",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778355554",
+      "time": "2026-12-10T09:30:00.000Z",
+      "league": "India. Delhi. Premier League",
+      "home": "Juba Sangha",
+      "away": "National United",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 5,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.778355168",
+      "time": "2026-12-10T09:30:01.000Z",
+      "league": "Russian Championship. National Student Football League",
+      "home": "PGUFKSiT Kazan",
+      "away": "YUFU Rostov-na-Donu",
       "source": "Euro365",
       "status": "finished",
       "home_goals": 1,
