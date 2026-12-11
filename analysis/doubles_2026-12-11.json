@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "generated_at_utc": "2026-12-11T20:21:37.939Z",
+  "data_status": "no_line_match",
+  "candidate_prices": [],
+  "prepared_coupons": [],
+  "summary": {
+    "model_candidates": 0,
+    "candidate_prices": 0,
+    "eligible_prices_before_dedup": 0,
+    "eligible_legs": 0,
+    "double_candidates": 0,
+    "rejected": 0,
+    "rejection_reasons": {},
+    "no_price": {
+      "total": 0,
+      "line_absent": 0,
+      "price_incomplete": 0,
+      "unmapped_market": 0,
+      "no_line_match": 0
+    },
+    "sessions": {
+      "session1": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session2": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session3": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session4": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session5": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      }
+    }
+  },
+  "sources": {
+    "Fonbet": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-11T20:18:06.644165+00:00"
+    },
+    "Marathonbet": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-11T20:20:52.983077+00:00"
+    },
+    "Winline": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-11T20:21:27.012250+00:00"
+    },
+    "Tennisi": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-11T20:21:27.025482+00:00"
+    }
+  }
+}
