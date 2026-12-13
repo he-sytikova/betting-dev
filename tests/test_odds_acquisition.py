@@ -151,6 +151,45 @@ class CommonTests(unittest.TestCase):
         for left, right in pairs:
             self.assertEqual(normalize_team(left), normalize_team(right), f"{left!r} != {right!r}")
 
+    def test_weekend_2026_12_13_aliases(self):
+        # Аудит no_line_match за 13.12.2026: 122 несопоставленных записи из 324.
+        # Латинские варианты модельных имён и кириллические display-имена БК
+        # должны сходиться к одной канонической форме. Ключи кириллицей
+        # проверяются в исходном написании БК (й/ё на входе).
+        pairs = [
+            ("Telstar 1963", "Telstar"), ("SS Lazio", "Lazio"),
+            ("FC St. Pauli", "St. Pauli"),
+            ("Club Atlético de Madrid", "Atletico Madrid"),
+            ("Valencia CF", "Valencia"), ("Feyenoord Rotterdam", "Feyenoord"),
+            ("Arsenal FC", "Arsenal"), ("AFC Bournemouth", "Bournemouth"),
+            ("Brighton & Hove Albion FC", "Brighton"), ("Everton FC", "Everton"),
+            ("FC Lorient", "Lorient"), ("Lincoln City FC", "Lincoln City"),
+            ("Norwich City FC", "Norwich City"), ("Sunderland AFC", "Sunderland"),
+            ("RC Deportivo La Coruña", "Deportivo La Coruna"),
+            ("Casa Pia AC", "Casa Pia"), ("Moreirense FC", "Moreirense"),
+            ("FC Famalicão", "Famalicao"), ("AZ", "AZ Alkmaar"),
+            ("NEC", "NEC Nijmegen"), ("Sandefjord Fotball", "Sandefjord"),
+            ("Coventry City FC", "Coventry City"), ("Aston Villa FC", "Aston Villa"),
+            ("Parma Calcio 1913", "Parma"), ("ACF Fiorentina", "Fiorentina"),
+            ("Real Sociedad de Fútbol", "Real Sociedad"), ("Getafe CF", "Getafe"),
+            ("Catanzaro 1929", "Catanzaro"), ("SC Cambuur-Leeuwarden", "Cambuur"),
+            ("Crystal Palace FC", "Crystal Palace"),
+            ("Manchester United FC", "Manchester United"),
+            ("Real Madrid CF", "Real Madrid"), ("CA Osasuna", "Osasuna"),
+            ("CF Estrela da Amadora", "Estrela Amadora"),
+            ("Виллем-2", "Willem II"), ("Верона", "Hellas Verona"),
+            ("Фамаликан", "Famalicao"), ("Старт", "IK Start"),
+            ("KFUM", "KFUM Oslo"), ("КФУМ Осло", "KFUM Oslo"),
+            ("Hamarkameratene", "HamKam"), ("Хам-Кам", "HamKam"),
+            ("Астон Вилла", "Aston Villa"), ("АЕК Афины", "AEK Athens"),
+            ("Катанцаро", "Catanzaro"), ("Вердер", "Werder Bremen"),
+            ("Осасуна", "Osasuna"), ("Порту", "Porto"),
+            ("Каса Пиа", "Casa Pia"), ("Насьонал Мадейра", "Nacional da Madeira"),
+            ("Гёзтепе Измир", "Goztepe"), ("Коньяспор", "Konyaspor"),
+        ]
+        for left, right in pairs:
+            self.assertEqual(normalize_team(left), normalize_team(right), f"{left!r} != {right!r}")
+
     def test_gzip_response(self):
         body = gzip.compress(b'{"events": []}')
         result = request_json("https://example.test", opener=lambda *a, **k: FakeResponse(body))
