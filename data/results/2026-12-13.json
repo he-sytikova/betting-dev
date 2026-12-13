@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
   "date": "2026-12-13",
-  "generated_at_utc": "2026-12-13T05:38:52.013148Z",
-  "results": []
+  "generated_at_utc": "2026-12-13T06:01:45.427779Z",
+  "results": [
+    {
+      "event_id": "s9-99.779173772",
+      "time": "2026-12-13T04:00:00.000Z",
+      "league": "Japan. J-League",
+      "home": "Yokohama F. Marinos",
+      "away": "V-Varen Nagasaki",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779173949",
+      "time": "2026-12-13T04:00:00.000Z",
+      "league": "Japan. Japan Football League",
+      "home": "Maruyasu Okazaki",
+      "away": "Vonds Ichihara",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779173950",
+      "time": "2026-12-13T04:00:00.000Z",
+      "league": "Japan. J3 League",
+      "home": "Roasso Kumamoto",
+      "away": "Zweigen Kanazawa",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779173951",
+      "time": "2026-12-13T04:00:00.000Z",
+      "league": "Japan. J-League Division 2",
+      "home": "Montedio Yamagata",
+      "away": "Vanraure Hachinohe",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
