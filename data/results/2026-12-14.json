@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at_utc": "2026-12-14T04:01:44.162152Z",
+  "results": [
+    {
+      "event_id": "s9-99.779413717",
+      "time": "2026-12-13T21:00:00.000Z",
+      "league": "Antigua and Barbuda. Premier League",
+      "home": "All Saints United",
+      "away": "Pigotts Bullets",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779413719",
+      "time": "2026-12-13T21:00:00.000Z",
+      "league": "Honduras. Liga Nacional",
+      "home": "Marathon",
+      "away": "Motagua",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779413720",
+      "time": "2026-12-13T21:00:00.000Z",
+      "league": "El Salvador. Reserve League",
+      "home": "Alianza San Salvador II",
+      "away": "INCA Aruba II",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 6,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779413721",
+      "time": "2026-12-13T21:00:00.000Z",
+      "league": "Chile Cup",
+      "home": "Colo-Colo",
+      "away": "Universidad de Chile",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
+}
