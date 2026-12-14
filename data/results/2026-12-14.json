@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "generated_at_utc": "2026-12-14T13:57:03.564287Z",
+  "generated_at_utc": "2026-12-14T14:02:30.759022Z",
   "results": [
+    {
+      "event_id": "s9-99.779550403",
+      "time": "2026-12-14T12:00:00.000Z",
+      "league": "Kenya. Super League",
+      "home": "Equity",
+      "away": "Mfalme",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
     {
       "event_id": "s9-99.779550404",
       "time": "2026-12-14T12:00:00.000Z",
       "league": "Thailand. 2nd Division",
       "home": "Police Tero",
       "away": "Chiangmai United",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779552741",
+      "time": "2026-12-14T12:05:00.000Z",
+      "league": "Saudi Arabia. Division 2",
+      "home": "Al-Batin",
+      "away": "Al-Sahel Al-Qatif",
       "source": "Euro365",
       "status": "finished",
       "home_goals": 0,
