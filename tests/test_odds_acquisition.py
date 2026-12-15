@@ -190,6 +190,20 @@ class CommonTests(unittest.TestCase):
         for left, right in pairs:
             self.assertEqual(normalize_team(left), normalize_team(right), f"{left!r} != {right!r}")
 
+    def test_weekend_2026_12_15_aliases(self):
+        # Аудит no_line_match за 15.12.2026: 4 несопоставленные записи из 16 —
+        # Dunfermline–Greenock Morton присутствовал у всех четырёх БК.
+        # Ключи кириллицей проверяются в исходном написании БК (й/ё на входе).
+        pairs = [
+            ("Dunfermline Athletic", "Dunfermline"),
+            ("Greenock Morton", "Мортон"),
+            ("Данфермлайн", "Dunfermline"),   # Tennisi
+            ("Данфермлаин Атлетик", "Dunfermline"),  # Winline (их написание)
+            ("Гринок Мортон", "Greenock Morton"),
+        ]
+        for left, right in pairs:
+            self.assertEqual(normalize_team(left), normalize_team(right), f"{left!r} != {right!r}")
+
     def test_gzip_response(self):
         body = gzip.compress(b'{"events": []}')
         result = request_json("https://example.test", opener=lambda *a, **k: FakeResponse(body))
