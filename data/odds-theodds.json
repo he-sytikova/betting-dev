@@ -1,58 +1,48 @@
 {
  "date": "2026-12-15",
- "fetchedAt": "2026-12-15T04:55:08.520473+00:00",
+ "fetchedAt": "2026-12-15T21:02:18.657568+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 220,
-  "remaining": 280
+  "used": 222,
+  "remaining": 278
  },
  "matches": [
   {
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
    "commenceTime": "2026-12-15T19:45:00Z",
-   "bookmakers": 11,
+   "bookmakers": 10,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.46,
-       "under": 2.62
+       "over": 1.34,
+       "under": 2.75
       },
       "max": {
-       "over": 1.46,
-       "under": 2.62
+       "over": 1.36,
+       "under": 2.75
       }
      },
      "3.0": {
       "avg": {
        "over": 1.73,
-       "under": 2.03
+       "under": 2.033
       },
       "max": {
-       "over": 1.73,
-       "under": 2.03
-      }
-     },
-     "3.25": {
-      "avg": {
-       "over": 2.01,
-       "under": 1.85
-      },
-      "max": {
-       "over": 2.01,
-       "under": 1.85
+       "over": 1.76,
+       "under": 2.17
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.166,
-       "under": 1.607
+       "over": 2.63,
+       "under": 1.427
       },
       "max": {
-       "over": 2.23,
-       "under": 1.65
+       "over": 2.98,
+       "under": 1.48
       }
      }
     }
@@ -64,47 +54,37 @@
    "home": "Doncaster Rovers",
    "away": "Oxford United",
    "commenceTime": "2026-12-15T19:45:00Z",
-   "bookmakers": 12,
+   "bookmakers": 10,
    "markets": {
     "totals": {
-     "2.5": {
+     "0.5": {
       "avg": {
-       "over": 1.656,
-       "under": 2.111
+       "over": 1.35,
+       "under": 2.62
       },
       "max": {
-       "over": 1.72,
-       "under": 2.26
+       "over": 1.35,
+       "under": 2.62
       }
      },
-     "2.75": {
+     "1.0": {
       "avg": {
-       "over": 1.88,
-       "under": 1.98
+       "over": 1.833,
+       "under": 1.913
       },
       "max": {
-       "over": 1.88,
-       "under": 1.98
+       "over": 1.87,
+       "under": 2.07
       }
      },
-     "3.0": {
+     "1.5": {
       "avg": {
-       "over": 2.11,
-       "under": 1.68
-      },
-      "max": {
-       "over": 2.11,
-       "under": 1.68
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.62,
+       "over": 2.582,
        "under": 1.45
       },
       "max": {
-       "over": 2.62,
-       "under": 1.45
+       "over": 3.15,
+       "under": 1.47
       }
      }
     }
@@ -116,17 +96,37 @@
    "home": "Peterborough United",
    "away": "Notts County",
    "commenceTime": "2026-12-15T19:45:00Z",
-   "bookmakers": 12,
+   "bookmakers": 10,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.827,
-       "under": 1.908
+       "over": 1.33,
+       "under": 2.72
       },
       "max": {
-       "over": 1.91,
-       "under": 2.0
+       "over": 1.33,
+       "under": 2.72
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.787,
+       "under": 1.97
+      },
+      "max": {
+       "over": 1.82,
+       "under": 2.14
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.702,
+       "under": 1.404
+      },
+      "max": {
+       "over": 2.96,
+       "under": 1.48
       }
      }
     }
@@ -137,18 +137,48 @@
   {
    "home": "Colchester United",
    "away": "Port Vale",
-   "commenceTime": "2026-12-15T19:45:00Z",
-   "bookmakers": 13,
+   "commenceTime": "2026-12-15T19:44:00Z",
+   "bookmakers": 11,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.969,
-       "under": 1.759
+       "over": 1.39,
+       "under": 3.45
       },
       "max": {
-       "over": 2.04,
-       "under": 1.85
+       "over": 1.39,
+       "under": 3.45
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.68,
+       "under": 1.99
+      },
+      "max": {
+       "over": 1.68,
+       "under": 1.99
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.12,
+       "under": 1.72
+      },
+      "max": {
+       "over": 2.12,
+       "under": 1.72
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.455,
+       "under": 1.45
+      },
+      "max": {
+       "over": 2.6,
+       "under": 1.55
       }
      }
     }
