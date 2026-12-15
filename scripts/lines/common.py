@@ -796,6 +796,13 @@ def normalize_team(value: Any) -> str:
         "насьонал мадеира": "nacional madeira",
         "гезтепе измир": "goztepe",
         "коньяспор": "konyaspor",
+        # День 15.12.2026 (аудит: 4 no_line_match из 16 записей matching —
+        # Dunfermline–Greenock Morton; матч есть у всех четырёх БК).
+        "dunfermline athletic": "dunfermline",
+        "данфермлаин атлетик": "dunfermline",
+        "данфермлаин": "dunfermline",
+        "гринок мортон": "greenock morton",
+        "мортон": "greenock morton",
     }
     return aliases.get(text, text)
 
