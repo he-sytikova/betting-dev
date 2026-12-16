@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T04:02:03.713599Z",
+  "results": [
+    {
+      "event_id": "s9-99.779926672",
+      "time": "2026-12-15T22:00:00.000Z",
+      "league": "Copa Argentina. Reserve",
+      "home": "Ca Talleres de Cordoba II",
+      "away": "Racing Club de Avellaneda II",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779926178",
+      "time": "2026-12-15T22:00:01.000Z",
+      "league": "Brazil. Nova Odessa Championship. Division 1",
+      "home": "Desportivo Deli",
+      "away": "Triunfo Nova Odessa",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.779937191",
+      "time": "2026-12-15T23:00:01.000Z",
+      "league": "Brazil. Copa Interbairros Macae",
+      "home": "Sol y Mar",
+      "away": "Cajueiros",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
+}
