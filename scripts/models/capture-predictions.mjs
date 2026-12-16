@@ -18,7 +18,10 @@ const records = [];
 const specs = [
   { key: "goals", url: base + "goals-model.html", selector: "#goals-internal-rows tr", empty: "#goals-internal-empty" },
   { key: "corners-cards", url: base + "model-v1.html", selector: "#internal-rows tr", empty: "#internal-empty" },
-  { key: "stats", url: base + "stats-model.html", selector: "#stats-internal-rows tr", empty: "#stats-internal-empty" }
+  { key: "stats", url: base + "stats-model.html", selector: "#stats-internal-rows tr", empty: "#stats-internal-empty" },
+  // Еврокубковая страница исходов: оценивается по фактам BSD
+  // (evaluate-ledger-vs-dataset.mjs, модель "euro").
+  { key: "euro", url: base + "euro-model.html", selector: "#euro-rows tr", empty: "#euro-empty" }
 ];
 
 function parseMoscowDate(value) {

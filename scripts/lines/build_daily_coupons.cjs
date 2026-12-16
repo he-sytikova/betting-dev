@@ -49,11 +49,27 @@ function fairTwoWay(selectedOdds, oppositeOdds) {
   return selected / (selected + 1 / oppositeOdds);
 }
 
+// Денежная политика по рынкам (решение владельца от 16.12.2026).
+// Фокус-лист построен на собственных валидациях:
+// - Угловые и ЖК: walk-forward 2023–2026, модель значимо лучше лиговой
+//   базовой на всех рабочих линиях (Holm p = 0.003), ECE ~0.013–0.028 —
+//   денежные купоны с пониженным EV-порогом 1.02.
+// - Еврокубки: внутренняя модель лучше базовой (val logloss 0.983 vs 1.034) —
+//   стандартный порог 1.03.
+// Метки вне списка (Голы, Лига наций): бэктест против закрывающей линии
+// преимущества не нашёл (ROI теста −7.6…−9.9%) — только инфо-статус,
+// в денежные купоны не допускаются (info_only_market).
+const MONEY_EV_MIN = {
+  'Угловые': 1.02,
+  'ЖК': 1.02,
+  'Еврокубки': 1.03,
+};
+
 // Рынки с ценами только для отображения (решение владельца от 24.11.2026):
 // котировки показываем в претендентах, но в денежные купоны не допускаем —
 // evaluatePrice по-прежнему отклоняет их как market_not_confirmed.
+// ЖК исключены 16.12.2026 — переведены в фокус-лист MONEY_EV_MIN.
 const DISPLAY_ONLY_TOTALS = {
-  'ЖК': 'TOTAL_CARDS',
   'Фолы': 'TOTAL_FOULS',
   'Удары в створ': 'TOTAL_SHOTS_ON_TARGET',
   'Удары': 'TOTAL_SHOTS',
@@ -61,7 +77,7 @@ const DISPLAY_ONLY_TOTALS = {
 
 function marketForCandidate(candidate) {
   const displayOnlyFamily = candidate ? DISPLAY_ONLY_TOTALS[candidate.modelLabel] : undefined;
-  if (!candidate || (!['Голы', 'Лига наций', 'Угловые', 'Еврокубки'].includes(candidate.modelLabel) && !displayOnlyFamily)) return null;
+  if (!candidate || (!['Голы', 'Лига наций', 'Угловые', 'ЖК', 'Еврокубки'].includes(candidate.modelLabel) && !displayOnlyFamily)) return null;
   const outcome = { П1: 'home', Х: 'draw', П2: 'away' }[candidate.label];
   if (outcome) return { kind: 'outcome', side: candidate.label, outcome };
   if (['1X', '12', 'X2'].includes(candidate.label)) {
@@ -75,9 +91,9 @@ function marketForCandidate(candidate) {
   if (displayOnlyFamily) {
     if (side.startsWith('ИТ')) return null;
     family = displayOnlyFamily;
-  } else if (candidate.modelLabel === 'Угловые') {
+  } else if (candidate.modelLabel === 'Угловые' || candidate.modelLabel === 'ЖК') {
     if (side.startsWith('ИТ')) return null;
-    family = 'TOTAL_CORNERS';
+    family = candidate.modelLabel === 'Угловые' ? 'TOTAL_CORNERS' : 'TOTAL_CARDS';
   } else if (side.endsWith('1')) {
     family = 'IT_HOME_GOALS';
   } else if (side.endsWith('2')) {
@@ -157,9 +173,15 @@ function evaluatePrice(candidate, line) {
   }
   const market = marketForCandidate(candidate);
   if (!market) return { rejection: rejection(candidate, 'market_not_confirmed') };
-  // Display-only рынки (ЖК, фолы, удары): цена показывается в претендентах,
+  // Display-only рынки (фолы, удары): цена показывается в претендентах,
   // но в денежные купоны рынок не допускается — как и прежде, market_not_confirmed.
   if (market.displayOnly) return { rejection: rejection(candidate, 'market_not_confirmed', { market_key: market.key }) };
+  // Модели вне фокус-листа (Голы, Лига наций): против закрывающей линии
+  // преимущества нет — цена остаётся в претендентах, в купоны не допускаем.
+  const evMin = MONEY_EV_MIN[candidate.modelLabel];
+  if (!Number.isFinite(evMin)) {
+    return { rejection: rejection(candidate, 'info_only_market', { market_key: market.key || '1X2' }) };
+  }
   if (market.kind === 'total' && Number.isInteger(market.line)) {
     return { rejection: rejection(candidate, 'integer_two_way_line', { market_key: market.key }) };
   }
@@ -191,7 +213,8 @@ function evaluatePrice(candidate, line) {
     }
   }
 
-  const minimum = board.minimumOdds(p);
+  const exactMin = evMin / p;
+  const minimum = { exact: exactMin, step: Math.ceil((exactMin - 1e-12) * 100) / 100 };
   const ev = p * odds;
   const deltaPp = (p - fair) * 100;
   const details = {
@@ -202,11 +225,12 @@ function evaluatePrice(candidate, line) {
     fair,
     delta_pp: deltaPp,
     ev,
+    ev_min: evMin,
     o_min_exact: minimum.exact,
     o_min_step: minimum.step,
   };
   let reason = null;
-  if (ev < board.EV_MIN - EPS) reason = 'ev_below_threshold';
+  if (ev < evMin - EPS) reason = 'ev_below_threshold';
   else if (Math.abs(deltaPp) >= DELTA_LIMIT_PP - EPS) reason = 'delta_anomaly';
   else if (market.over && p < fair - EPS) reason = 'over_below_market';
   else if (odds < minimum.step - EPS) reason = 'odds_below_minimum';
@@ -534,6 +558,7 @@ function buildArtifact(input) {
       rejection_reasons: counts,
       no_price: noPrice,
       sessions: selected.sessions,
+      money_ev_min: { ...MONEY_EV_MIN },
     },
     sources: Object.fromEntries(BOOKMAKERS.map(name => [name, {
       status: snapshots?.[name]?.status || 'source_unavailable',
@@ -625,7 +650,7 @@ function main(argv) {
 if (require.main === module) main(process.argv.slice(2));
 
 module.exports = {
-  BOOKMAKERS, SINGLE_LIMIT, DOUBLE_LIMIT, DELTA_LIMIT_PP,
+  BOOKMAKERS, SINGLE_LIMIT, DOUBLE_LIMIT, DELTA_LIMIT_PP, MONEY_EV_MIN, DISPLAY_ONLY_TOTALS,
   fairFrom1x2, fairTwoWay, marketForCandidate, candidateOdds, evaluatePrice, noPriceReason,
   fixtureModelKeys, buildMatchIndex, indexLines, dedupeEligible,
   teamKey, selectDoubles, selectSessionCoupons, buildArtifact, loadModels,

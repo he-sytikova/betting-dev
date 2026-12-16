@@ -31,6 +31,7 @@ import re
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 API = "https://sports.bzzoiro.com/api/v2"
@@ -321,6 +322,28 @@ def attach_stats(token: str, matches: list, sample: int = 0, verbose_payloads: i
 attach_stats._stats_path = None
 
 
+def season_file(output_dir: Path, comp: str, year: int) -> Path:
+    return output_dir / f"bsd_{comp.lower()}_{year}.json"
+
+
+def should_skip_season(output_dir: Path, comp: str, year: int,
+                       current_season_year: int, skip_enabled: bool) -> list:
+    """Возвращает закэшированные матчи завершённого сезона, если его файл уже
+    скачан (прошлые сезоны не меняются); иначе None. Текущий сезон никогда
+    не пропускается."""
+    if not skip_enabled or year >= current_season_year:
+        return None
+    out = season_file(output_dir, comp, year)
+    if not out.exists():
+        return None
+    try:
+        cached = json.loads(out.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return None
+    matches = cached.get("matches") or []
+    return matches or None
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
@@ -331,6 +354,12 @@ def main():
     parser.add_argument("--with-stats", action="store_true",
                         help="Догружать /events/{id}/statistics/ (угловые, ЖК, КК) "
                              "для всех матчей; ~3300 запросов, вписывается в дневной лимит.")
+    parser.add_argument("--skip-existing-seasons", action="store_true",
+                        help="Пропускать завершённые сезоны, чей файл уже лежит в "
+                             "--output-dir (содержимое прошлых сезонов не меняется). "
+                             "Текущий сезон всегда скачивается заново. Нужен для "
+                             "еженедельного retrain в связке с actions/cache: полная "
+                             "выгрузка со статистикой иначе превышает таймаут job.")
     parser.add_argument("--stats-sample", type=int, default=0,
                         help="Режим разведки формата: статистика только для N последних "
                              "матчей каждого сезона, сырые ответы печатаются в лог.")
@@ -348,12 +377,26 @@ def main():
     print("league ids:", league_ids)
 
     downloaded = 0
+    skipped_existing = 0
     team_names = set()
+    # Текущий сезон: еврокубковый сезон начинается в июле.
+    today = datetime.now(timezone.utc)
+    current_season_year = today.year if today.month >= 7 else today.year - 1
     for comp in args.competitions:
         time.sleep(PAUSE)
         seasons = resolve_seasons(token, league_ids[comp], args.since)
         print(f"{comp}: seasons {[s['year'] for s in seasons]}")
         for s in seasons:
+            cached_matches = should_skip_season(args.output_dir, comp, s["year"],
+                                                current_season_year,
+                                                args.skip_existing_seasons)
+            if cached_matches is not None:
+                skipped_existing += len(cached_matches)
+                team_names.update(n for m in cached_matches for n in (m["home"], m["away"]))
+                print(f"  {s['year']}: skipped, existing file "
+                      f"{season_file(args.output_dir, comp, s['year']).name} "
+                      f"({len(cached_matches)} matches)")
+                continue
             time.sleep(PAUSE)
             events = download_season(token, s["id"])
             matches = []
@@ -368,7 +411,7 @@ def main():
                                    verbose_payloads=2 if args.stats_sample else 0)
                 print(f"  {s['year']}: stats ok={cov['ok']}/{cov['requested']} "
                       f"corners={cov['corners']} cards={cov['cards']} errors={cov['errors']}")
-            out = args.output_dir / f"bsd_{comp.lower()}_{s['year']}.json"
+            out = season_file(args.output_dir, comp, s["year"])
             out.write_text(json.dumps({"competition": comp, "seasonYear": s["year"],
                                        "matches": matches}, ensure_ascii=False),
                            encoding="utf-8")
@@ -377,9 +420,10 @@ def main():
                   + ("" if len(matches) == len(events)
                      else f" (skipped {len(events) - len(matches)} unfinished/no-score)"))
 
-    if not downloaded:
+    if not downloaded and not skipped_existing:
         raise SystemExit("No euro-cup matches downloaded from BSD; check BSD_TOKEN and league ids")
-    print(f"\ntotal matches: {downloaded}, unique teams: {len(team_names)}")
+    print(f"\ntotal matches: {downloaded} downloaded, {skipped_existing} from existing "
+          f"season files, unique teams: {len(team_names)}")
     print("teams:", sorted(team_names))
 
 

@@ -75,6 +75,45 @@ class DownloaderNormalizeTest(unittest.TestCase):
         self.assertIsNone(downloader.normalize_event(ev, "CL", 2025))
 
 
+class DownloaderSkipExistingTest(unittest.TestCase):
+    """Инкрементальный режим еженедельного retrain: завершённые сезоны с
+    существующим файлом пропускаются, текущий сезон качается всегда."""
+
+    def _write(self, directory, comp, year, matches):
+        payload = {"competition": comp, "seasonYear": year, "matches": matches}
+        (directory / f"bsd_{comp.lower()}_{year}.json").write_text(
+            json.dumps(payload), encoding="utf-8")
+
+    def test_past_season_with_file_is_skipped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            matches = [{"home": "A", "away": "B"}]
+            self._write(tmp, "CL", 2024, matches)
+            self.assertEqual(
+                downloader.should_skip_season(tmp, "CL", 2024, 2026, True), matches)
+
+    def test_current_season_is_never_skipped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            self._write(tmp, "CL", 2026, [{"home": "A", "away": "B"}])
+            self.assertIsNone(downloader.should_skip_season(tmp, "CL", 2026, 2026, True))
+
+    def test_missing_or_empty_file_is_not_skipped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            self.assertIsNone(downloader.should_skip_season(tmp, "CL", 2024, 2026, True))
+            self._write(tmp, "CL", 2024, [])
+            self.assertIsNone(downloader.should_skip_season(tmp, "CL", 2024, 2026, True))
+            (tmp / "bsd_cl_2024.json").write_text("not json", encoding="utf-8")
+            self.assertIsNone(downloader.should_skip_season(tmp, "CL", 2024, 2026, True))
+
+    def test_flag_disabled_means_full_download(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            self._write(tmp, "CL", 2024, [{"home": "A", "away": "B"}])
+            self.assertIsNone(downloader.should_skip_season(tmp, "CL", 2024, 2026, False))
+
+
 class AliasMapTest(unittest.TestCase):
     @unittest.skipUnless(
         (ROOT / "data" / "corners_cards_training.csv").exists(),
