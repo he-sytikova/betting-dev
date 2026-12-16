@@ -4,10 +4,12 @@
 comp-признаки. Источник еврокубков — BSD (sports.bzzoiro.com)."""
 
 import importlib.util
+import io
 import json
 import sys
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 
 import pandas as pd
@@ -112,6 +114,72 @@ class DownloaderSkipExistingTest(unittest.TestCase):
             tmp = Path(tmp)
             self._write(tmp, "CL", 2024, [{"home": "A", "away": "B"}])
             self.assertIsNone(downloader.should_skip_season(tmp, "CL", 2024, 2026, False))
+
+
+class FetchRetryTest(unittest.TestCase):
+    """HTTP 429/5xx — временные отказы: fetch повторяет запрос с экспоненциальной
+    паузой (см. падение retrain-прогона 16.12.2026, один 429 валил выгрузку).
+    В тестах time.sleep подменён, чтобы не ждать реальных пауз."""
+
+    def _http_error(self, code):
+        import urllib.error
+        import io
+        return urllib.error.HTTPError(
+            url="http://x", code=code, msg="err", hdrs={}, fp=io.BytesIO(b""))
+
+    def _fake_response(self, payload):
+        import io
+        return io.BytesIO(json.dumps(payload).encode("utf-8"))
+
+    def _run_fetch(self, side_effects):
+        import unittest.mock as mock
+        calls = []
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(req.full_url)
+            item = side_effects[len(calls) - 1]
+            if isinstance(item, Exception):
+                raise item
+            return item
+
+        with mock.patch.object(downloader.urllib.request, "urlopen", fake_urlopen), \
+             mock.patch.object(downloader.time, "sleep", lambda s: None):
+            return downloader.fetch("/leagues/", "token"), len(calls)
+
+    def test_429_then_success_returns_payload(self):
+        payload = [{"id": 1}]
+        result, attempts = self._run_fetch(
+            [self._http_error(429), self._fake_response(payload)])
+        self.assertEqual(result, payload)
+        self.assertEqual(attempts, 2)
+
+    def test_500_then_success_returns_payload(self):
+        payload = {"ok": True}
+        result, attempts = self._run_fetch(
+            [self._http_error(503), self._fake_response(payload)])
+        self.assertEqual(result, payload)
+        self.assertEqual(attempts, 2)
+
+    def test_permanent_404_raises_immediately(self):
+        self.assertRaises(urllib.error.HTTPError,
+                          lambda: self._run_fetch([self._http_error(404)]))
+
+    def test_persistent_429_raises_after_retries(self):
+        errors = [self._http_error(429)] * 6
+        try:
+            self._run_fetch(errors)
+        except urllib.error.HTTPError as e:
+            self.assertEqual(e.code, 429)
+        else:
+            self.fail("persistent 429 must raise after retries")
+
+    def test_url_error_is_retried(self):
+        import urllib.error
+        payload = [1, 2]
+        result, attempts = self._run_fetch(
+            [urllib.error.URLError("reset"), self._fake_response(payload)])
+        self.assertEqual(result, payload)
+        self.assertEqual(attempts, 2)
 
 
 class AliasMapTest(unittest.TestCase):
