@@ -12,7 +12,9 @@ function candidate(overrides = {}) {
   return {
     time: Date.parse(`${DAY}T18:00:00Z`), modelKey: 'model|E0|newcastle|everton',
     league: 'England. Premier League', home: 'Newcastle', away: 'Everton',
-    modelLabel: 'Голы', label: '1X', probability: 0.8,
+    // Денежно-допустимая метка по умолчанию (фокус-лист от 16.12.2026);
+    // 'Голы' теперь info-only и проверяется отдельными тестами.
+    modelLabel: 'Еврокубки', label: '1X', probability: 0.8,
     oMinExact: 1.2875, oMinStep: 1.29, lineStatus: 'not_checked', ...overrides,
   };
 }
@@ -118,11 +120,20 @@ test('incomplete pairs, integer lines and unconfirmed model markets never enter 
     markets: { 'TOTAL_GOALS:2': { ТБ: 1.5, ТМ: 3 } },
   }));
   assert.equal(integer.rejection.reason, 'integer_two_way_line');
-  const cards = coupons.evaluatePrice(candidate({ modelLabel: 'ЖК', label: 'ТБ 2.5' }), line({
-    markets: { 'TOTAL_CARDS:2.5': { ТБ: 1.9, ТМ: 1.9 } },
+  // ЖК переведены в фокус-лист (решение владельца от 16.12.2026): денежный
+  // допуск с EV-порогом 1.02 по тем же правилам, что и угловые.
+  const cards = coupons.evaluatePrice(candidate({ modelLabel: 'ЖК', label: 'ТБ 2.5', probability: 0.78 }), line({
+    markets: { 'TOTAL_CARDS:2.5': { ТБ: 1.45, ТМ: 2.7 } },
   }));
-  assert.equal(cards.rejection.reason, 'market_not_confirmed');
-  assert.equal(cards.rejection.market_key, 'TOTAL_CARDS:2.5');
+  assert.ok(cards.leg, cards.rejection?.reason);
+  assert.equal(cards.leg.market_key, 'TOTAL_CARDS:2.5');
+  assert.equal(cards.leg.ev_min, 1.02);
+  // Голы и Лига наций — только инфо-статус (решение владельца от 16.12.2026):
+  // против закрывающей линии преимущества нет, в денежные купоны не допускаются.
+  const goals = coupons.evaluatePrice(candidate({ modelLabel: 'Голы' }), line());
+  assert.equal(goals.rejection.reason, 'info_only_market');
+  const nations = coupons.evaluatePrice(candidate({ modelLabel: 'Лига наций' }), line());
+  assert.equal(nations.rejection.reason, 'info_only_market');
   // Еврокубки допускаются по тем же правилам, что и клубные чемпионаты
   // (решение владельца от 24.11.2026): исходы, двойные шансы и тоталы голов.
   const euro = coupons.evaluatePrice(candidate({ modelLabel: 'Еврокубки' }), line());
@@ -138,8 +149,8 @@ test('reference candidate odds use only the exact supported market and reject in
     odds: 1.5, market_key: 'TOTAL_GOALS:2.5',
   });
   assert.equal(coupons.candidateOdds(candidate({ label: 'ТБ 3.5' }), line()), null);
-  // Display-only рынки (ЖК, фолы, удары): котировка показывается в претендентах,
-  // но evaluatePrice по-прежнему отклоняет их как market_not_confirmed.
+  // ЖК — денежный рынок фокус-листа (16.12.2026): котировка и допуск по общим
+  // правилам; display-only остаются только фолы и удары.
   const cardsLine = line({ markets: { 'TOTAL_CARDS:2.5': { ТБ: 1.9, ТМ: 1.9 } } });
   assert.deepEqual(coupons.candidateOdds(candidate({ modelLabel: 'ЖК', label: 'ТБ 2.5' }), cardsLine), {
     odds: 1.9, market_key: 'TOTAL_CARDS:2.5',
@@ -148,7 +159,7 @@ test('reference candidate odds use only the exact supported market and reject in
   assert.equal(coupons.candidateOdds(candidate({ modelLabel: 'ЖК', label: 'ИТБ1 2.5' }), cardsLine), null);
   assert.deepEqual(
     coupons.marketForCandidate(candidate({ modelLabel: 'ЖК', label: 'ТБ 2.5' })),
-    { kind: 'total', key: 'TOTAL_CARDS:2.5', side: 'ТБ', opposite: 'ТМ', line: 2.5, over: true, displayOnly: true },
+    { kind: 'total', key: 'TOTAL_CARDS:2.5', side: 'ТБ', opposite: 'ТМ', line: 2.5, over: true, displayOnly: false },
   );
   assert.deepEqual(
     coupons.marketForCandidate(candidate({ modelLabel: 'Фолы', label: 'ТМ 20.5' })),
@@ -346,11 +357,11 @@ function goalsModel() {
   };
 }
 
-function clubOnlyModel(market) {
+function clubOnlyModel(market, intercept = Math.log(20), lines = [10.5]) {
   const model = goalsModel();
   model.models = {
     [market]: {
-      type: 'poisson', features: [], coefficients: [], intercept: Math.log(20), lines: [10.5],
+      type: 'poisson', features: [], coefficients: [], intercept, lines,
     },
   };
   return model;
@@ -542,36 +553,30 @@ test('artifact summary counts price-less candidates by reason', () => {
 test('end-to-end artifact joins only exact gated audit identities and passes homepage normalization', () => {
   const fixture = {
     time: `${DAY}T18:00:00.000Z`, league: 'England. Premier League',
-    home: 'Newcastle United', away: 'Everton FC', modelCoverage: 'goals',
+    home: 'Newcastle United', away: 'Everton FC', modelCoverage: 'cornersCards',
   };
   const data = { date: DAY, predictions: [fixture] };
+  // lambda угловых = 11 → p(ТБ 8.5) ≈ 0.768 (фокус-лист, порог EV 1.02).
   const models = {
-    goals: goalsModel(), cornersCards: null, stats: null,
+    goals: null, cornersCards: clubOnlyModel('corners', Math.log(11), [8.5]), stats: null,
     nations: { competitions: [], teamAliases: {}, teams: {} },
   };
   const expectedCandidates = board.buildCandidates(data, models, Date.parse(NOW));
   assert.ok(expectedCandidates.length > 0);
   assert.ok(expectedCandidates.every(row => row.modelKey === 'model|E0|newcastle|everton'));
+  assert.ok(expectedCandidates.every(row => row.modelLabel === 'Угловые'));
   const matching = ['Fonbet', 'Marathonbet', 'Winline'].map((bookmaker, index) => ({
     bookmaker, fixture_key: 'newcastle united|everton fc|2026-01-01',
     home: fixture.home, away: fixture.away, time: fixture.time, status: 'matched', match_id: String(100 + index),
   }));
-  const enrichedLine = line({
-    markets: {
-      ...line().markets,
-      'IT_AWAY_GOALS:1.5': { ИТБ2: 8, ИТМ2: 1.1 },
-    },
+  const cornerLine = (bookmaker, matchId, over, under) => line({
+    bookmaker, match_id: matchId,
+    markets: { 'TOTAL_CORNERS:8.5': { ТБ: over, ТМ: under } },
   });
   const snapshots = {
-    Fonbet: { status: 'ok', captured_at_utc: NOW, matches: [enrichedLine] },
-    Marathonbet: { status: 'ok', captured_at_utc: NOW, matches: [line({
-      bookmaker: 'Marathonbet', match_id: '101',
-      markets: { ...line().markets, DC: { ...line().markets.DC, '1X': 1.5 } },
-    })] },
-    Winline: { status: 'ok', captured_at_utc: NOW, matches: [line({
-      bookmaker: 'Winline', match_id: '102',
-      markets: { ...line().markets, DC: { ...line().markets.DC, '1X': 1.55 } },
-    })] },
+    Fonbet: { status: 'ok', captured_at_utc: NOW, matches: [cornerLine('Fonbet', '100', 1.4, 2.9)] },
+    Marathonbet: { status: 'ok', captured_at_utc: NOW, matches: [cornerLine('Marathonbet', '101', 1.45, 2.8)] },
+    Winline: { status: 'ok', captured_at_utc: NOW, matches: [cornerLine('Winline', '102', 1.5, 2.7)] },
   };
   const result = coupons.buildArtifact({
     date: DAY, data, models, gated: { generatedAt: NOW, fixtures: [fixture] },
@@ -579,6 +584,7 @@ test('end-to-end artifact joins only exact gated audit identities and passes hom
   });
   assert.equal(result.artifact.data_status, 'ok');
   assert.ok(result.artifact.prepared_coupons.length > 0);
+  assert.deepEqual(result.artifact.summary.money_ev_min, { 'Угловые': 1.02, 'ЖК': 1.02, 'Еврокубки': 1.03 });
   const normalized = board.normalizeCoupons(result.artifact);
   assert.equal(normalized.rejected.length, 0);
   assert.equal(normalized.coupons.length, result.artifact.prepared_coupons.length);
@@ -589,22 +595,22 @@ test('end-to-end artifact joins only exact gated audit identities and passes hom
     for (const leg of coupon.legs) assert.ok(probabilities.has(leg.p_model));
   }
   assert.equal(result.artifact.summary.sessions.session4.eligible_legs > 0, true);
-  const prices = result.artifact.candidate_prices.filter(row => row.label === '1X');
+  const prices = result.artifact.candidate_prices.filter(row => row.label === 'ТБ 8.5');
   assert.deepEqual(prices.map(row => row.bookmaker), ['Fonbet', 'Marathonbet', 'Winline']);
   const best = prices.find(row => row.bookmaker === 'Winline');
   assert.ok(best);
   assert.equal(best.match_id, '102');
-  assert.equal(best.market_key, 'DC');
-  assert.equal(best.odds, 1.55);
+  assert.equal(best.market_key, 'TOTAL_CORNERS:8.5');
+  assert.equal(best.odds, 1.5);
   assert.equal(best.model_key, 'model|E0|newcastle|everton');
   assert.equal(best.time, fixture.time);
   assert.equal(result.artifact.summary.candidate_prices, result.artifact.candidate_prices.length);
   const merged = board.mergeCandidatePrices(expectedCandidates, result.artifact);
-  assert.equal(merged.find(row => row.label === '1X').bestOdds, 1.55);
-  assert.equal(merged.find(row => row.label === '1X').bestBookmaker, 'Winline');
-  assert.equal(merged.find(row => row.label === '1X').bookmakerPrices.Fonbet.odds, 1.4);
-  assert.equal(merged.find(row => row.label === '1X').bookmakerPrices.Marathonbet.odds, 1.5);
-  assert.equal(merged.find(row => row.label === '1X').bookmakerPrices.Winline.odds, 1.55);
+  assert.equal(merged.find(row => row.label === 'ТБ 8.5').bestOdds, 1.5);
+  assert.equal(merged.find(row => row.label === 'ТБ 8.5').bestBookmaker, 'Winline');
+  assert.equal(merged.find(row => row.label === 'ТБ 8.5').bookmakerPrices.Fonbet.odds, 1.4);
+  assert.equal(merged.find(row => row.label === 'ТБ 8.5').bookmakerPrices.Marathonbet.odds, 1.45);
+  assert.equal(merged.find(row => row.label === 'ТБ 8.5').bookmakerPrices.Winline.odds, 1.5);
 });
 
 test('duplicate fixture identities prefer the matched bookmaker line over an earlier no-match', () => {
@@ -652,6 +658,23 @@ test('minimum rounded price remains a separate filter after exact EV passes', ()
   assert.ok(result.rejection.ev >= 1.03);
 });
 
+test('focus markets admit EV >= 1.02 while euro cups keep the 1.03 bar', () => {
+  // Один и тот же EV = 1.0275: угловые (фокус-лист, порог 1.02) проходят,
+  // еврокубковый тотал голов (порог 1.03) — нет.
+  const corner = coupons.evaluatePrice(candidate({
+    modelLabel: 'Угловые', label: 'ТБ 10.5', probability: 0.75,
+  }), line({ markets: { 'TOTAL_CORNERS:10.5': { ТБ: 1.37, ТМ: 3.2 } } }));
+  assert.ok(corner.leg, corner.rejection?.reason);
+  assert.ok(Math.abs(corner.leg.ev - 1.0275) < 1e-12);
+  assert.equal(corner.leg.ev_min, 1.02);
+  assert.equal(corner.leg.o_min_step, 1.36);
+  const euro = coupons.evaluatePrice(candidate({ label: 'ТБ 2.5', probability: 0.75 }), line({
+    markets: { 'TOTAL_GOALS:2.5': { ТБ: 1.37, ТМ: 3.2 } },
+  }));
+  assert.equal(euro.rejection.reason, 'ev_below_threshold');
+  assert.equal(euro.rejection.ev_min, 1.03);
+});
+
 test('team goals and corner candidates map only to their confirmed statistic and line', () => {
   const team = coupons.evaluatePrice(candidate({ label: 'ИТМ2 1.5' }), line({
     markets: { 'IT_AWAY_GOALS:1.5': { ИТБ2: 3, ИТМ2: 1.5 } },
@@ -694,7 +717,7 @@ function euroStatsOnlyModel() {
   };
 }
 
-test('euro stats fixture reaches corner prices and money coupons; cards stay display-only', () => {
+test('euro stats fixture reaches corner and card prices and money coupons', () => {
   const fixture = {
     time: `${DAY}T18:00:00.000Z`, league: 'UEFA Champions League',
     home: 'Real Madrid', away: 'PSV', modelCoverage: 'euroStats',
@@ -720,9 +743,13 @@ test('euro stats fixture reaches corner prices and money coupons; cards stay dis
   assert.ok(cardCandidates.length > 0);
   assert.ok(cornerCandidates.every(row => row.modelKey === 'eurostats|CL|real-madrid|psv'));
 
-  // Линия, согласованная с моделью (lambda угловых = 11, p(ТБ 8.5) ≈ 0.768).
+  // Линия, согласованная с моделью (lambda угловых = 11, p(ТБ 8.5) ≈ 0.768;
+  // lambda ЖК = 4.5, p(ТБ 2.5) ≈ 0.826).
   const cornerLine = line({
-    markets: { 'TOTAL_CORNERS:8.5': { ТБ: 1.4, ТМ: 2.9 } },
+    markets: {
+      'TOTAL_CORNERS:8.5': { ТБ: 1.4, ТМ: 2.9 },
+      'TOTAL_CARDS:2.5': { ТБ: 1.35, ТМ: 3.1 },
+    },
   });
   const snapshots = Object.fromEntries(['Fonbet', 'Marathonbet', 'Winline'].map((bookmaker, i) => [bookmaker, {
     status: 'ok', captured_at_utc: NOW,
@@ -746,9 +773,11 @@ test('euro stats fixture reaches corner prices and money coupons; cards stay dis
     .filter(leg => leg.model === 'Угловые');
   assert.ok(cornerLegs.length > 0);
   assert.ok(cornerLegs.every(leg => leg.market_key === 'TOTAL_CORNERS:8.5'));
-  // ЖК остаются display-only и в денежные купоны не допускаются.
-  assert.ok(result.diagnostics.rejected.some(
-    row => row.model === 'ЖК' && row.reason === 'market_not_confirmed'));
-  assert.equal(result.artifact.prepared_coupons.flatMap(coupon => coupon.legs)
-    .filter(leg => leg.model === 'ЖК').length, 0);
+  // ЖК — денежный рынок фокус-листа (16.12.2026): допускаются по тем же
+  // правилам, что и угловые, с EV-порогом 1.02.
+  const cardLegs = result.artifact.prepared_coupons.flatMap(coupon => coupon.legs)
+    .filter(leg => leg.model === 'ЖК');
+  assert.ok(cardLegs.length > 0);
+  assert.ok(cardLegs.every(leg => leg.market_key === 'TOTAL_CARDS:2.5'));
+  assert.ok(cardLegs.every(leg => leg.ev_min === 1.02));
 });
