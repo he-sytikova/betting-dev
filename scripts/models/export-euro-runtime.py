@@ -140,7 +140,7 @@ FEED_VARIANTS = {
     "FC Porto": ["Porto"],
     "PSV": ["PSV", "PSV Eindhoven"],
     "Viking FK": ["Viking"],
-    "Paphos FC": ["Paphos"],
+    "Paphos FC": ["Paphos", "Pafos"],
     "Sabah FK": ["Sabah"],
     # ЛЕ/ЛК: варианты названий команд из фидов.
     "Rangers FC": ["Rangers"],
@@ -170,6 +170,25 @@ FEED_VARIANTS = {
     "İstanbul Başakşehir FK": ["İstanbul Başakşehir", "Istanbul Basaksehir",
                                "Başakşehir", "Basaksehir"],
     "Sivasspor": ["Sivasspor"],
+    # ЛК-матчдэй 17.12.2026 (аудит страницы «Прогнозы на завтра»: 13 из 18
+    # матчей ЛК не получали оценку — написания Euro365 не совпадали ни с одним
+    # зарегистрированным вариантом; все команды в модели есть). Ключи — BSD-
+    # имена команд из data/euro_cups_model.json (поле bsdName).
+    "AGF": ["AGF Aarhus", "Aarhus"],
+    "FK Borac Banja Luka": ["Borac Banja Luka"],
+    "KF Egnatia": ["Egnatia"],
+    "FC Iberia 1999": ["Iberia 1999"],
+    "FK Jablonec": ["Jablonec"],
+    "FC Lugano": ["Lugano"],
+    "Mjällby AIF": ["Mjallby"],
+    "FC Nordsjælland": ["Nordsjaelland", "FC Nordsjaelland"],
+    "Sint-Truidense VV": ["Sint-Truidense"],
+    "FC Twente": ["Twente"],
+    "FK Kauno Žalgiris": ["Zalgiris Kaunas"],
+    "Universitatea Craiova": ["CS Universitatea Craiova"],
+    "FC Midtjylland": ["Midtjylland"],
+    "FC Thun": ["Thun"],
+    "HNK Hajduk Split": ["Hajduk Split"],
 }
 
 
