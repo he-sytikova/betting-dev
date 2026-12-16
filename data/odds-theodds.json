@@ -1,38 +1,38 @@
 {
  "date": "2026-12-16",
- "fetchedAt": "2026-12-16T13:03:08.147521+00:00",
+ "fetchedAt": "2026-12-16T18:49:30.930560+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 225,
-  "remaining": 275
+  "used": 226,
+  "remaining": 274
  },
  "matches": [
   {
    "home": "Atromitos Athens",
    "away": "AEK Athens",
-   "commenceTime": "2026-12-16T17:00:00Z",
-   "bookmakers": 12,
+   "commenceTime": "2026-12-16T17:01:00Z",
+   "bookmakers": 9,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.686,
-       "under": 2.041
+       "over": 2.05,
+       "under": 1.8
       },
       "max": {
-       "over": 1.73,
-       "under": 2.15
+       "over": 2.05,
+       "under": 1.8
       }
      },
-     "2.75": {
+     "3.5": {
       "avg": {
-       "over": 1.91,
-       "under": 1.92
+       "over": 4.566,
+       "under": 1.135
       },
       "max": {
-       "over": 1.91,
-       "under": 1.96
+       "over": 5.1,
+       "under": 1.22
       }
      }
     }
