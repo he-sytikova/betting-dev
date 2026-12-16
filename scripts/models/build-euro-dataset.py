@@ -315,6 +315,17 @@ def load_euro_matches(bsd_dir: Path) -> list:
         for path in sorted(bsd_dir.glob(f"{spec['prefix']}_*.json")):
             data = json.loads(path.read_text(encoding="utf-8"))
             for m in data.get("matches", []):
+                # Пропускаем записи без валидного счёта: технические маркеры
+                # аннулированных/перенесённых матчей (отрицательные значения,
+                # нечисловые поля) ломают Poisson-обучение (HalfPoissonLoss
+                # требует y >= 0) — падение export-euro-runtime 14.12.2026.
+                try:
+                    home_goals = int(m["home_goals"])
+                    away_goals = int(m["away_goals"])
+                except (TypeError, ValueError):
+                    continue
+                if home_goals < 0 or away_goals < 0:
+                    continue
                 matches.append({
                     "date": pd.Timestamp(m["date"]),
                     "season": str(m["season"]),
@@ -324,8 +335,8 @@ def load_euro_matches(bsd_dir: Path) -> list:
                     "away_bsd": m["away"],
                     "home": canonical_or_self(m["home"]),
                     "away": canonical_or_self(m["away"]),
-                    "home_goals": int(m["home_goals"]),
-                    "away_goals": int(m["away_goals"]),
+                    "home_goals": home_goals,
+                    "away_goals": away_goals,
                     "stats": m.get("stats") or {},
                 })
     matches.sort(key=lambda r: r["date"])
