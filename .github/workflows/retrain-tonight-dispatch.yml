@@ -1,0 +1,42 @@
+name: "Диспетчер ночного переобучения (временный, до 17.12.2026)"
+
+# Временный workflow: ночной retrain 16.12 дважды упал — дневная квота BSD
+# (7500 запросов, сброс в 00:00 UTC = 03:00 МСК) исчерпана дневными прогонами.
+# Эти билеты запускают переобучение после сброса квоты, чтобы модель ЛК для
+# матчей 17.12 была готова к утру. Precheck пропускает запуск, если модель
+# уже перегенерирована сегодня (защита от дублей билетов и от повторного
+# сжигания квоты). После успешного переобучения workflow УДАЛИТЬ.
+
+on:
+  schedule:
+    - cron: '43 0 * * *'   # 03:43 МСК, после сброса квоты BSD
+    - cron: '13 1 * * *'   # 04:13 МСК, страховка
+    - cron: '43 1 * * *'   # 04:43 МСК, страховка
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: retrain-tonight-dispatch
+  cancel-in-progress: true
+
+jobs:
+  maybe-dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch retrain if euro-cups model is stale
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gen=$(curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/data/euro_cups_model.json?cb=$RANDOM" \
+                | python3 -c "import json,sys; print(json.load(sys.stdin).get('generatedAt',''))")
+          today=$(date -u +%F)
+          echo "model generatedAt=$gen, today(UTC)=$today"
+          if [ "${gen:0:10}" = "$today" ]; then
+            echo "Model already retrained today — no-op"
+            exit 0
+          fi
+          echo "Model stale — dispatching retrain"
+          gh workflow run retrain-corners-cards.yml --repo "$GITHUB_REPOSITORY" --ref main
