@@ -52,10 +52,40 @@ DEFAULT_OUTPUT_DIR = Path("/mnt/agents/work/data-bsd")
 
 
 def fetch(path: str, token: str) -> dict:
-    req = urllib.request.Request(f"{API}{path}")
-    req.add_header("Authorization", f"Token {token}")
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode())
+    """GET с повторами на временные отказы: HTTP 429 (rate limit) и 5xx.
+    До 6 попыток с экспоненциальной паузой (5, 10, 20, 40, 80 с); если сервер
+    прислал Retry-After, ждём не меньше указанного. Полная выгрузка со
+    статистикой — тысячи запросов, и без повторов один 429 валил весь прогон
+    (см. запись 16.12.2026 в PROJECT_DOCUMENTATION)."""
+    last_exc = None
+    for attempt in range(6):
+        req = urllib.request.Request(f"{API}{path}")
+        req.add_header("Authorization", f"Token {token}")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and not 500 <= e.code < 600:
+                raise
+            last_exc = e
+            retry_after = None
+            try:
+                retry_after = float(e.headers.get("Retry-After"))
+            except (TypeError, ValueError):
+                pass
+            wait = max(retry_after or 0, 5 * (2 ** attempt))
+            if attempt == 5:
+                break
+            print(f"fetch {path}: HTTP {e.code}, retry {attempt + 1}/5 in {wait:.0f}s")
+            time.sleep(wait)
+        except urllib.error.URLError as e:
+            last_exc = e
+            if attempt == 5:
+                break
+            wait = 5 * (2 ** attempt)
+            print(f"fetch {path}: {e}, retry {attempt + 1}/5 in {wait:.0f}s")
+            time.sleep(wait)
+    raise last_exc
 
 
 def as_list(data, preferred=()):

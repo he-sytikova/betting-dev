@@ -78,8 +78,8 @@ jobs:
       - name: Export fouls/shots browser runtime model JSON
         run: python scripts/models/export-stats-runtime.py
 
-      - name: Cache BSD euro-cup raw downloads
-        uses: actions/cache@v4
+      - name: Restore BSD euro-cup raw downloads cache
+        uses: actions/cache/restore@v4
         with:
           path: data/raw-bsd
           key: bsd-euro-${{ github.run_id }}
@@ -91,6 +91,16 @@ jobs:
         # Прошлые сезоны неизменны и берутся из кэша (--skip-existing-seasons);
         # полная выгрузка со статистикой 16.12.2026 превысила таймаут job (120 мин).
         run: python scripts/models/download-bsd-euro.py --output-dir data/raw-bsd --with-stats --skip-existing-seasons
+
+      - name: Save BSD euro-cup raw downloads cache
+        # if: always() — сохраняем частичный прогресс даже при падении шага
+        # загрузки (например, HTTP 429 от BSD): завершённые сезоны уже лежат в
+        # data/raw-bsd, и следующий прогон докачает только оставшееся.
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw-bsd
+          key: bsd-euro-${{ github.run_id }}
 
       - name: Build euro-cup dataset (CL + EL + ECL)
         run: python scripts/models/build-euro-dataset.py --bsd-dir data/raw-bsd --domestic data/corners_cards_training.csv --output data/euro_cups_training.csv
