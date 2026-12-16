@@ -1,11 +1,44 @@
 {
- "date": "2026-12-15",
- "fetchedAt": "2026-12-16T03:38:35.391376+00:00",
+ "date": "2026-12-16",
+ "fetchedAt": "2026-12-16T13:03:08.147521+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 224,
-  "remaining": 276
+  "used": 225,
+  "remaining": 275
  },
- "matches": []
+ "matches": [
+  {
+   "home": "Atromitos Athens",
+   "away": "AEK Athens",
+   "commenceTime": "2026-12-16T17:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.686,
+       "under": 2.041
+      },
+      "max": {
+       "over": 1.73,
+       "under": 2.15
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.91,
+       "under": 1.92
+      },
+      "max": {
+       "over": 1.91,
+       "under": 1.96
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_greece_super_league",
+   "leagueCode": "G1"
+  }
+ ]
 }
