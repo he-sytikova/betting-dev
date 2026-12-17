@@ -1,13 +1,55 @@
 {
  "date": "2026-12-17",
- "fetchedAt": "2026-12-17T07:57:12.638428+00:00",
+ "fetchedAt": "2026-12-17T14:59:42.037218+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 227,
-  "remaining": 273
+  "used": 229,
+  "remaining": 271
  },
  "matches": [
+  {
+   "home": "Kongsvinger",
+   "away": "HamKam",
+   "commenceTime": "2026-12-17T17:00:00Z",
+   "bookmakers": 7,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.485,
+       "under": 2.333
+      },
+      "max": {
+       "over": 1.51,
+       "under": 2.38
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.01,
+       "under": 1.85
+      },
+      "max": {
+       "over": 2.01,
+       "under": 1.85
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.25,
+       "under": 1.61
+      },
+      "max": {
+       "over": 2.29,
+       "under": 1.62
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_norway_eliteserien",
+   "leagueCode": "NOR"
+  },
   {
    "home": "Crewe Alexandra",
    "away": "Salford City",
@@ -17,32 +59,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.675,
-       "under": 2.091
+       "over": 1.698,
+       "under": 2.057
       },
       "max": {
-       "over": 1.74,
-       "under": 2.28
+       "over": 1.81,
+       "under": 2.2
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.855,
-       "under": 1.93
+       "over": 1.915,
+       "under": 1.875
       },
       "max": {
-       "over": 1.88,
-       "under": 1.94
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 2.08,
-       "under": 1.7
-      },
-      "max": {
-       "over": 2.08,
-       "under": 1.7
+       "over": 1.94,
+       "under": 1.89
       }
      }
     }
