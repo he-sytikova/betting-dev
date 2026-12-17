@@ -135,6 +135,7 @@ jobs:
           node - "$TARGET_DATE" <<'NODE'
           const fs = require('node:fs');
           const board = require('./daily-board.js');
+          const { MONEY_EV_MIN: couponsEvMin } = require('./scripts/lines/build_daily_coupons.cjs');
           const targetDate = process.argv[2];
           const directory = `probe-out/lines_${targetDate}`;
           const artifact = JSON.parse(fs.readFileSync(`analysis/doubles_${targetDate}.json`, 'utf8'));
@@ -183,7 +184,11 @@ jobs:
               throw new Error(`${session.id} ${coupon.type} limit exceeded`);
             }
             for (const leg of coupon.legs || []) {
-              if (!(leg.p_model >= board.MIN_PROBABILITY - 1e-12) || !(leg.ev >= board.EV_MIN - 1e-12)) throw new Error('Ineligible model probability or EV');
+              // Порог EV — по рынку плеча (MONEY_EV_MIN: Угловые/ЖК 1.02,
+              // Еврокубки 1.03), как в сборщике; глобальный EV_MIN — только
+              // фолбэк для меток вне фокус-листа.
+              const evMin = couponsEvMin[leg.model] || board.EV_MIN;
+              if (!(leg.p_model >= board.MIN_PROBABILITY - 1e-12) || !(leg.ev >= evMin - 1e-12)) throw new Error(`Ineligible model probability or EV (market min ${evMin})`);
               if (!(Math.abs(leg.delta_pp) < 15 - 1e-12)) throw new Error('Delta anomaly in published coupon');
               if (!(leg.odds >= leg.o_min_step - 1e-12)) throw new Error('Price below rounded minimum');
               if (/^(ТБ|ИТБ1|ИТБ2)/.test(leg.label) && !(leg.p_model >= leg.fair - 1e-12)) throw new Error('Over selection below fair');
