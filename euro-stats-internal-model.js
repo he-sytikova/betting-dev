@@ -23,8 +23,10 @@
   'use strict';
 
   function norm(value) {
+    // Зеркалит Python norm_name: неразлагающиеся буквы (ø, æ, ß, ł…)
+    // удаляются, а не превращаются в пробел (см. euro-internal-model.js).
     return String(value || '')
-      .normalize('NFKD').replace(/[̀-ͯ]/g, '')
+      .normalize('NFKD').replace(/[^\x00-\x7F]/g, '')
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, ' ')
       .trim();
