@@ -1,44 +1,54 @@
 {
- "date": "2026-12-16",
- "fetchedAt": "2026-12-16T18:49:30.930560+00:00",
+ "date": "2026-12-17",
+ "fetchedAt": "2026-12-17T07:57:12.638428+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 226,
-  "remaining": 274
+  "used": 227,
+  "remaining": 273
  },
  "matches": [
   {
-   "home": "Atromitos Athens",
-   "away": "AEK Athens",
-   "commenceTime": "2026-12-16T17:01:00Z",
-   "bookmakers": 9,
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "commenceTime": "2026-12-17T20:00:00Z",
+   "bookmakers": 14,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 2.05,
-       "under": 1.8
+       "over": 1.675,
+       "under": 2.091
       },
       "max": {
-       "over": 2.05,
-       "under": 1.8
+       "over": 1.74,
+       "under": 2.28
       }
      },
-     "3.5": {
+     "2.75": {
       "avg": {
-       "over": 4.566,
-       "under": 1.135
+       "over": 1.855,
+       "under": 1.93
       },
       "max": {
-       "over": 5.1,
-       "under": 1.22
+       "over": 1.88,
+       "under": 1.94
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.08,
+       "under": 1.7
+      },
+      "max": {
+       "over": 2.08,
+       "under": 1.7
       }
      }
     }
    },
-   "sportKey": "soccer_greece_super_league",
-   "leagueCode": "G1"
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
   }
  ]
 }
