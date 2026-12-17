@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-17T00:03:58.115366+00:00",
+ "generatedAt": "2026-12-17T04:02:15.821490+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.780087666",
@@ -17,6 +17,13 @@
    "away": "ABC Uniao (Women)"
   },
   {
+   "eventId": "s9-99.780247194",
+   "time": "2026-12-17T23:00:00+00:00",
+   "league": "Honduras. Liga Nacional. Reserve League",
+   "home": "Club Deportivo Olimpia II",
+   "away": "Platense Puerto Cortes II"
+  },
+  {
    "eventId": "s9-99.780120287",
    "time": "2026-12-18T01:00:00+00:00",
    "league": "Costa Rica. Primera Division. Women",
@@ -29,6 +36,20 @@
    "league": "El Salvador Championship. Women",
    "home": "Inter Santa Tecla (Women)",
    "away": "Alianza San Salvador (Women)"
+  },
+  {
+   "eventId": "s9-99.780247764",
+   "time": "2026-12-18T08:30:00+00:00",
+   "league": "Bangladesh. Premier League",
+   "home": "Brothers Union",
+   "away": "Bashundhara Kings"
+  },
+  {
+   "eventId": "s9-99.780249950",
+   "time": "2026-12-18T08:30:00+00:00",
+   "league": "Bangladesh. Premier League",
+   "home": "Fortis Limited",
+   "away": "PWD SC"
   },
   {
    "eventId": "s9-99.779559838",
@@ -52,11 +73,60 @@
    "away": "Perth Glory"
   },
   {
+   "eventId": "s9-99.780226822",
+   "time": "2026-12-18T08:45:00+00:00",
+   "league": "Israel. Liga Bet. North",
+   "home": "Beitar Haifa Jacob",
+   "away": "Ironi Ariel"
+  },
+  {
    "eventId": "s9-99.779975662",
    "time": "2026-12-18T09:00:00+00:00",
    "league": "Algeria Championship U20",
    "home": "Hussein Dey U20",
    "away": "JS El Biar U20"
+  },
+  {
+   "eventId": "s9-99.780248998",
+   "time": "2026-12-18T09:30:00+00:00",
+   "league": "Malaysia. SuperLeague",
+   "home": "Darul Takzim",
+   "away": "Sabah"
+  },
+  {
+   "eventId": "s9-99.780237027",
+   "time": "2026-12-18T10:00:00+00:00",
+   "league": "Israel. Liga Bet. South",
+   "home": "SC Ramla",
+   "away": "Maccabi Ironi Netivot"
+  },
+  {
+   "eventId": "s9-99.780236612",
+   "time": "2026-12-18T10:30:00+00:00",
+   "league": "Israel. Liga Bet. South",
+   "home": "Maccabi Ironi Amishav PT",
+   "away": "Ironi Beit Dagan"
+  },
+  {
+   "eventId": "s9-99.780245459",
+   "time": "2026-12-18T10:45:00+00:00",
+   "league": "Seychelles Championship",
+   "home": "Lightstars",
+   "away": "Cote d'Or"
+  },
+  {
+   "eventId": "s9-99.780229187",
+   "time": "2026-12-18T11:00:00+00:00",
+   "league": "Israel. Liga Bet. North",
+   "home": "Hapoel Givaat Olga",
+   "away": "Kababir"
+  },
+  {
+   "eventId": "s9-99.780236615",
+   "time": "2026-12-18T11:30:00+00:00",
+   "league": "Israel. Liga Bet. South",
+   "home": "MS Bnei Jaffa Ortodoxim",
+   "away": "Hapoel Hod HaSharon"
   },
   {
    "eventId": "s9-99.779520920",
@@ -157,6 +227,20 @@
    "away": "Foolad Khuzestan"
   },
   {
+   "eventId": "s9-99.780237858",
+   "time": "2026-12-18T13:00:00+00:00",
+   "league": "Liberia. First Division",
+   "home": "District 17",
+   "away": "BEA Mountain"
+  },
+  {
+   "eventId": "s9-99.780225440",
+   "time": "2026-12-18T13:00:00+00:00",
+   "league": "Liberia. First Division",
+   "home": "Downtown",
+   "away": "LISCR"
+  },
+  {
    "eventId": "s9-99.779972337",
    "time": "2026-12-18T13:00:00+00:00",
    "league": "Libya. Premier League",
@@ -164,7 +248,7 @@
    "away": "Darnes SC"
   },
   {
-   "eventId": "s9-99.780212958",
+   "eventId": "s9-99.780216777",
    "time": "2026-12-18T13:00:00+00:00",
    "league": "Malaysia. SuperLeague",
    "home": "Star City Kangar",
@@ -176,6 +260,20 @@
    "league": "Saudi Arabia. Saudi Professional League",
    "home": "Al-Khaleej",
    "away": "Al Draih"
+  },
+  {
+   "eventId": "s9-99.780249157",
+   "time": "2026-12-18T13:00:00+00:00",
+   "league": "Tanzania. Championship League",
+   "home": "Bandari Tanzania",
+   "away": "Transit Camp"
+  },
+  {
+   "eventId": "s9-99.780250900",
+   "time": "2026-12-18T13:00:00+00:00",
+   "league": "Tanzania. Championship League",
+   "home": "TMA Stars",
+   "away": "Rhino Rangers"
   },
   {
    "eventId": "s9-99.779980089",
@@ -297,11 +395,46 @@
    "away": "Al-Sahel Kuwait"
   },
   {
+   "eventId": "s9-99.780250897",
+   "time": "2026-12-18T14:30:00+00:00",
+   "league": "Angola Championship",
+   "home": "Luanda",
+   "away": "Bravos do Maquis"
+  },
+  {
+   "eventId": "s9-99.780245456",
+   "time": "2026-12-18T14:30:00+00:00",
+   "league": "Seychelles Championship",
+   "home": "Bel Air Mont Fleuri",
+   "away": "Foresters"
+  },
+  {
    "eventId": "s9-99.778969855",
    "time": "2026-12-18T14:45:00+00:00",
    "league": "Saudi Arabia. Saudi Professional League",
    "home": "Al-Taawon",
    "away": "Al-Faisaly Harmah"
+  },
+  {
+   "eventId": "s9-99.780253559",
+   "time": "2026-12-18T14:50:00+00:00",
+   "league": "Saudi Arabia Championship U21",
+   "home": "Al-Faisaly Harmah U21",
+   "away": "Al Feiha U21"
+  },
+  {
+   "eventId": "s9-99.780251772",
+   "time": "2026-12-18T15:00:00+00:00",
+   "league": "Bahrain. King's Cup",
+   "home": "A'ali Club",
+   "away": "Budaiya"
+  },
+  {
+   "eventId": "s9-99.780253584",
+   "time": "2026-12-18T15:00:00+00:00",
+   "league": "Bahrain. King's Cup",
+   "home": "Sitra Club",
+   "away": "Bahrain SC"
   },
   {
    "eventId": "s9-99.780215036",
@@ -332,6 +465,13 @@
    "away": "Al-Watan"
   },
   {
+   "eventId": "s9-99.780240514",
+   "time": "2026-12-18T15:00:00+00:00",
+   "league": "Niger Championship",
+   "home": "ASGNN",
+   "away": "AS UAM"
+  },
+  {
    "eventId": "s9-99.778508383",
    "time": "2026-12-18T15:00:00+00:00",
    "league": "Romania. Liga 1",
@@ -353,6 +493,13 @@
    "away": "Al-Hilal Omdurman"
   },
   {
+   "eventId": "s9-99.780224138",
+   "time": "2026-12-18T16:00:00+00:00",
+   "league": "Liberia. First Division",
+   "home": "Freeport",
+   "away": "Fassell"
+  },
+  {
    "eventId": "s9-99.779982371",
    "time": "2026-12-18T16:00:00+00:00",
    "league": "Libya. Premier League",
@@ -367,11 +514,32 @@
    "away": "CS Bamako"
   },
   {
+   "eventId": "s9-99.780235587",
+   "time": "2026-12-18T16:00:00+00:00",
+   "league": "Mali. Premiere Division",
+   "home": "Binga",
+   "away": "Afrique Football Elite"
+  },
+  {
    "eventId": "s9-99.779807361",
    "time": "2026-12-18T16:00:00+00:00",
    "league": "Uganda. Premier League",
    "home": "Express",
    "away": "Uganda Police"
+  },
+  {
+   "eventId": "s9-99.780245904",
+   "time": "2026-12-18T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Kamboi Eagles",
+   "away": "Bullom Stars"
+  },
+  {
+   "eventId": "s9-99.780245017",
+   "time": "2026-12-18T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Ports Authority",
+   "away": "BAI Bureh Warriors"
   },
   {
    "eventId": "s9-99.779969348",
@@ -400,6 +568,20 @@
    "league": "Croatia. HNL",
    "home": "NK Istra 1961",
    "away": "Osijek"
+  },
+  {
+   "eventId": "s9-99.780226802",
+   "time": "2026-12-18T17:00:00+00:00",
+   "league": "Malta. FA Trophy",
+   "home": "Gzira United",
+   "away": "Victoria Wanderers"
+  },
+  {
+   "eventId": "s9-99.780240511",
+   "time": "2026-12-18T17:00:00+00:00",
+   "league": "Rwanda. National League",
+   "home": "Al-Hilal Omdurman",
+   "away": "Mukura Victory Sports"
   },
   {
    "eventId": "s9-99.778507818",
@@ -449,6 +631,20 @@
    "league": "Germany. 3. Liga",
    "home": "Viktoria Koln",
    "away": "Waldhof Mannheim"
+  },
+  {
+   "eventId": "s9-99.780221808",
+   "time": "2026-12-18T18:00:00+00:00",
+   "league": "Mauritania. Championnat D1",
+   "home": "Nouakchott King's",
+   "away": "Kedia"
+  },
+  {
+   "eventId": "s9-99.780229184",
+   "time": "2026-12-18T18:00:00+00:00",
+   "league": "Portugal Championship U23",
+   "home": "Estoril U23",
+   "away": "Benfica U23"
   },
   {
    "eventId": "s9-99.778507829",
@@ -512,6 +708,13 @@
    "league": "Switzerland. Challenge League",
    "home": "Wil 1900",
    "away": "Stade Lausanne-Ouchy"
+  },
+  {
+   "eventId": "s9-99.780249001",
+   "time": "2026-12-18T19:00:00+00:00",
+   "league": "Belgium Championship. Women",
+   "home": "Genk (Women)",
+   "away": "Standard Liege (Women)"
   },
   {
    "eventId": "s9-99.779021274",
@@ -633,11 +836,25 @@
    "away": "Borussia Dortmund U21"
   },
   {
+   "eventId": "s9-99.780247767",
+   "time": "2026-12-18T19:00:00+00:00",
+   "league": "Spain Cup. Women",
+   "home": "Deportivo de A Coruna (Women)",
+   "away": "Athletic Bilbao (Women)"
+  },
+  {
    "eventId": "s9-99.780052784",
    "time": "2026-12-18T19:00:00+00:00",
    "league": "Spain. Tercera Division RFEF. Group 10",
    "home": "Conil",
    "away": "Atletico Onubense"
+  },
+  {
+   "eventId": "s9-99.780250450",
+   "time": "2026-12-18T19:15:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "CA Artajones",
+   "away": "Club Deportivo Baztan"
   },
   {
    "eventId": "s9-99.779057672",
@@ -696,11 +913,25 @@
    "away": "Savoia 1908"
   },
   {
+   "eventId": "s9-99.780229180",
+   "time": "2026-12-18T19:30:00+00:00",
+   "league": "Malta. FA Trophy",
+   "home": "Mosta",
+   "away": "Santa Lucia"
+  },
+  {
    "eventId": "s9-99.779021300",
    "time": "2026-12-18T19:30:00+00:00",
    "league": "Scotland. Championship",
    "home": "Queen's Park",
    "away": "Raith Rovers"
+  },
+  {
+   "eventId": "s9-99.780247197",
+   "time": "2026-12-18T19:30:00+00:00",
+   "league": "Spain Cup. Women",
+   "home": "Badalona (Women)",
+   "away": "Sevilla (Women)"
   },
   {
    "eventId": "s9-99.779787416",
@@ -953,6 +1184,20 @@
    "league": "Gibraltar Championship",
    "home": "Hound Dogs",
    "away": "Magpies"
+  },
+  {
+   "eventId": "s9-99.780225858",
+   "time": "2026-12-18T20:00:00+00:00",
+   "league": "Morocco. Botola",
+   "home": "FUS de Rabat",
+   "away": "Difaa El Jadida"
+  },
+  {
+   "eventId": "s9-99.780229662",
+   "time": "2026-12-18T20:00:00+00:00",
+   "league": "Portugal Championship. Women",
+   "home": "SCU Torreense (Women)",
+   "away": "Porto (Women)"
   },
   {
    "eventId": "s9-99.779982387",
