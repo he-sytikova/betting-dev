@@ -72,6 +72,7 @@
         away: String(leg.away).trim(),
         time: canonicalTime(leg.time),
         label: String(leg.label).trim(),
+        market_key: String(leg.market_key || '').trim() || null,
         league: String(leg.league || '—'),
         sessionId: leg.sessionId || coupon.sessionId || null,
         odds: finiteOrNull(leg.odds),

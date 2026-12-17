@@ -836,7 +836,6 @@
   }
 
   // Человекочитаемое имя рынка плеча по market_key (семейство до ':').
-  // Плечи старых подтверждений без market_key — фолбэк на метку модели.
   const LEG_MARKET_NAMES = {
     '1X2': 'Исход',
     DC: 'Двойной шанс',
@@ -852,7 +851,19 @@
 
   function legMarketName(leg) {
     const family = String(leg?.market_key || '').split(':')[0];
-    return LEG_MARKET_NAMES[family] || leg?.model || '';
+    if (LEG_MARKET_NAMES[family]) return LEG_MARKET_NAMES[family];
+    // Плечи старых подтверждений без market_key: выводим рынок из метки
+    // и модели (иначе показывалась бы сырая метка модели «Еврокубки»).
+    const label = String(leg?.label || '');
+    const model = String(leg?.model || '');
+    if (/^(ТБ|ТМ|ИТБ|ИТМ)/.test(label)) {
+      if (model === 'Угловые') return 'Тотал угловых';
+      if (model === 'ЖК') return 'Тотал ЖК';
+      return /^ИТ/.test(label) ? 'Инд. тотал голов' : 'Тотал голов';
+    }
+    if (['П1', 'Х', 'П2'].includes(label)) return 'Исход';
+    if (['1X', '12', 'X2'].includes(label)) return 'Двойной шанс';
+    return model;
   }
 
   function renderCouponLeg(leg) {
