@@ -20,8 +20,12 @@
   'use strict';
 
   function norm(value) {
+    // Зеркалит Python norm_name (build-euro-dataset.py): NFKD, затем
+    // ascii-ignore — неразлагающиеся буквы (ø, æ, ß, ł…) УДАЛЯЮТСЯ, а не
+    // превращаются в пробел: 'FC København' -> 'fc kbenhavn', как у ключей
+    // teamAliases. До выравнивания 17.12.2026 такие имена не разрешались.
     return String(value || '')
-      .normalize('NFKD').replace(/[̀-ͯ]/g, '')
+      .normalize('NFKD').replace(/[^\x00-\x7F]/g, '')
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, ' ')
       .trim();

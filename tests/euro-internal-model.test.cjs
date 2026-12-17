@@ -14,6 +14,10 @@ test('norm mirrors the Python exporter normalization', () => {
   assert.equal(euro.norm('FK Bodø/Glimt'), 'fk bod glimt');
   assert.equal(euro.norm('  Paris   Saint-Germain FC '), 'paris saint germain fc');
   assert.equal(euro.norm('Qarabağ Ağdam FK'), 'qarabag agdam fk');
+  // Неразлагающиеся буквы внутри слова: удаляются, как в Python ascii-ignore
+  // (17.12.2026 — 'FC København' превращался в 'fc k benhavn' и не разрешался).
+  assert.equal(euro.norm('FC København'), 'fc kbenhavn');
+  assert.equal(euro.norm('FC Nordsjælland'), 'fc nordsjlland');
 });
 
 // Ожидания берутся из артефакта, а не захардкожены: пока тариф FDO отдаёт
@@ -73,6 +77,17 @@ test('feed aliases from all three providers resolve to the same team', { skip: !
   const keys = variants.map(v => (euro.resolveTeam(model, v) || {}).key);
   assert.ok(keys[0], 'FDO name must resolve');
   assert.equal(new Set(keys).size, 1, `variants disagree: ${keys}`);
+});
+
+test('non-decomposing diacritics inside a word resolve (17.12.2026 gap)', { skip: !modelExists }, () => {
+  // Фиды «Conference League» пишут имена с ø/æ — ключи teamAliases хранят
+  // ascii-ignore форму, поэтому разрешение обязано пройти по обоим написаниям.
+  assert.equal(euro.resolveTeam(model, 'FC København')?.key,
+    euro.resolveTeam(model, 'Copenhagen')?.key);
+  assert.ok(euro.resolveTeam(model, 'FC København'), 'FC København must resolve');
+  assert.equal(euro.resolveTeam(model, 'FC Nordsjælland')?.key,
+    euro.resolveTeam(model, 'Nordsjaelland')?.key);
+  assert.ok(euro.resolveTeam(model, 'FC Nordsjælland'), 'FC Nordsjælland must resolve');
 });
 
 test('predict returns normalized 1X2 for a well-known fixture', { skip: !modelExists }, () => {
