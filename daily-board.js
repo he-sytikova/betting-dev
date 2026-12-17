@@ -835,10 +835,34 @@
     renderCandidateList();
   }
 
+  // Человекочитаемое имя рынка плеча по market_key (семейство до ':').
+  // Плечи старых подтверждений без market_key — фолбэк на метку модели.
+  const LEG_MARKET_NAMES = {
+    '1X2': 'Исход',
+    DC: 'Двойной шанс',
+    TOTAL_GOALS: 'Тотал голов',
+    IT_HOME_GOALS: 'Инд. тотал голов',
+    IT_AWAY_GOALS: 'Инд. тотал голов',
+    TOTAL_CORNERS: 'Тотал угловых',
+    TOTAL_CARDS: 'Тотал ЖК',
+    TOTAL_FOULS: 'Тотал фолов',
+    TOTAL_SHOTS: 'Тотал ударов',
+    TOTAL_SHOTS_ON_TARGET: 'Тотал ударов в створ',
+  };
+
+  function legMarketName(leg) {
+    const family = String(leg?.market_key || '').split(':')[0];
+    return LEG_MARKET_NAMES[family] || leg?.model || '';
+  }
+
   function renderCouponLeg(leg) {
     const item = node('li', 'coupon-leg');
     const heading = node('div', 'coupon-leg__heading');
-    heading.append(node('strong', '', `${leg.home} — ${leg.away}`), node('span', '', leg.label));
+    const marketName = legMarketName(leg);
+    heading.append(
+      node('strong', '', `${leg.home} — ${leg.away}`),
+      node('span', '', marketName ? `${marketName} · ${leg.label}` : leg.label),
+    );
     const badge = stBadge(leg.home, leg.away, leg.model, leg.label);
     if (badge) heading.append(badge);
     item.append(heading);
