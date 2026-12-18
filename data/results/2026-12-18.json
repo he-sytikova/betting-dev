@@ -1,6 +1,46 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T05:12:09.852833Z",
-  "results": []
+  "generated_at_utc": "2026-12-18T10:30:51.393684Z",
+  "results": [
+    {
+      "event_id": "s9-99.780518097",
+      "time": "2026-12-18T04:30:00.000Z",
+      "league": "India. Mumbai. Premier League",
+      "home": "MYJ-GMSC",
+      "away": "Mumbai Port Trust",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780519539",
+      "time": "2026-12-18T04:30:01.000Z",
+      "league": "India. RFDL U21",
+      "home": "Sreenidi Deccan U21",
+      "away": "Bengaluru U21",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780520279",
+      "time": "2026-12-18T04:45:01.000Z",
+      "league": "USA. RATS",
+      "home": "FTI",
+      "away": "Sharktopus",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 5,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
