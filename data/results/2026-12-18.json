@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T18:58:13.340282Z",
+  "generated_at_utc": "2026-12-18T21:56:23.529865Z",
   "results": [
     {
       "event_id": "s9-99.780653521",
@@ -251,6 +251,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.780667775",
+      "time": "2026-12-18T17:00:00.000Z",
+      "league": "Botswana Championship",
+      "home": "Botswana Police XI",
+      "away": "Prisons Gaborone XI",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.780667776",
       "time": "2026-12-18T17:00:00.000Z",
       "league": "South Africa. 2nd Division",
@@ -259,6 +272,32 @@
       "source": "Euro365",
       "status": "finished",
       "home_goals": 2,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780667777",
+      "time": "2026-12-18T17:00:00.000Z",
+      "league": "Turkey. TFF 1. Lig",
+      "home": "Bursaspor",
+      "away": "Umraniyespor",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780667778",
+      "time": "2026-12-18T17:00:00.000Z",
+      "league": "Coupe de France",
+      "home": "Nimes Olympique",
+      "away": "AS Cannes",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
       "away_goals": 1,
       "total_corners": null,
       "evidence": "scores_endpoint"
@@ -273,6 +312,71 @@
       "status": "finished",
       "home_goals": 1,
       "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780667780",
+      "time": "2026-12-18T17:00:00.000Z",
+      "league": "Coupe de France",
+      "home": "Stade de Reims",
+      "away": "Rouen",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780673895",
+      "time": "2026-12-18T17:30:00.000Z",
+      "league": "Italy. Serie A",
+      "home": "Frosinone Calcio",
+      "away": "Lazio",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 6,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780675965",
+      "time": "2026-12-18T17:30:00.000Z",
+      "league": "Germany. Bundesliga. Women",
+      "home": "Eintracht Frankfurt (Women)",
+      "away": "Freiburg (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780675967",
+      "time": "2026-12-18T17:30:00.000Z",
+      "league": "Germany. 2. Bundesliga",
+      "home": "Nurnberg",
+      "away": "VfL Osnabruck",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780675968",
+      "time": "2026-12-18T17:30:00.000Z",
+      "league": "Germany. 2. Bundesliga",
+      "home": "Energie Cottbus",
+      "away": "Holstein",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
     }
