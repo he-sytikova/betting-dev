@@ -1,18 +1,57 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T12:46:41.963984Z",
+  "generated_at_utc": "2026-12-18T18:02:05.404742Z",
   "results": [
     {
-      "event_id": "s9-99.780584448",
-      "time": "2026-12-18T10:45:00.000Z",
-      "league": "Seychelles Championship",
-      "home": "Lightstars",
-      "away": "Cote d'Or",
+      "event_id": "s9-99.780653521",
+      "time": "2026-12-18T16:00:00.000Z",
+      "league": "Iceland. Preseason Cup",
+      "home": "Knattspyrnufelagið Þrottur",
+      "away": "Vikingur Reykjavik",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780653525",
+      "time": "2026-12-18T16:00:00.000Z",
+      "league": "Uganda. Premier League",
+      "home": "Express",
+      "away": "Uganda Police",
       "source": "Euro365",
       "status": "finished",
       "home_goals": 2,
       "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780653533",
+      "time": "2026-12-18T16:00:00.000Z",
+      "league": "Mali. Premiere Division",
+      "home": "Korofina",
+      "away": "Stade Malien",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 4,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780653534",
+      "time": "2026-12-18T16:00:00.000Z",
+      "league": "Mali. Premiere Division",
+      "home": "Binga",
+      "away": "Afrique Football Elite",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 3,
       "total_corners": null,
       "evidence": "scores_endpoint"
     }
