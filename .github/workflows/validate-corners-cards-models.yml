@@ -98,7 +98,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Python test dependencies
-        run: pip install numpy pandas scikit-learn
+        # statsmodels нужен тестам tests.test_euro_cups (импорт train-euro-stats.py);
+        # версия привязана к requirements-models.txt, чтобы CI и retrain совпадали.
+        run: pip install numpy pandas scikit-learn "statsmodels>=0.14,<1"
       - name: Validate backtest and euro-cup pipelines
         run: |
           python3 -m unittest tests.test_backtest_closing_odds
