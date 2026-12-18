@@ -134,10 +134,36 @@ test('incomplete pairs, integer lines and unconfirmed model markets never enter 
   assert.equal(goals.rejection.reason, 'info_only_market');
   const nations = coupons.evaluatePrice(candidate({ modelLabel: 'Лига наций' }), line());
   assert.equal(nations.rejection.reason, 'info_only_market');
-  // Еврокубки допускаются по тем же правилам, что и клубные чемпионаты
-  // (решение владельца от 24.11.2026): исходы, двойные шансы и тоталы голов.
+  // Еврокубки допускаются в денежные купоны по двойным шансам и тоталам
+  // голов; исходы 1X2 исключены решением владельца от 18.12.2026 (лайв-леджер
+  // клубной модели: skill −37% против климатологии) — цены остаются в
+  // претендентах, допуск закрыт для всех моделей.
   const euro = coupons.evaluatePrice(candidate({ modelLabel: 'Еврокубки' }), line());
   assert.ok(euro.leg, euro.rejection?.reason);
+  const euroOutcome = coupons.evaluatePrice(candidate({ modelLabel: 'Еврокубки', label: 'П1' }), line());
+  assert.equal(euroOutcome.rejection.reason, 'info_only_market');
+  assert.equal(euroOutcome.rejection.market_key, '1X2');
+  const goalsOutcome = coupons.evaluatePrice(candidate({ modelLabel: 'Голы', label: 'П2' }), line());
+  assert.equal(goalsOutcome.rejection.reason, 'info_only_market');
+  // Фолы и удары выведены из display-only в денежный фокус-лист с порогом
+  // 1.02 (решение владельца от 18.12.2026, лучший live-skill леджера).
+  const fouls = coupons.evaluatePrice(candidate({ modelLabel: 'Фолы', label: 'ТБ 20.5', probability: 0.78 }), line({
+    markets: { 'TOTAL_FOULS:20.5': { ТБ: 1.45, ТМ: 2.7 } },
+  }));
+  assert.ok(fouls.leg, fouls.rejection?.reason);
+  assert.equal(fouls.leg.market_key, 'TOTAL_FOULS:20.5');
+  assert.equal(fouls.leg.ev_min, 1.02);
+  const shots = coupons.evaluatePrice(candidate({ modelLabel: 'Удары', label: 'ТМ 24.5', probability: 0.8 }), line({
+    markets: { 'TOTAL_SHOTS:24.5': { ТБ: 2.7, ТМ: 1.45 } },
+  }));
+  assert.ok(shots.leg, shots.rejection?.reason);
+  assert.equal(shots.leg.market_key, 'TOTAL_SHOTS:24.5');
+  assert.equal(shots.leg.ev_min, 1.02);
+  // Удары в створ остаются display-only (live-skill отрицательный).
+  const sot = coupons.evaluatePrice(candidate({ modelLabel: 'Удары в створ', label: 'ТБ 9.5', probability: 0.8 }), line({
+    markets: { 'TOTAL_SHOTS_ON_TARGET:9.5': { ТБ: 1.4, ТМ: 2.9 } },
+  }));
+  assert.equal(sot.rejection.reason, 'market_not_confirmed');
 });
 
 test('reference candidate odds use only the exact supported market and reject invalid lines', () => {
@@ -150,7 +176,8 @@ test('reference candidate odds use only the exact supported market and reject in
   });
   assert.equal(coupons.candidateOdds(candidate({ label: 'ТБ 3.5' }), line()), null);
   // ЖК — денежный рынок фокус-листа (16.12.2026): котировка и допуск по общим
-  // правилам; display-only остаются только фолы и удары.
+  // правилам; фолы и удары переведены в деньги 18.12.2026, display-only
+  // остаются только удары в створ.
   const cardsLine = line({ markets: { 'TOTAL_CARDS:2.5': { ТБ: 1.9, ТМ: 1.9 } } });
   assert.deepEqual(coupons.candidateOdds(candidate({ modelLabel: 'ЖК', label: 'ТБ 2.5' }), cardsLine), {
     odds: 1.9, market_key: 'TOTAL_CARDS:2.5',
@@ -163,7 +190,11 @@ test('reference candidate odds use only the exact supported market and reject in
   );
   assert.deepEqual(
     coupons.marketForCandidate(candidate({ modelLabel: 'Фолы', label: 'ТМ 20.5' })),
-    { kind: 'total', key: 'TOTAL_FOULS:20.5', side: 'ТМ', opposite: 'ТБ', line: 20.5, over: false, displayOnly: true },
+    { kind: 'total', key: 'TOTAL_FOULS:20.5', side: 'ТМ', opposite: 'ТБ', line: 20.5, over: false, displayOnly: false },
+  );
+  assert.deepEqual(
+    coupons.marketForCandidate(candidate({ modelLabel: 'Удары в створ', label: 'ТБ 9.5' })),
+    { kind: 'total', key: 'TOTAL_SHOTS_ON_TARGET:9.5', side: 'ТБ', opposite: 'ТМ', line: 9.5, over: true, displayOnly: true },
   );
   assert.equal(coupons.candidateOdds(candidate({ label: 'ТБ 2' }), line({
     markets: { 'TOTAL_GOALS:2': { ТБ: 1.5, ТМ: 3 } },
@@ -500,7 +531,7 @@ test('stats-only fixture is indexed but never receives automatic coupon admissio
     time: `${DAY}T18:00:00.000Z`, league: 'England. Premier League',
     home: 'Newcastle United', away: 'Everton FC', modelCoverage: 'stats',
   };
-  const models = { goals: null, cornersCards: null, stats: clubOnlyModel('fouls'), nations: emptyNations() };
+  const models = { goals: null, cornersCards: null, stats: clubOnlyModel('shotsOnTarget'), nations: emptyNations() };
   const result = coupons.buildArtifact({
     date: DAY, data: { date: DAY, predictions: [fixture] }, models,
     gated: { generatedAt: NOW, fixtures: [fixture] },
@@ -509,7 +540,7 @@ test('stats-only fixture is indexed but never receives automatic coupon admissio
     generatedAt: NOW,
   });
   assert.ok(result.artifact.summary.model_candidates > 0);
-  assert.ok(result.diagnostics.rejected.some(row => row.model === 'Фолы' && row.reason === 'market_not_confirmed'));
+  assert.ok(result.diagnostics.rejected.some(row => row.model === 'Удары в створ' && row.reason === 'market_not_confirmed'));
   assert.ok(!result.diagnostics.rejected.some(row => row.reason === 'fixture_not_gated'));
   assert.deepEqual(result.artifact.candidate_prices, []);
   assert.deepEqual(result.artifact.prepared_coupons, []);
@@ -520,14 +551,14 @@ test('artifact summary counts price-less candidates by reason', () => {
     time: `${DAY}T18:00:00.000Z`, league: 'England. Premier League',
     home: 'Newcastle United', away: 'Everton FC', modelCoverage: 'stats',
   };
-  const models = { goals: null, cornersCards: null, stats: clubOnlyModel('fouls'), nations: emptyNations() };
+  const models = { goals: null, cornersCards: null, stats: clubOnlyModel('shotsOnTarget'), nations: emptyNations() };
   const base = {
     date: DAY, data: { date: DAY, predictions: [fixture] }, models,
     gated: { generatedAt: NOW, fixtures: [fixture] },
     matching: [{ ...fixture, fixture_key: 'raw', bookmaker: 'Fonbet', status: 'matched', match_id: '100' }],
     generatedAt: NOW,
   };
-  // Линии фолов нет — все бесценовые претенденты с причиной «линия отсутствует у всех БК»
+  // Линии ударов в створ нет — все бесценовые претенденты с причиной «линия отсутствует у всех БК»
   const absent = coupons.buildArtifact({
     ...base,
     snapshots: { Fonbet: { status: 'ok', captured_at_utc: NOW, matches: [line()] } },
@@ -541,12 +572,12 @@ test('artifact summary counts price-less candidates by reason', () => {
   const priced = coupons.buildArtifact({
     ...base,
     snapshots: { Fonbet: { status: 'ok', captured_at_utc: NOW, matches: [line({
-      markets: { 'TOTAL_FOULS:10.5': { ТБ: 1.9, ТМ: 1.9 } },
+      markets: { 'TOTAL_SHOTS_ON_TARGET:10.5': { ТБ: 1.9, ТМ: 1.9 } },
     })] } },
   });
   assert.equal(priced.artifact.summary.no_price.total, 0);
-  assert.ok(priced.artifact.candidate_prices.some(row => row.market_key === 'TOTAL_FOULS:10.5'));
-  assert.ok(priced.diagnostics.rejected.some(row => row.model === 'Фолы' && row.reason === 'market_not_confirmed'));
+  assert.ok(priced.artifact.candidate_prices.some(row => row.market_key === 'TOTAL_SHOTS_ON_TARGET:10.5'));
+  assert.ok(priced.diagnostics.rejected.some(row => row.model === 'Удары в створ' && row.reason === 'market_not_confirmed'));
   assert.deepEqual(priced.artifact.prepared_coupons, []);
 });
 
@@ -584,7 +615,7 @@ test('end-to-end artifact joins only exact gated audit identities and passes hom
   });
   assert.equal(result.artifact.data_status, 'ok');
   assert.ok(result.artifact.prepared_coupons.length > 0);
-  assert.deepEqual(result.artifact.summary.money_ev_min, { 'Угловые': 1.02, 'ЖК': 1.02, 'Еврокубки': 1.03 });
+  assert.deepEqual(result.artifact.summary.money_ev_min, { 'Угловые': 1.02, 'ЖК': 1.02, 'Фолы': 1.02, 'Удары': 1.02, 'Еврокубки': 1.03 });
   const normalized = board.normalizeCoupons(result.artifact);
   assert.equal(normalized.rejected.length, 0);
   assert.equal(normalized.coupons.length, result.artifact.prepared_coupons.length);
