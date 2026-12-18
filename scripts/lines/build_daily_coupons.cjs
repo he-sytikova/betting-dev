@@ -49,35 +49,53 @@ function fairTwoWay(selectedOdds, oppositeOdds) {
   return selected / (selected + 1 / oppositeOdds);
 }
 
-// Денежная политика по рынкам (решение владельца от 16.12.2026).
+// Денежная политика по рынкам (решение владельца от 16.12.2026,
+// расширение от 18.12.2026).
 // Фокус-лист построен на собственных валидациях:
 // - Угловые и ЖК: walk-forward 2023–2026, модель значимо лучше лиговой
 //   базовой на всех рабочих линиях (Holm p = 0.003), ECE ~0.013–0.028 —
 //   денежные купоны с пониженным EV-порогом 1.02.
+// - Фолы и удары: лучший live-skill против климатологии в леджере
+//   (+11…+22% и +5…+16% logLoss по линиям, 01.11–16.12.2026) — выведены
+//   из display-only в денежные купоны с порогом 1.02 (18.12.2026).
+//   Удары в створ остаются display-only: live-skill отрицательный
+//   (−2…−8.6%) и худшая калибровка (bias ±0.06).
 // - Еврокубки: внутренняя модель лучше базовой (val logloss 0.983 vs 1.034) —
-//   стандартный порог 1.03.
+//   стандартный порог 1.03; с 18.12.2026 только двойные шансы и тоталы
+//   голов (исходы 1X2 исключены решением владельца — лайв-леджер клубной
+//   модели дал skill −37% против климатологии).
 // Метки вне списка (Голы, Лига наций): бэктест против закрывающей линии
 // преимущества не нашёл (ROI теста −7.6…−9.9%) — только инфо-статус,
 // в денежные купоны не допускаются (info_only_market).
 const MONEY_EV_MIN = {
   'Угловые': 1.02,
   'ЖК': 1.02,
+  'Фолы': 1.02,
+  'Удары': 1.02,
   'Еврокубки': 1.03,
 };
 
 // Рынки с ценами только для отображения (решение владельца от 24.11.2026):
 // котировки показываем в претендентах, но в денежные купоны не допускаем —
 // evaluatePrice по-прежнему отклоняет их как market_not_confirmed.
-// ЖК исключены 16.12.2026 — переведены в фокус-лист MONEY_EV_MIN.
+// ЖК исключены 16.12.2026, фолы и удары — 18.12.2026: переведены в
+// фокус-лист MONEY_EV_MIN. Display-only остаются только удары в створ.
 const DISPLAY_ONLY_TOTALS = {
-  'Фолы': 'TOTAL_FOULS',
   'Удары в створ': 'TOTAL_SHOTS_ON_TARGET',
+};
+
+// Денежные статистические тоталы: метка модели → семейство рынка.
+// Индивидуальные тоталы (ИТБ/ИТМ) по-прежнему вне маппинга.
+const MONEY_TOTAL_FAMILIES = {
+  'Угловые': 'TOTAL_CORNERS',
+  'ЖК': 'TOTAL_CARDS',
+  'Фолы': 'TOTAL_FOULS',
   'Удары': 'TOTAL_SHOTS',
 };
 
 function marketForCandidate(candidate) {
   const displayOnlyFamily = candidate ? DISPLAY_ONLY_TOTALS[candidate.modelLabel] : undefined;
-  if (!candidate || (!['Голы', 'Лига наций', 'Угловые', 'ЖК', 'Еврокубки'].includes(candidate.modelLabel) && !displayOnlyFamily)) return null;
+  if (!candidate || (!['Голы', 'Лига наций', 'Угловые', 'ЖК', 'Еврокубки', 'Фолы', 'Удары'].includes(candidate.modelLabel) && !displayOnlyFamily)) return null;
   const outcome = { П1: 'home', Х: 'draw', П2: 'away' }[candidate.label];
   if (outcome) return { kind: 'outcome', side: candidate.label, outcome };
   if (['1X', '12', 'X2'].includes(candidate.label)) {
@@ -91,9 +109,9 @@ function marketForCandidate(candidate) {
   if (displayOnlyFamily) {
     if (side.startsWith('ИТ')) return null;
     family = displayOnlyFamily;
-  } else if (candidate.modelLabel === 'Угловые' || candidate.modelLabel === 'ЖК') {
+  } else if (MONEY_TOTAL_FAMILIES[candidate.modelLabel]) {
     if (side.startsWith('ИТ')) return null;
-    family = candidate.modelLabel === 'Угловые' ? 'TOTAL_CORNERS' : 'TOTAL_CARDS';
+    family = MONEY_TOTAL_FAMILIES[candidate.modelLabel];
   } else if (side.endsWith('1')) {
     family = 'IT_HOME_GOALS';
   } else if (side.endsWith('2')) {
@@ -173,9 +191,15 @@ function evaluatePrice(candidate, line) {
   }
   const market = marketForCandidate(candidate);
   if (!market) return { rejection: rejection(candidate, 'market_not_confirmed') };
-  // Display-only рынки (фолы, удары): цена показывается в претендентах,
+  // Display-only рынки (удары в створ): цена показывается в претендентах,
   // но в денежные купоны рынок не допускается — как и прежде, market_not_confirmed.
   if (market.displayOnly) return { rejection: rejection(candidate, 'market_not_confirmed', { market_key: market.key }) };
+  // Исходы 1X2 исключены из денежных купонов решением владельца от 18.12.2026
+  // (лайв-леджер клубной модели: skill −37% против климатологии) — цены
+  // остаются в претендентах, допуск закрыт для всех моделей.
+  if (market.kind === 'outcome') {
+    return { rejection: rejection(candidate, 'info_only_market', { market_key: '1X2' }) };
+  }
   // Модели вне фокус-листа (Голы, Лига наций): против закрывающей линии
   // преимущества нет — цена остаётся в претендентах, в купоны не допускаем.
   const evMin = MONEY_EV_MIN[candidate.modelLabel];
