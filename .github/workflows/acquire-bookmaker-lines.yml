@@ -20,6 +20,14 @@ on:
     # 90 minutes later plus the snapshot watchdog cover the gap. The precheck step
     # below makes the backstop a no-op when the coupon artifact already exists.
     - cron: "5 8 * * *" # 11:05 Moscow backstop.
+  # Цепочный триггер (18.12.2026): планировщик GitHub выборочно пропускает
+  # schedule-билеты этого workflow, а «Обновление календаря» стартует стабильно.
+  # Каждый успешный утренний refresh дёргает сбор купонов; precheck ниже
+  # пропускает только прогоны после 09:30 МСК со свежим снимком и без артефакта,
+  # остальные завершаются no-op.
+  workflow_run:
+    workflows: ["Обновление календаря и модельного снимка"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -41,19 +49,37 @@ jobs:
         id: precheck
         env:
           INPUT_DATE: ${{ inputs.date }}
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
         run: |
           node <<'NODE'
           const fs = require('node:fs');
           const board = require('./daily-board.js');
           const date = process.env.INPUT_DATE || board.gameDayKeyMsk(Date.now());
           const artifact = `analysis/doubles_${date}.json`;
-          if (process.env.GITHUB_EVENT_NAME === 'schedule' && fs.existsSync(artifact)) {
-            console.log(`${artifact} already exists; scheduled backstop becomes a no-op.`);
-            fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip=true\n');
-          } else {
-            console.log(`Full run needed: event=${process.env.GITHUB_EVENT_NAME}, artifact=${artifact}.`);
-            fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip=false\n');
+          const artifactExists = fs.existsSync(artifact);
+          const event = process.env.EVENT_NAME;
+          let skip = false;
+          let why = `Full run needed: event=${event}, artifact=${artifact}.`;
+          if (event === 'schedule' && artifactExists) {
+            skip = true;
+            why = `${artifact} already exists; scheduled backstop becomes a no-op.`;
+          } else if (event === 'workflow_run') {
+            // Цепочный триггер от «Обновление календаря»: полный прогон только
+            // после 09:30 МСК, при успешном refresh, свежем снимке и без
+            // артефакта — иначе no-op (та же логика, что у шага chain-dispatch
+            // в refresh-dev-fixtures.yml).
+            const moscow = new Date(Date.now() + 3 * 60 * 60 * 1000);
+            const minute = moscow.getUTCHours() * 60 + moscow.getUTCMinutes();
+            const snapshot = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+            const gameDay = board.gameDayKeyMsk(Date.now());
+            const should = process.env.RUN_CONCLUSION === 'success'
+              && minute >= 570 && snapshot.date === gameDay && !artifactExists;
+            skip = !should;
+            why = `workflow_run chain: conclusion=${process.env.RUN_CONCLUSION} minute=${minute} snapshot=${snapshot.date} gameDay=${gameDay} artifact=${artifactExists} -> ${should ? 'full run' : 'no-op'}.`;
           }
+          console.log(why);
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, `skip=${skip}\n`);
           NODE
 
       - name: Set up Python
