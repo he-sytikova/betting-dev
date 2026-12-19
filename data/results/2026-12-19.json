@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T17:01:46.702391Z",
+  "generated_at_utc": "2026-12-19T17:04:17.630048Z",
   "results": [
     {
       "event_id": "s9-99.780937158",
@@ -39,6 +39,19 @@
       "status": "finished",
       "home_goals": 2,
       "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780940722",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "England. Premier League",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
@@ -82,6 +95,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.780943919",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "Portugal Championship U19",
+      "home": "Torreense U19",
+      "away": "Clube Oriental de Lisboa U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.780943927",
       "time": "2026-12-19T15:00:00.000Z",
       "league": "Portugal Championship U19",
@@ -104,6 +130,19 @@
       "status": "finished",
       "home_goals": 1,
       "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780943952",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "England. Isthmian League",
+      "home": "Whyteleafe",
+      "away": "Three Bridges",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 4,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
@@ -329,6 +368,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.780944063",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "England. National League North",
+      "home": "Oxford City",
+      "away": "Spalding United",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.780944067",
       "time": "2026-12-19T15:00:00.000Z",
       "league": "Portugal. Liga 3",
@@ -355,6 +407,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.780944084",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "England. National League South",
+      "home": "Chesham United",
+      "away": "Braintree Town",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.780944085",
       "time": "2026-12-19T15:00:00.000Z",
       "league": "England. National League North",
@@ -364,6 +429,19 @@
       "status": "finished",
       "home_goals": 1,
       "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780944086",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "Cyprus. First Division",
+      "home": "Karmiotissa Pano Polemidion",
+      "away": "Omonia 29th May",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
@@ -550,6 +628,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.780944374",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "England. League Two",
+      "home": "Walsall",
+      "away": "Shrewsbury Town",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.780944383",
       "time": "2026-12-19T15:00:00.000Z",
       "league": "England. League One",
@@ -559,6 +650,19 @@
       "status": "finished",
       "home_goals": 2,
       "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780944386",
+      "time": "2026-12-19T15:00:00.000Z",
+      "league": "England. League One",
+      "home": "Wycombe Wanderers",
+      "away": "Doncaster Rovers",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
