@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T12:02:48.984744Z",
+  "generated_at_utc": "2026-12-19T12:09:32.944925Z",
   "results": [
     {
       "event_id": "s9-99.780865649",
@@ -30,6 +30,32 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.780865651",
+      "time": "2026-12-19T10:00:00.000Z",
+      "league": "Turkey. PAF League U19",
+      "home": "Istanbul BFK U19",
+      "away": "BB Erzurumspor U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780865652",
+      "time": "2026-12-19T10:00:00.000Z",
+      "league": "Turkey. PAF League U19",
+      "home": "Konyaspor U19",
+      "away": "Eyupspor U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.780865653",
       "time": "2026-12-19T10:00:00.000Z",
       "league": "Israel Championship U19",
@@ -52,6 +78,19 @@
       "status": "finished",
       "home_goals": 2,
       "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.780871445",
+      "time": "2026-12-19T10:15:00.000Z",
+      "league": "Turkish SuperLeague. Women",
+      "home": "Fenerbahce (Women)",
+      "away": "1207 Antalyaspor (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
     }
