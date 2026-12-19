@@ -1,38 +1,28 @@
 {
- "date": "2026-12-18",
- "fetchedAt": "2026-12-18T14:52:10.882788+00:00",
+ "date": "2026-12-19",
+ "fetchedAt": "2026-12-19T07:17:53.413255+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 245,
-  "remaining": 255
+  "used": 260,
+  "remaining": 240
  },
  "matches": [
   {
-   "home": "Amed SK",
-   "away": "Goztepe",
-   "commenceTime": "2026-12-18T17:00:00Z",
+   "home": "Torku Konyaspor",
+   "away": "Eyüpspor",
+   "commenceTime": "2026-12-19T10:30:00Z",
    "bookmakers": 15,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.779,
-       "under": 1.971
+       "over": 1.775,
+       "under": 1.986
       },
       "max": {
-       "over": 1.91,
-       "under": 2.08
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 2.05,
-       "under": 1.85
-      },
-      "max": {
-       "over": 2.05,
-       "under": 1.85
+       "over": 1.9,
+       "under": 2.06
       }
      }
     }
@@ -41,50 +31,40 @@
    "leagueCode": "T1"
   },
   {
-   "home": "Kasimpasa SK",
-   "away": "Fenerbahce",
-   "commenceTime": "2026-12-18T17:00:00Z",
+   "home": "Basaksehir",
+   "away": "Erzurum BB",
+   "commenceTime": "2026-12-19T13:00:00Z",
    "bookmakers": 15,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.473,
-       "under": 2.423
+       "over": 1.545,
+       "under": 2.288
       },
       "max": {
-       "over": 1.49,
-       "under": 2.52
+       "over": 1.58,
+       "under": 2.38
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.78,
-       "under": 2.005
+       "over": 1.887,
+       "under": 1.923
       },
       "max": {
-       "over": 1.8,
-       "under": 2.03
-      }
-     },
-     "3.25": {
-      "avg": {
-       "over": 2.05,
-       "under": 1.85
-      },
-      "max": {
-       "over": 2.05,
-       "under": 1.85
+       "over": 1.93,
+       "under": 1.95
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.247,
-       "under": 1.637
+       "over": 2.335,
+       "under": 1.593
       },
       "max": {
-       "over": 2.36,
-       "under": 1.7
+       "over": 2.44,
+       "under": 1.63
       }
      }
     }
@@ -93,324 +73,550 @@
    "leagueCode": "T1"
   },
   {
-   "home": "1. FC Nürnberg",
-   "away": "VfL Osnabrück",
-   "commenceTime": "2026-12-18T17:30:00Z",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "commenceTime": "2026-12-19T16:00:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.33,
+       "under": 3.1
+      },
+      "max": {
+       "over": 1.33,
+       "under": 3.1
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 1.901,
+       "under": 1.845
+      },
+      "max": {
+       "over": 1.99,
+       "under": 1.93
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_turkey_super_league",
+   "leagueCode": "T1"
+  },
+  {
+   "home": "VfL Wolfsburg",
+   "away": "Arminia Bielefeld",
+   "commenceTime": "2026-12-19T12:00:00Z",
    "bookmakers": 13,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.55,
-       "under": 2.305
+       "over": 1.641,
+       "under": 2.113
       },
       "max": {
-       "over": 1.58,
-       "under": 2.32
+       "over": 1.71,
+       "under": 2.2
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.94,
+       "under": 1.94
+      },
+      "max": {
+       "over": 1.94,
+       "under": 1.94
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga2",
+   "leagueCode": "D2"
+  },
+  {
+   "home": "Karlsruher SC",
+   "away": "Dynamo Dresden",
+   "commenceTime": "2026-12-19T12:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.518,
+       "under": 2.338
+      },
+      "max": {
+       "over": 1.55,
+       "under": 2.38
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.917,
-       "under": 1.893
+       "over": 1.887,
+       "under": 1.923
       },
       "max": {
-       "over": 1.96,
+       "over": 1.91,
+       "under": 1.98
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.33,
+       "under": 1.615
+      },
+      "max": {
+       "over": 2.46,
+       "under": 1.63
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga2",
+   "leagueCode": "D2"
+  },
+  {
+   "home": "FC St. Pauli",
+   "away": "Hertha Berlin",
+   "commenceTime": "2026-12-19T12:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.509,
+       "under": 2.36
+      },
+      "max": {
+       "over": 1.55,
+       "under": 2.38
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.913,
+       "under": 1.9
+      },
+      "max": {
+       "over": 1.97,
        "under": 1.92
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.265,
-       "under": 1.53
+       "over": 2.23,
+       "under": 1.585
       },
       "max": {
-       "over": 2.3,
+       "over": 2.25,
+       "under": 1.6
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga2",
+   "leagueCode": "D2"
+  },
+  {
+   "home": "VfL Bochum",
+   "away": "1. FC Magdeburg",
+   "commenceTime": "2026-12-19T19:30:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.59,
+       "under": 2.238
+      },
+      "max": {
+       "over": 1.61,
+       "under": 2.25
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.86,
+       "under": 2.02
+      },
+      "max": {
+       "over": 1.86,
+       "under": 2.02
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.0,
+       "under": 1.785
+      },
+      "max": {
+       "over": 2.02,
+       "under": 1.8
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.355,
+       "under": 1.482
+      },
+      "max": {
+       "over": 2.38,
+       "under": 1.5
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga2",
+   "leagueCode": "D2"
+  },
+  {
+   "home": "Northampton Town",
+   "away": "Exeter City",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.0": {
+      "avg": {
+       "over": 1.78,
+       "under": 2.01
+      },
+      "max": {
+       "over": 1.83,
+       "under": 2.03
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.332,
+       "under": 1.541
+      },
+      "max": {
+       "over": 2.5,
+       "under": 1.6
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Accrington Stanley",
+   "away": "Chesterfield FC",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.822,
+       "under": 1.906
+      },
+      "max": {
+       "over": 1.91,
+       "under": 1.99
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Grimsby Town",
+   "away": "Barnet",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.589,
+       "under": 2.258
+      },
+      "max": {
+       "over": 1.64,
+       "under": 2.5
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.917,
+       "under": 1.857
+      },
+      "max": {
+       "over": 1.94,
+       "under": 1.88
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.2,
+       "under": 1.55
+      },
+      "max": {
+       "over": 2.2,
        "under": 1.55
       }
      }
     }
    },
-   "sportKey": "soccer_germany_bundesliga2",
-   "leagueCode": "D2"
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
   },
   {
-   "home": "FC Energie Cottbus",
-   "away": "Holstein Kiel",
-   "commenceTime": "2026-12-18T17:30:00Z",
+   "home": "Rochdale",
+   "away": "Bristol Rovers",
+   "commenceTime": "2026-12-19T15:00:00Z",
    "bookmakers": 14,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.49,
-       "under": 2.45
+       "over": 1.769,
+       "under": 1.971
       },
       "max": {
-       "over": 1.49,
-       "under": 2.45
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 1.797,
-       "under": 2.023
-      },
-      "max": {
-       "over": 1.83,
-       "under": 2.06
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.158,
-       "under": 1.627
-      },
-      "max": {
-       "over": 2.38,
-       "under": 1.67
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_germany_bundesliga2",
-   "leagueCode": "D2"
-  },
-  {
-   "home": "Frosinone",
-   "away": "Lazio",
-   "commenceTime": "2026-12-18T17:30:00Z",
-   "bookmakers": 17,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.395,
-       "under": 2.975
-      },
-      "max": {
-       "over": 1.4,
-       "under": 3.0
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 1.933,
-       "under": 1.867
-      },
-      "max": {
-       "over": 2.04,
-       "under": 1.97
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_italy_serie_a",
-   "leagueCode": "I1"
-  },
-  {
-   "home": "Lecce",
-   "away": "Inter Milan",
-   "commenceTime": "2026-12-18T19:45:00Z",
-   "bookmakers": 16,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.465,
-       "under": 2.695
-      },
-      "max": {
-       "over": 1.47,
-       "under": 2.71
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 1.73,
-       "under": 2.12
-      },
-      "max": {
-       "over": 1.73,
-       "under": 2.12
-      }
-     },
-     "3.25": {
-      "avg": {
-       "over": 2.005,
-       "under": 1.865
-      },
-      "max": {
-       "over": 2.03,
-       "under": 1.88
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.094,
-       "under": 1.706
-      },
-      "max": {
-       "over": 2.25,
-       "under": 1.77
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_italy_serie_a",
-   "leagueCode": "I1"
-  },
-  {
-   "home": "SC Telstar",
-   "away": "Willem II",
-   "commenceTime": "2026-12-18T19:00:00Z",
-   "bookmakers": 15,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.653,
-       "under": 2.163
-      },
-      "max": {
-       "over": 1.75,
-       "under": 2.3
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 1.92,
-       "under": 1.96
-      },
-      "max": {
-       "over": 1.92,
-       "under": 1.96
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 2.12,
-       "under": 1.7
-      },
-      "max": {
-       "over": 2.12,
-       "under": 1.7
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_netherlands_eredivisie",
-   "leagueCode": "N1"
-  },
-  {
-   "home": "Hellas Verona",
-   "away": "Cremonese",
-   "commenceTime": "2026-12-18T19:30:00Z",
-   "bookmakers": 14,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.844,
-       "under": 1.887
-      },
-      "max": {
-       "over": 1.93,
+       "over": 1.85,
        "under": 2.04
       }
      }
     }
    },
-   "sportKey": "soccer_italy_serie_b",
-   "leagueCode": "I2"
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
   },
   {
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "commenceTime": "2026-12-18T19:30:00Z",
+   "home": "Gillingham",
+   "away": "Cheltenham Town",
+   "commenceTime": "2026-12-19T15:00:00Z",
    "bookmakers": 14,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.25,
-       "under": 3.945
+       "over": 1.854,
+       "under": 1.874
       },
       "max": {
-       "over": 1.26,
-       "under": 3.99
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 1.65,
-       "under": 2.181
-      },
-      "max": {
-       "over": 1.78,
-       "under": 2.3
-      }
-     },
-     "3.75": {
-      "avg": {
-       "over": 1.84,
-       "under": 2.08
-      },
-      "max": {
-       "over": 1.84,
-       "under": 2.08
-      }
-     },
-     "4.0": {
-      "avg": {
-       "over": 2.035,
-       "under": 1.835
-      },
-      "max": {
-       "over": 2.05,
-       "under": 1.84
-      }
-     },
-     "4.5": {
-      "avg": {
-       "over": 2.6,
-       "under": 1.51
-      },
-      "max": {
-       "over": 2.6,
-       "under": 1.51
+       "over": 1.97,
+       "under": 1.95
       }
      }
     }
    },
-   "sportKey": "soccer_germany_bundesliga",
-   "leagueCode": "D1"
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
   },
   {
-   "home": "Cambridge United",
-   "away": "Stevenage",
-   "commenceTime": "2026-12-18T19:45:00Z",
-   "bookmakers": 13,
+   "home": "York City",
+   "away": "Crawley Town",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
    "markets": {
     "totals": {
-     "2.25": {
-      "avg": {
-       "over": 1.95,
-       "under": 1.865
-      },
-      "max": {
-       "over": 2.0,
-       "under": 1.88
-      }
-     },
      "2.5": {
       "avg": {
-       "over": 2.163,
-       "under": 1.645
+       "over": 1.44,
+       "under": 2.72
       },
       "max": {
-       "over": 2.4,
-       "under": 1.7
+       "over": 1.44,
+       "under": 2.72
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 1.925,
+       "under": 1.87
+      },
+      "max": {
+       "over": 1.94,
+       "under": 1.89
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.093,
+       "under": 1.668
+      },
+      "max": {
+       "over": 2.24,
+       "under": 1.73
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Newport County",
+   "away": "Oldham Athletic",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.922,
+       "under": 1.81
+      },
+      "max": {
+       "over": 2.08,
+       "under": 1.84
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Port Vale",
+   "away": "Rotherham United",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.825,
+       "under": 1.904
+      },
+      "max": {
+       "over": 1.89,
+       "under": 2.0
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Walsall",
+   "away": "Shrewsbury Town",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.669,
+       "under": 2.103
+      },
+      "max": {
+       "over": 1.72,
+       "under": 2.26
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.84,
+       "under": 1.955
+      },
+      "max": {
+       "over": 1.87,
+       "under": 1.96
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.06,
+       "under": 1.71
+      },
+      "max": {
+       "over": 2.06,
+       "under": 1.71
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Swindon Town",
+   "away": "Tranmere Rovers",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.655,
+       "under": 2.124
+      },
+      "max": {
+       "over": 1.71,
+       "under": 2.26
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.83,
+       "under": 1.97
+      },
+      "max": {
+       "over": 1.85,
+       "under": 1.99
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.11,
+       "under": 1.68
+      },
+      "max": {
+       "over": 2.11,
+       "under": 1.68
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Barnsley",
+   "away": "Huddersfield Town",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.523,
+       "under": 2.35
+      },
+      "max": {
+       "over": 1.53,
+       "under": 2.38
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.893,
+       "under": 1.89
+      },
+      "max": {
+       "over": 1.93,
+       "under": 1.93
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.22,
+       "under": 1.57
+      },
+      "max": {
+       "over": 2.29,
+       "under": 1.58
       }
      }
     }
@@ -419,36 +625,2238 @@
    "leagueCode": "E2"
   },
   {
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "commenceTime": "2026-12-18T20:00:00Z",
+   "home": "Sheffield Wednesday",
+   "away": "Luton",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 10,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.595,
+       "under": 2.2
+      },
+      "max": {
+       "over": 1.61,
+       "under": 2.23
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.845,
+       "under": 1.98
+      },
+      "max": {
+       "over": 1.87,
+       "under": 2.01
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.99,
+       "under": 1.76
+      },
+      "max": {
+       "over": 1.99,
+       "under": 1.76
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.38,
+       "under": 1.5
+      },
+      "max": {
+       "over": 2.38,
+       "under": 1.5
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Blackpool",
+   "away": "Burton Albion",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.628,
+       "under": 2.144
+      },
+      "max": {
+       "over": 1.65,
+       "under": 2.2
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.84,
+       "under": 1.975
+      },
+      "max": {
+       "over": 1.87,
+       "under": 2.01
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.99,
+       "under": 1.76
+      },
+      "max": {
+       "over": 1.99,
+       "under": 1.76
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Bromley FC",
+   "away": "Bradford City",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.894,
+       "under": 1.845
+      },
+      "max": {
+       "over": 2.06,
+       "under": 1.88
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Wycombe Wanderers",
+   "away": "Doncaster Rovers",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.527,
+       "under": 2.336
+      },
+      "max": {
+       "over": 1.58,
+       "under": 2.4
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.963,
+       "under": 1.83
+      },
+      "max": {
+       "over": 2.0,
+       "under": 1.88
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.33,
+       "under": 1.56
+      },
+      "max": {
+       "over": 2.33,
+       "under": 1.56
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Reading",
+   "away": "Leicester City",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.52,
+       "under": 2.42
+      },
+      "max": {
+       "over": 1.52,
+       "under": 2.42
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.823,
+       "under": 1.97
+      },
+      "max": {
+       "over": 1.85,
+       "under": 2.03
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.241,
+       "under": 1.574
+      },
+      "max": {
+       "over": 2.28,
+       "under": 1.62
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Leyton Orient",
+   "away": "Notts County",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.872,
+       "under": 1.865
+      },
+      "max": {
+       "over": 1.97,
+       "under": 1.95
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Plymouth Argyle",
+   "away": "Mansfield Town",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.597,
+       "under": 2.194
+      },
+      "max": {
+       "over": 1.64,
+       "under": 2.22
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.825,
+       "under": 1.99
+      },
+      "max": {
+       "over": 1.85,
+       "under": 2.02
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.02,
+       "under": 1.74
+      },
+      "max": {
+       "over": 2.02,
+       "under": 1.74
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Stockport County FC",
+   "away": "Milton Keynes Dons",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.593,
+       "under": 2.224
+      },
+      "max": {
+       "over": 1.65,
+       "under": 2.44
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.8,
+       "under": 2.025
+      },
+      "max": {
+       "over": 1.82,
+       "under": 2.07
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.94,
+       "under": 1.8
+      },
+      "max": {
+       "over": 1.94,
+       "under": 1.8
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.375,
+       "under": 1.515
+      },
+      "max": {
+       "over": 2.45,
+       "under": 1.52
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Wimbledon",
+   "away": "Oxford United",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.719,
+       "under": 2.03
+      },
+      "max": {
+       "over": 1.88,
+       "under": 2.08
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 2.005,
+       "under": 1.815
+      },
+      "max": {
+       "over": 2.03,
+       "under": 1.85
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Wigan Athletic",
+   "away": "Peterborough United",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.696,
+       "under": 2.057
+      },
+      "max": {
+       "over": 1.84,
+       "under": 2.12
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.985,
+       "under": 1.83
+      },
+      "max": {
+       "over": 2.0,
+       "under": 1.87
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
+  },
+  {
+   "home": "Birmingham City",
+   "away": "West Ham United",
+   "commenceTime": "2026-12-19T12:30:00Z",
    "bookmakers": 15,
    "markets": {
     "totals": {
-     "2.25": {
-      "avg": {
-       "over": 1.93,
-       "under": 1.96
-      },
-      "max": {
-       "over": 1.93,
-       "under": 1.96
-      }
-     },
      "2.5": {
       "avg": {
-       "over": 2.065,
-       "under": 1.706
+       "over": 1.762,
+       "under": 2.007
       },
       "max": {
-       "over": 2.24,
-       "under": 1.79
+       "over": 1.9,
+       "under": 2.08
       }
      }
     }
    },
    "sportKey": "soccer_efl_champ",
    "leagueCode": "E1"
+  },
+  {
+   "home": "Watford",
+   "away": "Bolton Wanderers",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.743,
+       "under": 2.025
+      },
+      "max": {
+       "over": 1.86,
+       "under": 2.14
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Bristol City",
+   "away": "Cardiff City",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.495,
+       "under": 2.59
+      },
+      "max": {
+       "over": 1.5,
+       "under": 2.6
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.74,
+       "under": 2.05
+      },
+      "max": {
+       "over": 1.76,
+       "under": 2.07
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.04,
+       "under": 1.85
+      },
+      "max": {
+       "over": 2.04,
+       "under": 1.85
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.256,
+       "under": 1.559
+      },
+      "max": {
+       "over": 2.32,
+       "under": 1.59
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Millwall",
+   "away": "Charlton Athletic",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.752,
+       "under": 1.996
+      },
+      "max": {
+       "over": 1.88,
+       "under": 2.12
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 2.03,
+       "under": 1.86
+      },
+      "max": {
+       "over": 2.03,
+       "under": 1.86
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Swansea City",
+   "away": "Preston North End",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.6,
+       "under": 2.235
+      },
+      "max": {
+       "over": 1.69,
+       "under": 2.38
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.0,
+       "under": 1.817
+      },
+      "max": {
+       "over": 2.04,
+       "under": 1.85
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Southampton",
+   "away": "Blackburn Rovers",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.552,
+       "under": 2.342
+      },
+      "max": {
+       "over": 1.61,
+       "under": 2.56
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.893,
+       "under": 1.917
+      },
+      "max": {
+       "over": 1.93,
+       "under": 1.95
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.2,
+       "under": 1.55
+      },
+      "max": {
+       "over": 2.2,
+       "under": 1.55
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Burnley",
+   "away": "Stoke City",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.862,
+       "under": 1.883
+      },
+      "max": {
+       "over": 1.97,
+       "under": 1.99
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Derby County",
+   "away": "Lincoln City",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.86,
+       "under": 2.03
+      },
+      "max": {
+       "over": 1.86,
+       "under": 2.03
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.006,
+       "under": 1.747
+      },
+      "max": {
+       "over": 2.18,
+       "under": 1.81
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.692,
+       "under": 2.062
+      },
+      "max": {
+       "over": 1.77,
+       "under": 2.14
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.18,
+       "under": 1.63
+      },
+      "max": {
+       "over": 2.18,
+       "under": 1.63
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Norwich City",
+   "away": "Wolverhampton Wanderers",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.694,
+       "under": 2.062
+      },
+      "max": {
+       "over": 1.74,
+       "under": 2.12
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 2.0,
+       "under": 1.89
+      },
+      "max": {
+       "over": 2.0,
+       "under": 1.89
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Wrexham AFC",
+   "away": "Queens Park Rangers",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.95,
+       "under": 1.93
+      },
+      "max": {
+       "over": 1.95,
+       "under": 1.93
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.088,
+       "under": 1.692
+      },
+      "max": {
+       "over": 2.28,
+       "under": 1.75
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_efl_champ",
+   "leagueCode": "E1"
+  },
+  {
+   "home": "Brentford",
+   "away": "Newcastle United",
+   "commenceTime": "2026-12-19T12:30:00Z",
+   "bookmakers": 16,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.596,
+       "under": 2.314
+      },
+      "max": {
+       "over": 1.65,
+       "under": 2.44
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.982,
+       "under": 1.875
+      },
+      "max": {
+       "over": 2.01,
+       "under": 1.92
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.37,
+       "under": 1.56
+      },
+      "max": {
+       "over": 2.44,
+       "under": 1.57
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_epl",
+   "leagueCode": "E0"
+  },
+  {
+   "home": "Bournemouth",
+   "away": "Coventry City",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 16,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.545,
+       "under": 2.505
+      },
+      "max": {
+       "over": 1.55,
+       "under": 2.51
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.875,
+       "under": 1.972
+      },
+      "max": {
+       "over": 1.9,
+       "under": 2.0
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.358,
+       "under": 1.566
+      },
+      "max": {
+       "over": 2.45,
+       "under": 1.65
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_epl",
+   "leagueCode": "E0"
+  },
+  {
+   "home": "Leeds United",
+   "away": "Fulham",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 16,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 2.043,
+       "under": 1.773
+      },
+      "max": {
+       "over": 2.12,
+       "under": 1.85
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_epl",
+   "leagueCode": "E0"
+  },
+  {
+   "home": "Manchester City",
+   "away": "Hull City",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 16,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.405,
+       "under": 2.935
+      },
+      "max": {
+       "over": 1.41,
+       "under": 2.95
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 1.88,
+       "under": 1.99
+      },
+      "max": {
+       "over": 1.88,
+       "under": 1.99
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.035,
+       "under": 1.768
+      },
+      "max": {
+       "over": 2.15,
+       "under": 1.83
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_epl",
+   "leagueCode": "E0"
+  },
+  {
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "commenceTime": "2026-12-19T17:30:00Z",
+   "bookmakers": 17,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.515,
+       "under": 2.487
+      },
+      "max": {
+       "over": 1.56,
+       "under": 2.66
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.755,
+       "under": 2.13
+      },
+      "max": {
+       "over": 1.77,
+       "under": 2.14
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 1.995,
+       "under": 1.865
+      },
+      "max": {
+       "over": 2.01,
+       "under": 1.88
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.244,
+       "under": 1.657
+      },
+      "max": {
+       "over": 2.37,
+       "under": 1.72
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_epl",
+   "leagueCode": "E0"
+  },
+  {
+   "home": "Sevilla",
+   "away": "Real Racing Club de Santander",
+   "commenceTime": "2026-12-19T13:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.405,
+       "under": 2.935
+      },
+      "max": {
+       "over": 1.41,
+       "under": 2.95
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.035,
+       "under": 1.781
+      },
+      "max": {
+       "over": 2.19,
+       "under": 1.88
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_la_liga",
+   "leagueCode": "SP1"
+  },
+  {
+   "home": "Valencia",
+   "away": "Espanyol",
+   "commenceTime": "2026-12-19T15:15:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.87,
+       "under": 2.02
+      },
+      "max": {
+       "over": 1.87,
+       "under": 2.02
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.094,
+       "under": 1.732
+      },
+      "max": {
+       "over": 2.22,
+       "under": 1.86
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_la_liga",
+   "leagueCode": "SP1"
+  },
+  {
+   "home": "CA Osasuna",
+   "away": "Villarreal",
+   "commenceTime": "2026-12-19T17:30:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.637,
+       "under": 2.222
+      },
+      "max": {
+       "over": 1.74,
+       "under": 2.36
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.085,
+       "under": 1.825
+      },
+      "max": {
+       "over": 2.18,
+       "under": 1.9
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.35,
+       "under": 1.55
+      },
+      "max": {
+       "over": 2.35,
+       "under": 1.55
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_la_liga",
+   "leagueCode": "SP1"
+  },
+  {
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "commenceTime": "2026-12-19T20:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.155,
+       "under": 5.27
+      },
+      "max": {
+       "over": 1.16,
+       "under": 5.34
+      }
+     },
+     "4.5": {
+      "avg": {
+       "over": 2.005,
+       "under": 1.803
+      },
+      "max": {
+       "over": 2.12,
+       "under": 1.9
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_la_liga",
+   "leagueCode": "SP1"
+  },
+  {
+   "home": "Sabadell FC",
+   "away": "Las Palmas",
+   "commenceTime": "2026-12-19T13:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.797,
+       "under": 2.02
+      },
+      "max": {
+       "over": 1.83,
+       "under": 2.07
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.003,
+       "under": 1.711
+      },
+      "max": {
+       "over": 2.1,
+       "under": 1.88
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_segunda_division",
+   "leagueCode": "SP2"
+  },
+  {
+   "home": "AD Ceuta FC",
+   "away": "SD Eibar",
+   "commenceTime": "2026-12-19T15:15:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.861,
+       "under": 1.871
+      },
+      "max": {
+       "over": 2.02,
+       "under": 2.0
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_segunda_division",
+   "leagueCode": "SP2"
+  },
+  {
+   "home": "Burgos CF",
+   "away": "Girona FC",
+   "commenceTime": "2026-12-19T17:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.95,
+       "under": 1.8
+      },
+      "max": {
+       "over": 1.95,
+       "under": 1.8
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.045,
+       "under": 1.702
+      },
+      "max": {
+       "over": 2.24,
+       "under": 1.85
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_segunda_division",
+   "leagueCode": "SP2"
+  },
+  {
+   "home": "Real Sociedad B",
+   "away": "Córdoba",
+   "commenceTime": "2026-12-19T17:30:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.48,
+       "under": 2.48
+      },
+      "max": {
+       "over": 1.48,
+       "under": 2.48
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.71,
+       "under": 2.1
+      },
+      "max": {
+       "over": 1.71,
+       "under": 2.1
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.01,
+       "under": 1.803
+      },
+      "max": {
+       "over": 2.07,
+       "under": 1.83
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.147,
+       "under": 1.604
+      },
+      "max": {
+       "over": 2.2,
+       "under": 1.72
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_segunda_division",
+   "leagueCode": "SP2"
+  },
+  {
+   "home": "Almería",
+   "away": "Real Valladolid CF",
+   "commenceTime": "2026-12-19T20:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.684,
+       "under": 2.042
+      },
+      "max": {
+       "over": 1.74,
+       "under": 2.27
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.913,
+       "under": 1.873
+      },
+      "max": {
+       "over": 1.97,
+       "under": 1.9
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spain_segunda_division",
+   "leagueCode": "SP2"
+  },
+  {
+   "home": "Carrarese",
+   "away": "Avellino",
+   "commenceTime": "2026-12-19T14:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.958,
+       "under": 1.775
+      },
+      "max": {
+       "over": 2.1,
+       "under": 1.88
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Benevento",
+   "away": "Pisa",
+   "commenceTime": "2026-12-19T14:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.838,
+       "under": 1.884
+      },
+      "max": {
+       "over": 1.95,
+       "under": 2.02
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Padova",
+   "away": "Cesena FC",
+   "commenceTime": "2026-12-19T14:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.902,
+       "under": 1.825
+      },
+      "max": {
+       "over": 2.02,
+       "under": 1.95
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Juve Stabia",
+   "away": "Mantova",
+   "commenceTime": "2026-12-19T14:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.656,
+       "under": 2.075
+      },
+      "max": {
+       "over": 1.73,
+       "under": 2.23
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.845,
+       "under": 1.985
+      },
+      "max": {
+       "over": 1.88,
+       "under": 2.01
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.07,
+       "under": 1.73
+      },
+      "max": {
+       "over": 2.07,
+       "under": 1.73
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Vicenza",
+   "away": "Südtirol",
+   "commenceTime": "2026-12-19T14:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.935,
+       "under": 1.895
+      },
+      "max": {
+       "over": 1.96,
+       "under": 1.93
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.065,
+       "under": 1.682
+      },
+      "max": {
+       "over": 2.28,
+       "under": 1.75
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Empoli",
+   "away": "Sampdoria",
+   "commenceTime": "2026-12-19T16:15:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.78,
+       "under": 2.0
+      },
+      "max": {
+       "over": 1.78,
+       "under": 2.0
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 1.988,
+       "under": 1.743
+      },
+      "max": {
+       "over": 2.14,
+       "under": 1.83
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Ascoli",
+   "away": "Modena",
+   "commenceTime": "2026-12-19T18:30:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.619,
+       "under": 2.126
+      },
+      "max": {
+       "over": 1.66,
+       "under": 2.25
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.835,
+       "under": 1.98
+      },
+      "max": {
+       "over": 1.87,
+       "under": 2.0
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.07,
+       "under": 1.73
+      },
+      "max": {
+       "over": 2.07,
+       "under": 1.73
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_b",
+   "leagueCode": "I2"
+  },
+  {
+   "home": "Sassuolo",
+   "away": "Parma",
+   "commenceTime": "2026-12-19T14:00:00Z",
+   "bookmakers": 16,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.816,
+       "under": 1.963
+      },
+      "max": {
+       "over": 1.92,
+       "under": 2.03
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 2.12,
+       "under": 1.79
+      },
+      "max": {
+       "over": 2.12,
+       "under": 1.79
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_a",
+   "leagueCode": "I1"
+  },
+  {
+   "home": "AC Milan",
+   "away": "Como",
+   "commenceTime": "2026-12-19T17:00:00Z",
+   "bookmakers": 17,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.764,
+       "under": 2.043
+      },
+      "max": {
+       "over": 1.86,
+       "under": 2.14
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 2.04,
+       "under": 1.85
+      },
+      "max": {
+       "over": 2.04,
+       "under": 1.85
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_a",
+   "leagueCode": "I1"
+  },
+  {
+   "home": "AS Roma",
+   "away": "Juventus",
+   "commenceTime": "2026-12-19T19:45:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.676,
+       "under": 2.155
+      },
+      "max": {
+       "over": 1.76,
+       "under": 2.23
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.15,
+       "under": 1.725
+      },
+      "max": {
+       "over": 2.2,
+       "under": 1.74
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_italy_serie_a",
+   "leagueCode": "I1"
+  },
+  {
+   "home": "FSV Mainz 05",
+   "away": "1. FC Köln",
+   "commenceTime": "2026-12-19T14:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.51,
+       "under": 2.52
+      },
+      "max": {
+       "over": 1.52,
+       "under": 2.56
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.85,
+       "under": 1.99
+      },
+      "max": {
+       "over": 1.89,
+       "under": 2.05
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.304,
+       "under": 1.582
+      },
+      "max": {
+       "over": 2.4,
+       "under": 1.69
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga",
+   "leagueCode": "D1"
+  },
+  {
+   "home": "Augsburg",
+   "away": "SC Paderborn",
+   "commenceTime": "2026-12-19T14:30:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.345,
+       "under": 3.23
+      },
+      "max": {
+       "over": 1.35,
+       "under": 3.26
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 1.871,
+       "under": 1.92
+      },
+      "max": {
+       "over": 1.95,
+       "under": 2.02
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga",
+   "leagueCode": "D1"
+  },
+  {
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "commenceTime": "2026-12-19T14:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.215,
+       "under": 4.335
+      },
+      "max": {
+       "over": 1.22,
+       "under": 4.37
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 1.6,
+       "under": 2.264
+      },
+      "max": {
+       "over": 1.63,
+       "under": 2.39
+      }
+     },
+     "4.0": {
+      "avg": {
+       "over": 1.87,
+       "under": 1.963
+      },
+      "max": {
+       "over": 1.89,
+       "under": 2.0
+      }
+     },
+     "4.5": {
+      "avg": {
+       "over": 2.315,
+       "under": 1.595
+      },
+      "max": {
+       "over": 2.4,
+       "under": 1.69
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga",
+   "leagueCode": "D1"
+  },
+  {
+   "home": "Elversberg",
+   "away": "Hamburger SV",
+   "commenceTime": "2026-12-19T14:30:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.51,
+       "under": 2.54
+      },
+      "max": {
+       "over": 1.52,
+       "under": 2.56
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.817,
+       "under": 2.017
+      },
+      "max": {
+       "over": 1.84,
+       "under": 2.06
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.276,
+       "under": 1.62
+      },
+      "max": {
+       "over": 2.42,
+       "under": 1.7
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga",
+   "leagueCode": "D1"
+  },
+  {
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "commenceTime": "2026-12-19T17:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.265,
+       "under": 3.785
+      },
+      "max": {
+       "over": 1.27,
+       "under": 3.82
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 1.725,
+       "under": 2.078
+      },
+      "max": {
+       "over": 1.79,
+       "under": 2.22
+      }
+     },
+     "3.75": {
+      "avg": {
+       "over": 1.88,
+       "under": 2.01
+      },
+      "max": {
+       "over": 1.88,
+       "under": 2.01
+      }
+     },
+     "4.0": {
+      "avg": {
+       "over": 2.07,
+       "under": 1.73
+      },
+      "max": {
+       "over": 2.07,
+       "under": 1.73
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_germany_bundesliga",
+   "leagueCode": "D1"
+  },
+  {
+   "home": "Motherwell",
+   "away": "Dundee FC",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.657,
+       "under": 2.113
+      },
+      "max": {
+       "over": 1.75,
+       "under": 2.2
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.88,
+       "under": 1.94
+      },
+      "max": {
+       "over": 1.9,
+       "under": 1.99
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.12,
+       "under": 1.7
+      },
+      "max": {
+       "over": 2.12,
+       "under": 1.7
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spl",
+   "leagueCode": "SC0"
+  },
+  {
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.49,
+       "under": 2.58
+      },
+      "max": {
+       "over": 1.49,
+       "under": 2.58
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.7,
+       "under": 2.12
+      },
+      "max": {
+       "over": 1.7,
+       "under": 2.12
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.02,
+       "under": 1.81
+      },
+      "max": {
+       "over": 2.07,
+       "under": 1.83
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.081,
+       "under": 1.67
+      },
+      "max": {
+       "over": 2.32,
+       "under": 1.7
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spl",
+   "leagueCode": "SC0"
+  },
+  {
+   "home": "St Mirren",
+   "away": "Falkirk F.C.",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.68,
+       "under": 2.074
+      },
+      "max": {
+       "over": 1.77,
+       "under": 2.16
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.935,
+       "under": 1.885
+      },
+      "max": {
+       "over": 1.95,
+       "under": 1.93
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spl",
+   "leagueCode": "SC0"
+  },
+  {
+   "home": "Hibernian",
+   "away": "St Johnstone",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.603,
+       "under": 2.193
+      },
+      "max": {
+       "over": 1.68,
+       "under": 2.3
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.81,
+       "under": 2.02
+      },
+      "max": {
+       "over": 1.83,
+       "under": 2.07
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.06,
+       "under": 1.74
+      },
+      "max": {
+       "over": 2.06,
+       "under": 1.74
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_spl",
+   "leagueCode": "SC0"
+  },
+  {
+   "home": "Volos FC",
+   "away": "Levadiakos",
+   "commenceTime": "2026-12-19T15:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.0": {
+      "avg": {
+       "over": 1.7,
+       "under": 2.17
+      },
+      "max": {
+       "over": 1.7,
+       "under": 2.17
+      }
+     },
+     "2.25": {
+      "avg": {
+       "over": 1.99,
+       "under": 1.835
+      },
+      "max": {
+       "over": 2.01,
+       "under": 1.86
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.147,
+       "under": 1.609
+      },
+      "max": {
+       "over": 2.28,
+       "under": 1.65
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_greece_super_league",
+   "leagueCode": "G1"
+  },
+  {
+   "home": "Asteras Tripolis",
+   "away": "PAOK Thessaloniki",
+   "commenceTime": "2026-12-19T17:30:00Z",
+   "bookmakers": 11,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.806,
+       "under": 1.892
+      },
+      "max": {
+       "over": 1.88,
+       "under": 1.96
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_greece_super_league",
+   "leagueCode": "G1"
+  },
+  {
+   "home": "AE Kifisia FC",
+   "away": "Atromitos Athens",
+   "commenceTime": "2026-12-19T18:00:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.77,
+       "under": 1.99
+      },
+      "max": {
+       "over": 1.77,
+       "under": 1.99
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 1.989,
+       "under": 1.737
+      },
+      "max": {
+       "over": 2.08,
+       "under": 1.81
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_greece_super_league",
+   "leagueCode": "G1"
+  },
+  {
+   "home": "Excelsior",
+   "away": "AZ Alkmaar",
+   "commenceTime": "2026-12-19T15:30:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.585,
+       "under": 2.317
+      },
+      "max": {
+       "over": 1.64,
+       "under": 2.42
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.903,
+       "under": 1.89
+      },
+      "max": {
+       "over": 1.98,
+       "under": 1.9
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.353,
+       "under": 1.531
+      },
+      "max": {
+       "over": 2.42,
+       "under": 1.59
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_netherlands_eredivisie",
+   "leagueCode": "N1"
+  },
+  {
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "commenceTime": "2026-12-19T17:45:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.629,
+       "under": 2.199
+      },
+      "max": {
+       "over": 1.74,
+       "under": 2.28
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.92,
+       "under": 1.97
+      },
+      "max": {
+       "over": 1.92,
+       "under": 1.97
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.093,
+       "under": 1.71
+      },
+      "max": {
+       "over": 2.1,
+       "under": 1.71
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.5,
+       "under": 1.49
+      },
+      "max": {
+       "over": 2.5,
+       "under": 1.49
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_netherlands_eredivisie",
+   "leagueCode": "N1"
+  },
+  {
+   "home": "FC Utrecht",
+   "away": "Heerenveen",
+   "commenceTime": "2026-12-19T20:00:00Z",
+   "bookmakers": 15,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.53,
+       "under": 2.405
+      },
+      "max": {
+       "over": 1.54,
+       "under": 2.42
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.857,
+       "under": 1.935
+      },
+      "max": {
+       "over": 1.92,
+       "under": 1.95
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.232,
+       "under": 1.606
+      },
+      "max": {
+       "over": 2.48,
+       "under": 1.64
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_netherlands_eredivisie",
+   "leagueCode": "N1"
+  },
+  {
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "commenceTime": "2026-12-19T18:00:00Z",
+   "bookmakers": 13,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.97,
+       "under": 1.86
+      },
+      "max": {
+       "over": 2.01,
+       "under": 1.88
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.167,
+       "under": 1.639
+      },
+      "max": {
+       "over": 2.34,
+       "under": 1.72
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_portugal_primeira_liga",
+   "leagueCode": "P1"
+  },
+  {
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "commenceTime": "2026-12-19T20:30:00Z",
+   "bookmakers": 12,
+   "markets": {
+    "totals": {
+     "2.25": {
+      "avg": {
+       "over": 1.86,
+       "under": 1.89
+      },
+      "max": {
+       "over": 1.86,
+       "under": 1.89
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.053,
+       "under": 1.704
+      },
+      "max": {
+       "over": 2.26,
+       "under": 1.75
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_portugal_primeira_liga",
+   "leagueCode": "P1"
   }
  ]
 }
