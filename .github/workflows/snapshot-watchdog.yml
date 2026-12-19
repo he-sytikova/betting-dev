@@ -14,6 +14,10 @@ name: "Сторож свежести снимка"
 # Поэтому сторож дополнительно подписан на workflow_run стабильно бегающих
 # workflow: каждое их завершение даёт ему внеплановый тик с теми же
 # идемпотентными проверками (concurrency схлопывает дубли).
+# Уточнение от 19.12.2026: «Публикация Pages» исключена из подписки (её тик
+# всегда дублирует тик refresh'а), а все тики вне окна 07:00–14:00 МСК
+# немедленно завершаются no-op guard'ом — суточная частота снижена с ~40
+# до ~5–8 осмысленных проверок без ослабления защиты.
 on:
   workflow_dispatch:
   schedule:
@@ -22,7 +26,6 @@ on:
     workflows:
       - "Обновление календаря и модельного снимка"
       - "Фиксация прогнозов внутренних моделей"
-      - "Публикация сайта разработки на GitHub Pages"
       - "Формирование купонов"
     types: [completed]
 
@@ -43,6 +46,15 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+
+          # Guard окна (19.12.2026): смысл сторожа — утреннее окно старта
+          # игрового дня; вне 07:00–14:00 МСК любой тик (schedule или
+          # workflow_run) завершается немедленным no-op.
+          MSK_MIN=$(node -e "const m = new Date(Date.now() + 3 * 3600e3); process.stdout.write(String(m.getUTCHours() * 60 + m.getUTCMinutes()))")
+          if [ "$MSK_MIN" -lt 420 ] || [ "$MSK_MIN" -ge 840 ]; then
+            echo "Outside the 07:00-14:00 Moscow window (minute $MSK_MIN) — no-op."
+            exit 0
+          fi
 
           # Игровые сутки начинаются в 07:00 МСК (как gameDayKeyMsk в daily-board.js).
           GAME_DAY=$(node -e "
@@ -80,7 +92,6 @@ jobs:
 
           # Купоны: файл дня должен существовать после 09:40 МСК
           # (сбор по расписанию 09:35 МСК + запас на очередь).
-          MSK_MIN=$(node -e "const m = new Date(Date.now() + 3 * 3600e3); process.stdout.write(String(m.getUTCHours() * 60 + m.getUTCMinutes()))")
           if [ "$MSK_MIN" -lt 580 ]; then
             echo "Before 09:40 Moscow — coupon artifact not expected yet."
             exit 0
