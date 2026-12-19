@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-19T12:09:40.474197+00:00",
+ "generatedAt": "2026-12-19T17:01:52.856237+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.780853614",
@@ -22,6 +22,13 @@
    "league": "Aruba Championship",
    "home": "SV Sporting",
    "away": "SV La Fama"
+  },
+  {
+   "eventId": "s9-99.780920680",
+   "time": "2026-12-19T23:00:00+00:00",
+   "league": "Antigua and Barbuda. Premier League",
+   "home": "Grenades",
+   "away": "All Saints United"
   },
   {
    "eventId": "s9-99.780663574",
@@ -80,6 +87,13 @@
    "away": "Real Esteli"
   },
   {
+   "eventId": "s9-99.780906638",
+   "time": "2026-12-20T01:30:00+00:00",
+   "league": "Belize Premier League",
+   "home": "Napoles Belmopan",
+   "away": "Verdes"
+  },
+  {
    "eventId": "s9-99.780136299",
    "time": "2026-12-20T01:30:00+00:00",
    "league": "El Salvador. Primera Division",
@@ -99,6 +113,13 @@
    "league": "Emperor's Cup. Women",
    "home": "MyNavi Sendai (Women)",
    "away": "RB Omiya Ardija (Women)"
+  },
+  {
+   "eventId": "s9-99.780966943",
+   "time": "2026-12-20T03:00:00+00:00",
+   "league": "Japan Championship U21",
+   "home": "Kawasaki Frontale U21",
+   "away": "Vissel Kobe U21"
   },
   {
    "eventId": "s9-99.780379845",
@@ -143,6 +164,13 @@
    "away": "Classic Academy U21"
   },
   {
+   "eventId": "s9-99.780941347",
+   "time": "2026-12-20T05:00:00+00:00",
+   "league": "Japan Championship U21",
+   "home": "V-Varen Nagasaki U21",
+   "away": "Shimizu S Pulse U21"
+  },
+  {
    "eventId": "s9-99.780380888",
    "time": "2026-12-20T05:00:00+00:00",
    "league": "Japan. Japan Football League",
@@ -183,6 +211,13 @@
    "league": "Emperor's Cup. Women",
    "home": "Albirex Niigata (Women)",
    "away": "Nojima Stella (Women)"
+  },
+  {
+   "eventId": "s9-99.780915382",
+   "time": "2026-12-20T06:30:00+00:00",
+   "league": "Vietnam Championship U19",
+   "home": "Dak Lak U19",
+   "away": "Tay Ninh U19"
   },
   {
    "eventId": "s9-99.780836942",
@@ -332,11 +367,32 @@
    "away": "Borneo"
   },
   {
+   "eventId": "s9-99.780920862",
+   "time": "2026-12-20T08:30:00+00:00",
+   "league": "Thailand. 3rd League Cup",
+   "home": "Siam Navy",
+   "away": "Roi-Et PB United"
+  },
+  {
    "eventId": "s9-99.780227762",
    "time": "2026-12-20T08:45:00+00:00",
    "league": "Malaysia. SuperLeague",
    "home": "Kuching",
    "away": "Selangor"
+  },
+  {
+   "eventId": "s9-99.780971708",
+   "time": "2026-12-20T09:00:00+00:00",
+   "league": "Cyprus. First Division. Women",
+   "home": "Omonia Nikosia (Women)",
+   "away": "Aris Limassol (Women)"
+  },
+  {
+   "eventId": "s9-99.780969731",
+   "time": "2026-12-20T09:00:00+00:00",
+   "league": "Cyprus. First Division. Women",
+   "home": "Pegeia Akamas (Women)",
+   "away": "Apollon Limassol (Women)"
   },
   {
    "eventId": "s9-99.780598266",
@@ -351,6 +407,13 @@
    "league": "Myanmar. Premier League",
    "home": "Yadanarbon",
    "away": "Yangon United"
+  },
+  {
+   "eventId": "s9-99.780963392",
+   "time": "2026-12-20T09:00:00+00:00",
+   "league": "Turkey. PAF League U19",
+   "home": "Samsunspor U19",
+   "away": "Gaziantep U19"
   },
   {
    "eventId": "s9-99.780819349",
@@ -374,6 +437,13 @@
    "away": "AEK Athens U19"
   },
   {
+   "eventId": "s9-99.780914872",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Greece. SuperLeague 2 U19",
+   "home": "Larisa U19",
+   "away": "Nestos Chrysoupoli U19"
+  },
+  {
    "eventId": "s9-99.780527074",
    "time": "2026-12-20T10:00:00+00:00",
    "league": "Italy. Campionato Nazionale Primavera",
@@ -388,11 +458,46 @@
    "away": "Fiorentina U20"
   },
   {
+   "eventId": "s9-99.780920872",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Italy. Eccellenza",
+   "home": "Roma City",
+   "away": "Lupa Frascati"
+  },
+  {
+   "eventId": "s9-99.780888864",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Republic of Malawi. Super League. Women",
+   "home": "Ntopwa (Women)",
+   "away": "Ascent Academy (Women)"
+  },
+  {
    "eventId": "s9-99.780247772",
    "time": "2026-12-20T10:00:00+00:00",
    "league": "Spain. Tercera Division RFEF. Group 7",
    "home": "San Sebastian de los Reyes II",
    "away": "Fuenlabrada"
+  },
+  {
+   "eventId": "s9-99.780950192",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Spain. Tercera Division. Women",
+   "home": "Villarreal II (Women)",
+   "away": "Rojales (Women)"
+  },
+  {
+   "eventId": "s9-99.780880718",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Thailand. 3rd League Cup",
+   "home": "Padriew City",
+   "away": "Chattrakan City"
+  },
+  {
+   "eventId": "s9-99.780920270",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Thailand. 3rd League Cup",
+   "home": "Ubon Kruanapat",
+   "away": "Customs United"
   },
   {
    "eventId": "s9-99.779816282",
@@ -430,11 +535,32 @@
    "away": "Kahramanmaras Istiklal Spor"
   },
   {
+   "eventId": "s9-99.780946770",
+   "time": "2026-12-20T10:00:00+00:00",
+   "league": "Zambia Championship. National League. Women",
+   "home": "Luyando Foundation (Women)",
+   "away": "National Assembly (Women)"
+  },
+  {
    "eventId": "s9-99.780684874",
    "time": "2026-12-20T10:30:00+00:00",
    "league": "India. I-League",
    "home": "Real Kashmir",
    "away": "Rajasthan United"
+  },
+  {
+   "eventId": "s9-99.780920869",
+   "time": "2026-12-20T10:30:00+00:00",
+   "league": "Italy. Eccellenza",
+   "home": "Real Monterotondo",
+   "away": "Fregene 1948"
+  },
+  {
+   "eventId": "s9-99.780937358",
+   "time": "2026-12-20T10:30:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "AD Parla",
+   "away": "RCD Carabanchel"
   },
   {
    "eventId": "s9-99.779808586",
@@ -521,6 +647,13 @@
    "away": "Royal Cambodian Armed Forces"
   },
   {
+   "eventId": "s9-99.780890685",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Greece. SuperLeague 2 U19",
+   "home": "Kallithea U19",
+   "away": "Hellas Syrou U19"
+  },
+  {
    "eventId": "s9-99.780880369",
    "time": "2026-12-20T11:00:00+00:00",
    "league": "Kenya. Premier League",
@@ -540,6 +673,20 @@
    "league": "Portugal. Segunda Liga",
    "home": "Vizela",
    "away": "Penafiel"
+  },
+  {
+   "eventId": "s9-99.780912190",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain Cup. Women",
+   "home": "Deportivo Alaves (Women)",
+   "away": "Atletico Madrid (Women)"
+  },
+  {
+   "eventId": "s9-99.780915385",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain Cup. Women",
+   "home": "Valencia (Women)",
+   "away": "Real Sociedad (Women)"
   },
   {
    "eventId": "s9-99.779787425",
@@ -570,11 +717,25 @@
    "away": "UB Conquense II"
   },
   {
+   "eventId": "s9-99.780892866",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "Guadix",
+   "away": "Huetor Tajar"
+  },
+  {
    "eventId": "s9-99.780879857",
    "time": "2026-12-20T11:00:00+00:00",
    "league": "Spain. Regional League",
    "home": "SD Ordenes",
    "away": "UD Paiosaco"
+  },
+  {
+   "eventId": "s9-99.780903499",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "Sariegos",
+   "away": "Ciudad Rodrigo CF"
   },
   {
    "eventId": "s9-99.780388979",
@@ -647,6 +808,13 @@
    "away": "Barco"
   },
   {
+   "eventId": "s9-99.780977467",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Racing Portuense",
+   "away": "Real Betis III"
+  },
+  {
    "eventId": "s9-99.780048044",
    "time": "2026-12-20T11:00:00+00:00",
    "league": "Spain. Tercera Division RFEF. Group 10",
@@ -659,6 +827,48 @@
    "league": "Spain. Tercera Division RFEF. Group 11",
    "home": "Ibiza Islas Pitiusas",
    "away": "CE Manacor"
+  },
+  {
+   "eventId": "s9-99.780937949",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 13",
+   "home": "Cartagena II",
+   "away": "Bala Azul"
+  },
+  {
+   "eventId": "s9-99.780937946",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 13",
+   "home": "Mar Menor",
+   "away": "Cotillas"
+  },
+  {
+   "eventId": "s9-99.780979581",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 14",
+   "home": "SP Villafranca",
+   "away": "UD Montijo"
+  },
+  {
+   "eventId": "s9-99.780955249",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 17",
+   "home": "Internacional Huesca",
+   "away": "Real Zaragoza II"
+  },
+  {
+   "eventId": "s9-99.780979584",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 17",
+   "home": "SD Ejea",
+   "away": "Cuarte"
+  },
+  {
+   "eventId": "s9-99.780975495",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 2",
+   "home": "Condal",
+   "away": "Caudal Deportivo"
   },
   {
    "eventId": "s9-99.780050254",
@@ -920,6 +1130,13 @@
    "away": "Phrae United"
   },
   {
+   "eventId": "s9-99.780920267",
+   "time": "2026-12-20T11:00:00+00:00",
+   "league": "Thailand. 3rd League Cup",
+   "home": "Phichit United",
+   "away": "Korat City"
+  },
+  {
    "eventId": "s9-99.780879854",
    "time": "2026-12-20T11:00:00+00:00",
    "league": "Thailand. Thai Premier League",
@@ -941,7 +1158,7 @@
    "away": "Karacabey Belediyespor"
   },
   {
-   "eventId": "s9-99.780882999",
+   "eventId": "s9-99.780890009",
    "time": "2026-12-20T11:00:00+00:00",
    "league": "Vietnam. V-League",
    "home": "Dong Nai City",
@@ -990,6 +1207,27 @@
    "away": "Churchill Brothers"
   },
   {
+   "eventId": "s9-99.780914865",
+   "time": "2026-12-20T11:30:00+00:00",
+   "league": "Italy Cup. Women",
+   "home": "Frosinone (Women)",
+   "away": "Juventus (Women)"
+  },
+  {
+   "eventId": "s9-99.780914869",
+   "time": "2026-12-20T11:30:00+00:00",
+   "league": "Italy Cup. Women",
+   "home": "Genoa (Women)",
+   "away": "Fiorentina (Women)"
+  },
+  {
+   "eventId": "s9-99.780914101",
+   "time": "2026-12-20T11:30:00+00:00",
+   "league": "Italy Cup. Women",
+   "home": "Ternana (Women)",
+   "away": "Napoli (Women)"
+  },
+  {
    "eventId": "s9-99.777431059",
    "time": "2026-12-20T11:30:00+00:00",
    "league": "Italy. Serie A",
@@ -1030,6 +1268,13 @@
    "league": "Singapore. Premier League 2",
    "home": "Hougang United II",
    "away": "Balestier Khalsa II"
+  },
+  {
+   "eventId": "s9-99.780937355",
+   "time": "2026-12-20T11:30:00+00:00",
+   "league": "Spain. Segunda Division RFEF. Women",
+   "home": "Espanyol II (Women)",
+   "away": "Villaviciosa de Odon (Women)"
   },
   {
    "eventId": "s9-99.780694359",
@@ -1193,11 +1438,32 @@
    "away": "Nairobi City Stars"
   },
   {
+   "eventId": "s9-99.780893667",
+   "time": "2026-12-20T12:00:00+00:00",
+   "league": "Kenya. Super League",
+   "home": "Kibera Black Stars",
+   "away": "Soy United"
+  },
+  {
+   "eventId": "s9-99.780884442",
+   "time": "2026-12-20T12:00:00+00:00",
+   "league": "Kosovo. Superleague",
+   "home": "KF Drita",
+   "away": "Ballkani"
+  },
+  {
    "eventId": "s9-99.780880721",
    "time": "2026-12-20T12:00:00+00:00",
    "league": "Kosovo. Superleague",
    "home": "Prishtina",
    "away": "Malisheva"
+  },
+  {
+   "eventId": "s9-99.780886924",
+   "time": "2026-12-20T12:00:00+00:00",
+   "league": "Morocco Championship. Women",
+   "home": "Berkane (Women)",
+   "away": "Union Touarga (Women)"
   },
   {
    "eventId": "s9-99.780882703",
@@ -1219,6 +1485,20 @@
    "league": "Scotland. Premier League",
    "home": "Aberdeen",
    "away": "Celtic"
+  },
+  {
+   "eventId": "s9-99.780903539",
+   "time": "2026-12-20T12:00:00+00:00",
+   "league": "Seychelles Championship",
+   "home": "Saint Louis Suns United",
+   "away": "Rovers Cascade"
+  },
+  {
+   "eventId": "s9-99.780908042",
+   "time": "2026-12-20T12:00:00+00:00",
+   "league": "Spain Cup. Women",
+   "home": "Eibar (Women)",
+   "away": "CD Tenerife (Women)"
   },
   {
    "eventId": "s9-99.779781140",
@@ -1354,6 +1634,34 @@
    "away": "1. Saarbrucken"
   },
   {
+   "eventId": "s9-99.780891378",
+   "time": "2026-12-20T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Creck",
+   "away": "Chitipa United"
+  },
+  {
+   "eventId": "s9-99.780896026",
+   "time": "2026-12-20T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Dedza Dynamos",
+   "away": "Karonga United"
+  },
+  {
+   "eventId": "s9-99.780887905",
+   "time": "2026-12-20T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Moyale Barracks",
+   "away": "Blue Eagles"
+  },
+  {
+   "eventId": "s9-99.780890006",
+   "time": "2026-12-20T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Silver Strikers",
+   "away": "Big Bullets"
+  },
+  {
    "eventId": "s9-99.779797010",
    "time": "2026-12-20T12:30:00+00:00",
    "league": "Turkey. TFF 2. Lig",
@@ -1366,6 +1674,13 @@
    "league": "Turkey. TFF 2. Lig",
    "home": "Sakaryaspor",
    "away": "Fethiyespor"
+  },
+  {
+   "eventId": "s9-99.780920261",
+   "time": "2026-12-20T12:30:00+00:00",
+   "league": "Turkey. TFF 3. Lig",
+   "home": "Karsıyaka",
+   "away": "1922 Aksehirspor"
   },
   {
    "eventId": "s9-99.779773332",
@@ -1408,6 +1723,13 @@
    "league": "Algeria. Ligue 2",
    "home": "WA Mostaganem",
    "away": "Hussein Dey"
+  },
+  {
+   "eventId": "s9-99.780971868",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Brazil. Campeonato Paraense U20",
+   "home": "Clube do Remo U20",
+   "away": "Paysandu U20"
   },
   {
    "eventId": "s9-99.779776622",
@@ -1494,6 +1816,13 @@
    "away": "TSG 1899 Hoffenheim (Women)"
   },
   {
+   "eventId": "s9-99.780969734",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Greece Championship. Women",
+   "home": "OFI (Women)",
+   "away": "AEK Athens (Women)"
+  },
+  {
    "eventId": "s9-99.780727440",
    "time": "2026-12-20T13:00:00+00:00",
    "league": "Greece. League 3",
@@ -1527,6 +1856,13 @@
    "league": "Greece. League 3",
    "home": "Asteras Magoula",
    "away": "AE Mykonou"
+  },
+  {
+   "eventId": "s9-99.780952226",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Greece. League 3",
+   "home": "Asteras Stavrou",
+   "away": "AO Karystos"
   },
   {
    "eventId": "s9-99.780727431",
@@ -1585,6 +1921,20 @@
    "away": "Kyanos Astir Varis"
   },
   {
+   "eventId": "s9-99.780903542",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Greece. League 3",
+   "home": "Thyella Katsikas",
+   "away": "Naousa"
+  },
+  {
+   "eventId": "s9-99.780903545",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Greece. League 3",
+   "home": "Veria",
+   "away": "Megas Alexandros Florina"
+  },
+  {
    "eventId": "s9-99.779599461",
    "time": "2026-12-20T13:00:00+00:00",
    "league": "Greece. SuperLeague 2",
@@ -1611,6 +1961,20 @@
    "league": "Kenya. Super League",
    "home": "Talanta",
    "away": "BB Bread"
+  },
+  {
+   "eventId": "s9-99.780888861",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Republic of Malawi. Super League. Women",
+   "home": "Big Bullets (Women)",
+   "away": "Silver Strikers (Women)"
+  },
+  {
+   "eventId": "s9-99.780890688",
+   "time": "2026-12-20T13:00:00+00:00",
+   "league": "Republic of Malawi. Super League. Women",
+   "home": "Civil Service (Women)",
+   "away": "Rumphi Sisters (Women)"
   },
   {
    "eventId": "s9-99.780619280",
@@ -1795,11 +2159,46 @@
    "away": "Internazionale Milano (Women)"
   },
   {
+   "eventId": "s9-99.780924281",
+   "time": "2026-12-20T13:30:00+00:00",
+   "league": "Italy Cup. Women",
+   "home": "Como 1907 (Women)",
+   "away": "Lazio (Women)"
+  },
+  {
+   "eventId": "s9-99.780909124",
+   "time": "2026-12-20T13:30:00+00:00",
+   "league": "Italy Cup. Women",
+   "home": "Parma (Women)",
+   "away": "AC Milan (Women)"
+  },
+  {
    "eventId": "s9-99.780733188",
    "time": "2026-12-20T13:30:00+00:00",
    "league": "Italy Cup. Women",
    "home": "Sassuolo Calcio (Women)",
    "away": "Como (Women)"
+  },
+  {
+   "eventId": "s9-99.780928591",
+   "time": "2026-12-20T13:30:00+00:00",
+   "league": "Italy. Eccellenza",
+   "home": "ASD Citta di San Vito lo Capo",
+   "away": "Virtus Akragas SLP"
+  },
+  {
+   "eventId": "s9-99.780920875",
+   "time": "2026-12-20T13:30:00+00:00",
+   "league": "Italy. Eccellenza",
+   "home": "Real Grazzanise",
+   "away": "Marianella"
+  },
+  {
+   "eventId": "s9-99.780930603",
+   "time": "2026-12-20T13:30:00+00:00",
+   "league": "Italy. Eccellenza",
+   "home": "Sporting Ponte",
+   "away": "Solofra"
   },
   {
    "eventId": "s9-99.779805580",
@@ -1956,6 +2355,13 @@
    "away": "Valenzana"
   },
   {
+   "eventId": "s9-99.780337817",
+   "time": "2026-12-20T13:30:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "Este",
+   "away": "ASD Campodarsego"
+  },
+  {
    "eventId": "s9-99.780677608",
    "time": "2026-12-20T13:30:00+00:00",
    "league": "Italy. Serie D",
@@ -2045,13 +2451,6 @@
    "league": "Italy. Serie D",
    "home": "SCD Progresso Calcio",
    "away": "AC Prato"
-  },
-  {
-   "eventId": "s9-99.780705180",
-   "time": "2026-12-20T13:30:00+00:00",
-   "league": "Italy. Serie D",
-   "home": "SSD Palermo",
-   "away": "Castrumfavara"
   },
   {
    "eventId": "s9-99.780337808",
@@ -2355,6 +2754,13 @@
    "away": "Kerala Blasters"
   },
   {
+   "eventId": "s9-99.780913410",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Italy Cup. Women",
+   "home": "Bologna 1909 (Women)",
+   "away": "Roma (Women)"
+  },
+  {
    "eventId": "s9-99.780527271",
    "time": "2026-12-20T14:00:00+00:00",
    "league": "Italy. Campionato Nazionale Primavera",
@@ -2381,6 +2787,41 @@
    "league": "Italy. Serie B",
    "home": "Catanzaro 1929",
    "away": "A.S.D. Atletico Arezzo"
+  },
+  {
+   "eventId": "s9-99.780679485",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "ASD Monastir",
+   "away": "Ossese"
+  },
+  {
+   "eventId": "s9-99.780706140",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "Martina Calcio 1947",
+   "away": "Gladiator"
+  },
+  {
+   "eventId": "s9-99.780687529",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "Nocerina",
+   "away": "Francavilla 1931"
+  },
+  {
+   "eventId": "s9-99.780705180",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "SSD Palermo",
+   "away": "Castrumfavara"
+  },
+  {
+   "eventId": "s9-99.780700238",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Italy. Serie D",
+   "home": "US Vigor Senigallia",
+   "away": "Angelana"
   },
   {
    "eventId": "s9-99.779320312",
@@ -2423,6 +2864,13 @@
    "league": "Scotland Championship. Women",
    "home": "Spartans (Women)",
    "away": "Celtic (Women)"
+  },
+  {
+   "eventId": "s9-99.780895440",
+   "time": "2026-12-20T14:00:00+00:00",
+   "league": "Scotland. Premier League 2. Women",
+   "home": "Queen's Park (Women)",
+   "away": "Renfrew (Women)"
   },
   {
    "eventId": "s9-99.779338841",
@@ -2607,6 +3055,27 @@
    "away": "AS FAN Niamey"
   },
   {
+   "eventId": "s9-99.780935470",
+   "time": "2026-12-20T15:00:00+00:00",
+   "league": "Nigeria. National League",
+   "home": "Bayelsa United",
+   "away": "Akwa United"
+  },
+  {
+   "eventId": "s9-99.780897954",
+   "time": "2026-12-20T15:00:00+00:00",
+   "league": "Nigeria. Premier League",
+   "home": "Niger Tornadoes",
+   "away": "Doma United"
+  },
+  {
+   "eventId": "s9-99.780901990",
+   "time": "2026-12-20T15:00:00+00:00",
+   "league": "Nigeria. Premier League",
+   "home": "Rivers United",
+   "away": "Enyimba"
+  },
+  {
    "eventId": "s9-99.780384960",
    "time": "2026-12-20T15:00:00+00:00",
    "league": "Portugal Championship U19",
@@ -2677,7 +3146,7 @@
    "away": "Nazarenos"
   },
   {
-   "eventId": "s9-99.780712462",
+   "eventId": "s9-99.780920258",
    "time": "2026-12-20T15:00:00+00:00",
    "league": "Portugal. National Championship",
    "home": "Associacao Desportiva Nogueirense",
@@ -2859,6 +3328,20 @@
    "away": "Alcantarilla"
   },
   {
+   "eventId": "s9-99.780975501",
+   "time": "2026-12-20T15:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 18",
+   "home": "Guadalajara II",
+   "away": "CP Villarrobledo"
+  },
+  {
+   "eventId": "s9-99.780960599",
+   "time": "2026-12-20T15:00:00+00:00",
+   "league": "Spain. Tercera Division. Women",
+   "home": "Palencia (Women)",
+   "away": "Ponferrada (Women)"
+  },
+  {
    "eventId": "s9-99.780686728",
    "time": "2026-12-20T15:00:00+00:00",
    "league": "Spain. Youth Championship",
@@ -2871,6 +3354,13 @@
    "league": "Spain. Youth Championship",
    "home": "Kelme U19",
    "away": "UCAM Murcia U19"
+  },
+  {
+   "eventId": "s9-99.780895437",
+   "time": "2026-12-20T15:00:00+00:00",
+   "league": "Togo. Championnat National",
+   "home": "Etoile Filante Lome",
+   "away": "Entente II"
   },
   {
    "eventId": "s9-99.777464884",
@@ -2908,7 +3398,7 @@
    "away": "Vitesse Bobo-Dioulasso"
   },
   {
-   "eventId": "s9-99.780807385",
+   "eventId": "s9-99.780919235",
    "time": "2026-12-20T15:30:00+00:00",
    "league": "Burkina Faso",
    "home": "Salitas",
@@ -2936,6 +3426,13 @@
    "away": "Iraklis Thessaloniki"
   },
   {
+   "eventId": "s9-99.780907567",
+   "time": "2026-12-20T15:30:00+00:00",
+   "league": "Ivory Coast Championship",
+   "home": "Inova SCA",
+   "away": "Olympique Adiake"
+  },
+  {
    "eventId": "s9-99.780875822",
    "time": "2026-12-20T15:30:00+00:00",
    "league": "Ivory Coast. League 2",
@@ -2948,6 +3445,13 @@
    "league": "Portugal. Primeira Liga",
    "home": "Nacional da Madeira",
    "away": "Moreirense"
+  },
+  {
+   "eventId": "s9-99.780903502",
+   "time": "2026-12-20T15:30:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "CSD Arzua",
+   "away": "Puebla del Caraminal"
   },
   {
    "eventId": "s9-99.779784419",
@@ -3041,7 +3545,7 @@
    "away": "Al-Najma Manama"
   },
   {
-   "eventId": "s9-99.780844735",
+   "eventId": "s9-99.780960373",
    "time": "2026-12-20T16:00:00+00:00",
    "league": "Bahrain. King's Cup",
    "home": "Riffa",
@@ -3076,6 +3580,13 @@
    "away": "Raja Casablanca"
   },
   {
+   "eventId": "s9-99.780975507",
+   "time": "2026-12-20T16:00:00+00:00",
+   "league": "Costa Rica. Segunda Division. Women",
+   "home": "FF San Ramon (Women)",
+   "away": "Somos La Union (Women)"
+  },
+  {
    "eventId": "s9-99.777041442",
    "time": "2026-12-20T16:00:00+00:00",
    "league": "England. National League",
@@ -3088,6 +3599,13 @@
    "league": "Greece. SuperLeague 2",
    "home": "Asteras Tripolis II",
    "away": "Panionios"
+  },
+  {
+   "eventId": "s9-99.780922780",
+   "time": "2026-12-20T16:00:00+00:00",
+   "league": "Maldives. Premier League",
+   "home": "United Victory",
+   "away": "TC Sports"
   },
   {
    "eventId": "s9-99.780375736",
@@ -3181,11 +3699,25 @@
    "away": "Egabrense"
   },
   {
+   "eventId": "s9-99.780975504",
+   "time": "2026-12-20T16:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 18",
+   "home": "Villarrubia CF",
+   "away": "Manchego"
+  },
+  {
    "eventId": "s9-99.780244670",
    "time": "2026-12-20T16:00:00+00:00",
    "league": "Spain. Tercera Division RFEF. Group 2",
    "home": "Mosconia",
    "away": "Club Siero"
+  },
+  {
+   "eventId": "s9-99.780957376",
+   "time": "2026-12-20T16:00:00+00:00",
+   "league": "Spain. Tercera Division. Women",
+   "home": "C.D. Villa de Simancas (Women)",
+   "away": "Burgos II (Women)"
   },
   {
    "eventId": "s9-99.780686722",
@@ -3221,6 +3753,27 @@
    "league": "Italy. Serie B",
    "home": "Citta di Palermo",
    "away": "Virtus Entella"
+  },
+  {
+   "eventId": "s9-99.780908027",
+   "time": "2026-12-20T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Kallon",
+   "away": "Diamond Stars"
+  },
+  {
+   "eventId": "s9-99.780901987",
+   "time": "2026-12-20T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Mighty Blackpool",
+   "away": "Bo Rangers"
+  },
+  {
+   "eventId": "s9-99.780904664",
+   "time": "2026-12-20T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Waterloo Sierra Leone",
+   "away": "Western United Freetown"
   },
   {
    "eventId": "s9-99.776203321",
@@ -3293,7 +3846,7 @@
    "away": "Manchester United"
   },
   {
-   "eventId": "s9-99.780789886",
+   "eventId": "s9-99.780701851",
    "time": "2026-12-20T16:30:00+00:00",
    "league": "Gambian Championship. 1st Division",
    "home": "BST Galaxy",
@@ -3314,7 +3867,7 @@
    "away": "Falcons"
   },
   {
-   "eventId": "s9-99.780850062",
+   "eventId": "s9-99.780846136",
    "time": "2026-12-20T16:30:00+00:00",
    "league": "Gambian Championship. 1st Division",
    "home": "Medina United",
@@ -3468,6 +4021,13 @@
    "away": "Mollerusa"
   },
   {
+   "eventId": "s9-99.780937361",
+   "time": "2026-12-20T16:45:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "ED Moratalaz",
+   "away": "CD Canillas"
+  },
+  {
    "eventId": "s9-99.779776613",
    "time": "2026-12-20T17:00:00+00:00",
    "league": "Cyprus. First Division",
@@ -3494,6 +4054,13 @@
    "league": "Mauritania. Championnat D1",
    "home": "Nouakchott King's",
    "away": "Kedia"
+  },
+  {
+   "eventId": "s9-99.780920803",
+   "time": "2026-12-20T17:00:00+00:00",
+   "league": "Mauritania. Championnat D1",
+   "home": "Tevragh-Zeina",
+   "away": "Kaedi"
   },
   {
    "eventId": "s9-99.780395446",
@@ -3543,6 +4110,13 @@
    "league": "Spain. Youth Championship",
    "home": "Indautxu U19",
    "away": "Mareo Logrono U19"
+  },
+  {
+   "eventId": "s9-99.780905951",
+   "time": "2026-12-20T17:15:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Hapoel Nof HaGalil",
+   "away": "Hapoel Bnei Musmus"
   },
   {
    "eventId": "s9-99.779787422",
@@ -3615,6 +4189,13 @@
    "away": "Leganes"
   },
   {
+   "eventId": "s9-99.780905948",
+   "time": "2026-12-20T18:00:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Hapoel Umm al-Fahm",
+   "away": "Hapoel Migdal HaEmek"
+  },
+  {
    "eventId": "s9-99.780875825",
    "time": "2026-12-20T18:00:00+00:00",
    "league": "Ivory Coast. League 2",
@@ -3678,6 +4259,13 @@
    "away": "Hapoel Ramat Gan Giv'atayim"
   },
   {
+   "eventId": "s9-99.780965136",
+   "time": "2026-12-20T18:30:00+00:00",
+   "league": "Brazil. Campeonato Paulista. Women",
+   "home": "Ferroviaria SP (Women)",
+   "away": "Palmeiras (Women)"
+  },
+  {
    "eventId": "s9-99.779394835",
    "time": "2026-12-20T18:30:00+00:00",
    "league": "Germany. 3. Liga",
@@ -3699,6 +4287,13 @@
    "away": "Mons Calpe"
   },
   {
+   "eventId": "s9-99.780981201",
+   "time": "2026-12-20T19:00:00+00:00",
+   "league": "Bolivia. Primera Division",
+   "home": "ABB",
+   "away": "Deportivo Mineros Potosi"
+  },
+  {
    "eventId": "s9-99.780813470",
    "time": "2026-12-20T19:00:00+00:00",
    "league": "CAF Confederation Cup",
@@ -3713,6 +4308,13 @@
    "away": "PEC Zwolle"
   },
   {
+   "eventId": "s9-99.780926815",
+   "time": "2026-12-20T19:00:00+00:00",
+   "league": "Spain Cup. Women",
+   "home": "Logrono United (Women)",
+   "away": "Barcelona (Women)"
+  },
+  {
    "eventId": "s9-99.779787392",
    "time": "2026-12-20T19:30:00+00:00",
    "league": "Spain. Primera Division RFEF. Group 2",
@@ -3720,11 +4322,25 @@
    "away": "Sant Andreu"
   },
   {
+   "eventId": "s9-99.780979080",
+   "time": "2026-12-20T19:30:00+00:00",
+   "league": "Suriname Championship",
+   "home": "Notch",
+   "away": "Inter Wanica"
+  },
+  {
    "eventId": "s9-99.777431053",
    "time": "2026-12-20T19:45:00+00:00",
    "league": "Italy. Serie A",
    "home": "Atalanta",
    "away": "Napoli"
+  },
+  {
+   "eventId": "s9-99.780891381",
+   "time": "2026-12-20T19:50:00+00:00",
+   "league": "Mauritania. Championnat D1",
+   "home": "Nouakchott Academy",
+   "away": "ASC Gendrim"
   },
   {
    "eventId": "s9-99.780274925",
@@ -3739,6 +4355,34 @@
    "league": "Coupe de France",
    "home": "Reipertswiller",
    "away": "RC Lens"
+  },
+  {
+   "eventId": "s9-99.780950964",
+   "time": "2026-12-20T20:00:00+00:00",
+   "league": "Honduras. Liga Nacional. Reserve League",
+   "home": "Platense Puerto Cortes II",
+   "away": "Club Deportivo Olimpia II"
+  },
+  {
+   "eventId": "s9-99.780950961",
+   "time": "2026-12-20T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Cavalier",
+   "away": "Dunbeholden"
+  },
+  {
+   "eventId": "s9-99.780942862",
+   "time": "2026-12-20T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Humble Lions",
+   "away": "Tivoli Gardens"
+  },
+  {
+   "eventId": "s9-99.780953928",
+   "time": "2026-12-20T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Mount Pleasant Academy",
+   "away": "Tru Juice"
   },
   {
    "eventId": "s9-99.777464887",
