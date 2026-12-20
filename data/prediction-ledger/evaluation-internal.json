@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:43:57.591Z",
+  "generatedAt": "2026-12-20T04:19:23.738Z",
   "ledgerFiles": [
     "2026-11-01.jsonl",
     "2026-11-02.jsonl",
@@ -38,28 +38,31 @@
     "2026-12-13.jsonl",
     "2026-12-14.jsonl",
     "2026-12-15.jsonl",
-    "2026-12-16.jsonl"
+    "2026-12-16.jsonl",
+    "2026-12-17.jsonl",
+    "2026-12-18.jsonl",
+    "2026-12-19.jsonl"
   ],
   "dataset": {
     "domestic": "data/corners_cards_training.csv",
     "bsdEuro": {
       "files": 18,
-      "matches": 4843,
-      "unresolvedTeams": 231
+      "matches": 5074,
+      "unresolvedTeams": 0
     },
     "bsdEuroStats": {
       "files": 18,
-      "matches": 4843,
-      "unresolvedTeams": 231
+      "matches": 5074,
+      "unresolvedTeams": 0
     }
   },
   "selectionPolicy": "latest capture strictly before kickoff per fixture; domestic actuals from football-data.co.uk via the training dataset, euro-cup actuals from BSD (sports.bzzoiro.com) raw downloads",
   "coverage": {
-    "ledgerRecords": 2776,
-    "uniquePreKickoffFixtures": 2313,
-    "unresolvedLeague": 0,
+    "ledgerRecords": 3051,
+    "uniquePreKickoffFixtures": 2588,
+    "unresolvedLeague": 18,
     "unresolvedTeam": 0,
-    "noDatasetRow": 97,
+    "noDatasetRow": 354,
     "evaluated": 2216,
     "datasetUnavailable": 0
   },
@@ -120,10 +123,10 @@
           },
           "1.5": {
             "n": 697,
-            "logLoss": 0.30864,
-            "brier": 0.08606,
+            "logLoss": 0.30422,
+            "brier": 0.08475,
             "meanPredicted": 0.8908,
-            "observedRate": 0.9024
+            "observedRate": 0.9039
           },
           "2.5": {
             "n": 180,
@@ -308,10 +311,10 @@
           "cards": {
             "1.5": {
               "n": 26,
-              "logLoss": 0.28337,
-              "brier": 0.07236,
+              "logLoss": 0.16496,
+              "brier": 0.03729,
               "meanPredicted": 0.9433,
-              "observedRate": 0.9231
+              "observedRate": 0.9615
             },
             "2.5": {
               "n": 8,
@@ -4149,10 +4152,10 @@
         "fouls": {
           "20.5": {
             "n": 696,
-            "logLoss": 0.50466,
-            "brier": 0.16754,
+            "logLoss": 0.49844,
+            "brier": 0.16614,
             "meanPredicted": 0.7534,
-            "observedRate": 0.7428
+            "observedRate": 0.7443
           },
           "22.5": {
             "n": 179,
@@ -4186,10 +4189,10 @@
         "shots": {
           "19.5": {
             "n": 696,
-            "logLoss": 0.32735,
-            "brier": 0.09289,
+            "logLoss": 0.32631,
+            "brier": 0.09239,
             "meanPredicted": 0.8232,
-            "observedRate": 0.8836
+            "observedRate": 0.8851
           },
           "21.5": {
             "n": 179,
@@ -4223,10 +4226,10 @@
         "sot": {
           "7.5": {
             "n": 696,
-            "logLoss": 0.61538,
-            "brier": 0.21282,
+            "logLoss": 0.61587,
+            "brier": 0.21306,
             "meanPredicted": 0.7035,
-            "observedRate": 0.6681
+            "observedRate": 0.6667
           },
           "8.5": {
             "n": 179,
@@ -4263,10 +4266,10 @@
           "fouls": {
             "20.5": {
               "n": 26,
-              "logLoss": 0.20898,
-              "brier": 0.03978,
+              "logLoss": 0.04245,
+              "brier": 0.00232,
               "meanPredicted": 0.9588,
-              "observedRate": 0.9615
+              "observedRate": 1
             },
             "22.5": {
               "n": 8,
@@ -4300,10 +4303,10 @@
           "shots": {
             "19.5": {
               "n": 26,
-              "logLoss": 0.6202,
-              "brier": 0.21784,
+              "logLoss": 0.59244,
+              "brier": 0.20453,
               "meanPredicted": 0.7274,
-              "observedRate": 0.6538
+              "observedRate": 0.6923
             },
             "21.5": {
               "n": 8,
@@ -4337,10 +4340,10 @@
           "sot": {
             "7.5": {
               "n": 26,
-              "logLoss": 0.72238,
-              "brier": 0.26397,
+              "logLoss": 0.73543,
+              "brier": 0.27043,
               "meanPredicted": 0.636,
-              "observedRate": 0.5
+              "observedRate": 0.4615
             },
             "8.5": {
               "n": 8,
