@@ -1,38 +1,38 @@
 {
  "date": "2026-12-21",
- "fetchedAt": "2026-12-21T08:14:38.283681+00:00",
+ "fetchedAt": "2026-12-21T17:48:28.822074+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 306,
-  "remaining": 194
+  "used": 312,
+  "remaining": 188
  },
  "matches": [
   {
    "home": "HamKam",
    "away": "Kongsvinger",
    "commenceTime": "2026-12-21T17:00:00Z",
-   "bookmakers": 7,
+   "bookmakers": 6,
    "markets": {
     "totals": {
-     "3.25": {
+     "1.75": {
       "avg": {
-       "over": 1.97,
-       "under": 1.88
+       "over": 1.91,
+       "under": 1.93
       },
       "max": {
-       "over": 1.97,
-       "under": 1.88
+       "over": 1.91,
+       "under": 1.93
       }
      },
-     "3.5": {
+     "2.5": {
       "avg": {
-       "over": 2.208,
-       "under": 1.58
+       "over": 1.63,
+       "under": 2.002
       },
       "max": {
-       "over": 2.25,
-       "under": 1.67
+       "over": 1.7,
+       "under": 2.06
       }
      }
     }
@@ -44,37 +44,17 @@
    "home": "Trabzonspor",
    "away": "Kocaelispor",
    "commenceTime": "2026-12-21T17:00:00Z",
-   "bookmakers": 15,
+   "bookmakers": 11,
    "markets": {
     "totals": {
-     "2.5": {
+     "1.5": {
       "avg": {
-       "over": 1.648,
-       "under": 2.147
+       "over": 1.998,
+       "under": 1.731
       },
       "max": {
-       "over": 1.77,
-       "under": 2.26
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 1.92,
-       "under": 1.97
-      },
-      "max": {
-       "over": 1.92,
-       "under": 1.97
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 2.1,
-       "under": 1.705
-      },
-      "max": {
-       "over": 2.13,
-       "under": 1.73
+       "over": 2.34,
+       "under": 2.06
       }
      }
     }
@@ -91,42 +71,42 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.24,
-       "under": 3.7
+       "over": 1.21,
+       "under": 4.15
       },
       "max": {
-       "over": 1.24,
-       "under": 3.7
+       "over": 1.21,
+       "under": 4.15
       }
      },
      "3.5": {
       "avg": {
-       "over": 1.681,
-       "under": 2.024
+       "over": 1.55,
+       "under": 2.218
       },
       "max": {
-       "over": 1.71,
-       "under": 2.2
-      }
-     },
-     "3.75": {
-      "avg": {
-       "over": 1.855,
-       "under": 1.97
-      },
-      "max": {
-       "over": 1.88,
-       "under": 1.99
+       "over": 1.57,
+       "under": 2.31
       }
      },
      "4.0": {
       "avg": {
-       "over": 2.03,
-       "under": 1.76
+       "over": 1.82,
+       "under": 1.983
       },
       "max": {
-       "over": 2.03,
-       "under": 1.76
+       "over": 1.83,
+       "under": 2.02
+      }
+     },
+     "4.5": {
+      "avg": {
+       "over": 2.29,
+       "under": 1.58
+      },
+      "max": {
+       "over": 2.3,
+       "under": 1.61
       }
      }
     }
@@ -138,17 +118,27 @@
    "home": "Famalicão",
    "away": "FC Porto",
    "commenceTime": "2026-12-21T20:45:00Z",
-   "bookmakers": 13,
+   "bookmakers": 12,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.798,
-       "under": 1.955
+       "over": 1.676,
+       "under": 2.073
       },
       "max": {
-       "over": 1.9,
-       "under": 2.08
+       "over": 1.74,
+       "under": 2.2
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.91,
+       "under": 1.98
+      },
+      "max": {
+       "over": 1.91,
+       "under": 1.98
       }
      }
     }
@@ -165,12 +155,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.795,
-       "under": 1.941
+       "over": 1.802,
+       "under": 1.938
       },
       "max": {
-       "over": 1.91,
-       "under": 2.04
+       "over": 1.97,
+       "under": 2.03
       }
      }
     }
@@ -187,32 +177,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.626,
-       "under": 2.23
+       "over": 1.516,
+       "under": 2.431
       },
       "max": {
-       "over": 1.71,
-       "under": 2.32
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 1.83,
-       "under": 2.08
-      },
-      "max": {
-       "over": 1.83,
-       "under": 2.08
+       "over": 1.58,
+       "under": 2.55
       }
      },
      "3.0": {
       "avg": {
-       "over": 2.08,
-       "under": 1.795
+       "over": 1.93,
+       "under": 1.953
       },
       "max": {
-       "over": 2.1,
-       "under": 1.81
+       "over": 1.94,
+       "under": 1.96
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.323,
+       "under": 1.623
+      },
+      "max": {
+       "over": 2.42,
+       "under": 1.66
       }
      }
     }
@@ -229,32 +219,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.505,
-       "under": 2.59
+       "over": 1.555,
+       "under": 2.45
       },
       "max": {
-       "over": 1.51,
-       "under": 2.6
+       "over": 1.56,
+       "under": 2.45
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.818,
-       "under": 2.05
+       "over": 1.915,
+       "under": 1.942
       },
       "max": {
-       "over": 1.84,
-       "under": 2.07
+       "over": 1.94,
+       "under": 1.96
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.269,
-       "under": 1.606
+       "over": 2.319,
+       "under": 1.581
       },
       "max": {
-       "over": 2.36,
-       "under": 1.69
+       "over": 2.46,
+       "under": 1.64
       }
      }
     }
