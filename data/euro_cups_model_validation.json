@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:43:05.689730+00:00",
+  "generatedAt": "2026-12-21T11:59:23.228669+00:00",
   "dataset": "/home/runner/work/betting-dev/betting-dev/data/euro_cups_training.csv",
   "competitions": [
     "CL",
@@ -14,7 +14,7 @@
   "rows": {
     "train": 1761,
     "validation": 961,
-    "test": 734
+    "test": 752
   },
   "features": [
     "home_euro_elo",
@@ -222,11 +222,11 @@
       }
     },
     "test": {
-      "rows": 734,
-      "model1x2LogLoss": 0.9929509906284757,
-      "baseline1x2LogLoss": 1.055731658848164,
-      "modelBrier": 0.5914542652886283,
-      "baselineBrier": 0.6372753801490135,
+      "rows": 752,
+      "model1x2LogLoss": 0.9903796417250955,
+      "baseline1x2LogLoss": 1.0543849635152716,
+      "modelBrier": 0.5896351028684891,
+      "baselineBrier": 0.6363289812224892,
       "byCompetition": {
         "CL": {
           "rows": 198,
@@ -236,11 +236,11 @@
           "baselineBrier": 0.625406179881393
         },
         "ECL": {
-          "rows": 348,
-          "model1x2LogLoss": 1.001859428442491,
-          "baseline1x2LogLoss": 1.0620592744605253,
-          "modelBrier": 0.5978905958203834,
-          "baselineBrier": 0.6412788920243294
+          "rows": 366,
+          "model1x2LogLoss": 0.9961380998742009,
+          "baseline1x2LogLoss": 1.0589810996753934,
+          "modelBrier": 0.5938363223517594,
+          "baselineBrier": 0.639137484356291
         },
         "EL": {
           "rows": 188,

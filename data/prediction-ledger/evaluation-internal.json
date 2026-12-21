@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:19:23.738Z",
+  "generatedAt": "2026-12-21T12:00:30.393Z",
   "ledgerFiles": [
     "2026-11-01.jsonl",
     "2026-11-02.jsonl",
@@ -41,28 +41,29 @@
     "2026-12-16.jsonl",
     "2026-12-17.jsonl",
     "2026-12-18.jsonl",
-    "2026-12-19.jsonl"
+    "2026-12-19.jsonl",
+    "2026-12-20.jsonl"
   ],
   "dataset": {
     "domestic": "data/corners_cards_training.csv",
     "bsdEuro": {
       "files": 18,
-      "matches": 5074,
+      "matches": 5092,
       "unresolvedTeams": 0
     },
     "bsdEuroStats": {
       "files": 18,
-      "matches": 5074,
+      "matches": 5092,
       "unresolvedTeams": 0
     }
   },
   "selectionPolicy": "latest capture strictly before kickoff per fixture; domestic actuals from football-data.co.uk via the training dataset, euro-cup actuals from BSD (sports.bzzoiro.com) raw downloads",
   "coverage": {
-    "ledgerRecords": 3051,
-    "uniquePreKickoffFixtures": 2588,
+    "ledgerRecords": 3167,
+    "uniquePreKickoffFixtures": 2704,
     "unresolvedLeague": 18,
     "unresolvedTeam": 0,
-    "noDatasetRow": 354,
+    "noDatasetRow": 470,
     "evaluated": 2216,
     "datasetUnavailable": 0
   },

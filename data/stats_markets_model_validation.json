@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:26:13.186173+00:00",
+  "generatedAt": "2026-12-21T11:47:54.074674+00:00",
   "dataset": "/home/runner/work/betting-dev/betting-dev/data/corners_cards_training.csv",
   "splitPolicy": {
     "train_end": "2022-06-30",
@@ -167,38 +167,38 @@
         },
         "negativeBinomial": {
           "n": 13159,
-          "mae": 4.132207755598491,
-          "poissonDeviance": 1.1278684570007924,
+          "mae": 4.132740522638119,
+          "poissonDeviance": 1.1278702158556324,
           "lines": [
             {
               "line": 20.5,
               "overCount": 9463,
-              "logLoss": 0.5339561182592273,
-              "brier": 0.17865718740384776
+              "logLoss": 0.5338978163414253,
+              "brier": 0.17863991760211964
             },
             {
               "line": 22.5,
               "overCount": 7797,
-              "logLoss": 0.6034452176803197,
-              "brier": 0.20846657542829086
+              "logLoss": 0.6033916637234933,
+              "brier": 0.20844690180461914
             },
             {
               "line": 24.5,
               "overCount": 5944,
-              "logLoss": 0.6128695020307561,
-              "brier": 0.21234564788558966
+              "logLoss": 0.6128511614206035,
+              "brier": 0.21233795696574362
             },
             {
               "line": 26.5,
               "overCount": 4314,
-              "logLoss": 0.5607417239938044,
-              "brier": 0.18961373603006554
+              "logLoss": 0.5607432318729515,
+              "brier": 0.18961372437748633
             },
             {
               "line": 28.5,
               "overCount": 2903,
-              "logLoss": 0.46388612528612905,
-              "brier": 0.14945949783614096
+              "logLoss": 0.4639044573436898,
+              "brier": 0.1494627879481465
             }
           ]
         },
@@ -236,112 +236,112 @@
       "test": {
         "leagueRollingMeanBaseline": {
           "n": 15605,
-          "mae": 4.417413649471323,
-          "poissonDeviance": 1.273769142004131,
+          "mae": 4.415956424223006,
+          "poissonDeviance": 1.2718505264415738,
           "lines": [
             {
               "line": 20.5,
-              "overCount": 11566,
-              "logLoss": 0.5396496804526804,
-              "brier": 0.1801254126132898
+              "overCount": 11567,
+              "logLoss": 0.5394153896227805,
+              "brier": 0.18006455805609314
             },
             {
               "line": 22.5,
-              "overCount": 9600,
-              "logLoss": 0.6252845468544499,
-              "brier": 0.21803261822602718
+              "overCount": 9601,
+              "logLoss": 0.6251086101141483,
+              "brier": 0.21797626983811969
             },
             {
               "line": 24.5,
-              "overCount": 7432,
-              "logLoss": 0.6433324792341106,
-              "brier": 0.22567440882857398
+              "overCount": 7433,
+              "logLoss": 0.6432068008222802,
+              "brier": 0.2256261340426295
             },
             {
               "line": 26.5,
-              "overCount": 5476,
-              "logLoss": 0.5948644113173119,
-              "brier": 0.20337293035844503
+              "overCount": 5477,
+              "logLoss": 0.5947829523203589,
+              "brier": 0.20333692362158168
             },
             {
               "line": 28.5,
-              "overCount": 3853,
-              "logLoss": 0.5107973528291364,
-              "brier": 0.16715568750310195
+              "overCount": 3854,
+              "logLoss": 0.510755975313049,
+              "brier": 0.1671356887920479
             }
           ]
         },
         "poissonRegression": {
           "n": 15605,
-          "mae": 4.230422927010711,
-          "poissonDeviance": 1.1732385788280535,
+          "mae": 4.228766245370563,
+          "poissonDeviance": 1.171149766534403,
           "lines": [
             {
               "line": 20.5,
-              "overCount": 11566,
-              "logLoss": 0.5175473208026655,
-              "brier": 0.17236134820315907
+              "overCount": 11567,
+              "logLoss": 0.5172715523354958,
+              "brier": 0.17229897620971812
             },
             {
               "line": 22.5,
-              "overCount": 9600,
-              "logLoss": 0.602631791069929,
-              "brier": 0.20842290263696225
+              "overCount": 9601,
+              "logLoss": 0.6024188411741006,
+              "brier": 0.20836327914912545
             },
             {
               "line": 24.5,
-              "overCount": 7432,
-              "logLoss": 0.6191715723891346,
-              "brier": 0.21513526630234628
+              "overCount": 7433,
+              "logLoss": 0.6190125284026045,
+              "brier": 0.21508107061660303
             },
             {
               "line": 26.5,
-              "overCount": 5476,
-              "logLoss": 0.5683793974241842,
-              "brier": 0.1926165712918627
+              "overCount": 5477,
+              "logLoss": 0.568267267432218,
+              "brier": 0.19257146701416217
             },
             {
               "line": 28.5,
-              "overCount": 3853,
-              "logLoss": 0.48420745070718696,
-              "brier": 0.157492839660864
+              "overCount": 3854,
+              "logLoss": 0.4841370870346073,
+              "brier": 0.15746081276077398
             }
           ]
         },
         "negativeBinomial": {
           "n": 15605,
-          "mae": 4.23029980777905,
-          "poissonDeviance": 1.1731880689641834,
+          "mae": 4.228973080572539,
+          "poissonDeviance": 1.1710970698032817,
           "lines": [
             {
               "line": 20.5,
-              "overCount": 11566,
-              "logLoss": 0.518511716428739,
-              "brier": 0.17273953493838592
+              "overCount": 11567,
+              "logLoss": 0.5182336682394899,
+              "brier": 0.17265916177915763
             },
             {
               "line": 22.5,
-              "overCount": 9600,
-              "logLoss": 0.60248450373171,
-              "brier": 0.2084447519663603
+              "overCount": 9601,
+              "logLoss": 0.6022841253806777,
+              "brier": 0.20837882369323374
             },
             {
               "line": 24.5,
-              "overCount": 7432,
-              "logLoss": 0.6184121130265701,
-              "brier": 0.2148348572687356
+              "overCount": 7433,
+              "logLoss": 0.6182687781120888,
+              "brier": 0.21478107800373958
             },
             {
               "line": 26.5,
-              "overCount": 5476,
-              "logLoss": 0.5680273282051267,
-              "brier": 0.19250530397511903
+              "overCount": 5477,
+              "logLoss": 0.5679203649933053,
+              "brier": 0.19245645873912995
             },
             {
               "line": 28.5,
-              "overCount": 3853,
-              "logLoss": 0.48331152352259954,
-              "brier": 0.15730876514650527
+              "overCount": 3854,
+              "logLoss": 0.4832582049613129,
+              "brier": 0.15727767531230144
             }
           ]
         },
@@ -350,28 +350,28 @@
           "lines": [
             {
               "line": 20.5,
-              "logLoss": 0.5205341169024745,
-              "brier": 0.17248170927205692
+              "logLoss": 0.519353682379634,
+              "brier": 0.17241762724834656
             },
             {
               "line": 22.5,
-              "logLoss": 0.6067227075158417,
-              "brier": 0.20859303602462473
+              "logLoss": 0.6065385636747921,
+              "brier": 0.20853580769214525
             },
             {
               "line": 24.5,
-              "logLoss": 0.6202590236666157,
-              "brier": 0.21522782753951542
+              "logLoss": 0.6201197378714698,
+              "brier": 0.2151768375411347
             },
             {
               "line": 26.5,
-              "logLoss": 0.5700881220434779,
-              "brier": 0.19260302977814261
+              "logLoss": 0.5699992854935825,
+              "brier": 0.19256458056314743
             },
             {
               "line": 28.5,
-              "logLoss": 0.49012357940606954,
-              "brier": 0.1576912606240743
+              "logLoss": 0.4900587539711655,
+              "brier": 0.157661355679078
             }
           ]
         }
@@ -381,7 +381,7 @@
         "metric": "validation mean logLoss across lines",
         "deadband": 0.0005,
         "poissonMeanLogLoss": 0.5554316841305054,
-        "negativeBinomialMeanLogLoss": 0.5549797374500473,
+        "negativeBinomialMeanLogLoss": 0.5549576661404327,
         "selected": "poisson"
       },
       "calibration": {
@@ -393,8 +393,8 @@
         "deployed": false,
         "lines": {},
         "validationInSampleMeanLogLoss": 0.5521031181345889,
-        "testMeanLogLossRaw": 0.55838750647862,
-        "testMeanLogLossCalibrated": 0.5615455099068958
+        "testMeanLogLossRaw": 0.5582214552758052,
+        "testMeanLogLossCalibrated": 0.5612140046781288
       },
       "poissonTuning": {
         "selectionMetric": "validation Poisson deviance (lower is better)",
@@ -781,38 +781,38 @@
         },
         "selectedTest": {
           "n": 15605,
-          "mae": 4.230422927010711,
-          "poissonDeviance": 1.1732385788280535,
+          "mae": 4.228766245370563,
+          "poissonDeviance": 1.171149766534403,
           "lines": [
             {
               "line": 20.5,
-              "overCount": 11566,
-              "logLoss": 0.5175473208026655,
-              "brier": 0.17236134820315907
+              "overCount": 11567,
+              "logLoss": 0.5172715523354958,
+              "brier": 0.17229897620971812
             },
             {
               "line": 22.5,
-              "overCount": 9600,
-              "logLoss": 0.602631791069929,
-              "brier": 0.20842290263696225
+              "overCount": 9601,
+              "logLoss": 0.6024188411741006,
+              "brier": 0.20836327914912545
             },
             {
               "line": 24.5,
-              "overCount": 7432,
-              "logLoss": 0.6191715723891346,
-              "brier": 0.21513526630234628
+              "overCount": 7433,
+              "logLoss": 0.6190125284026045,
+              "brier": 0.21508107061660303
             },
             {
               "line": 26.5,
-              "overCount": 5476,
-              "logLoss": 0.5683793974241842,
-              "brier": 0.1926165712918627
+              "overCount": 5477,
+              "logLoss": 0.568267267432218,
+              "brier": 0.19257146701416217
             },
             {
               "line": 28.5,
-              "overCount": 3853,
-              "logLoss": 0.48420745070718696,
-              "brier": 0.157492839660864
+              "overCount": 3854,
+              "logLoss": 0.4841370870346073,
+              "brier": 0.15746081276077398
             }
           ]
         },
@@ -1152,38 +1152,38 @@
           },
           "G1": {
             "n": 566,
-            "mae": 5.018370825194564,
-            "poissonDeviance": 1.7026472826162662,
+            "mae": 4.972695000115991,
+            "poissonDeviance": 1.64505732529751,
             "lines": [
               {
                 "line": 20.5,
-                "overCount": 514,
-                "logLoss": 0.2982494114932377,
-                "brier": 0.08143966277424697
+                "overCount": 515,
+                "logLoss": 0.29064628970846007,
+                "brier": 0.07972002503989055
               },
               {
                 "line": 22.5,
-                "overCount": 478,
-                "logLoss": 0.41337434094205816,
-                "brier": 0.12636738658056787
+                "overCount": 479,
+                "logLoss": 0.4075031693441762,
+                "brier": 0.12472352699100397
               },
               {
                 "line": 24.5,
-                "overCount": 433,
-                "logLoss": 0.5274726087948031,
-                "brier": 0.17365204546873658
+                "overCount": 434,
+                "logLoss": 0.5230876593075231,
+                "brier": 0.17215783402699927
               },
               {
                 "line": 26.5,
-                "overCount": 381,
-                "logLoss": 0.6084121807001238,
-                "brier": 0.21008823192944706
+                "overCount": 382,
+                "logLoss": 0.6053206815399981,
+                "brier": 0.20884467671121887
               },
               {
                 "line": 28.5,
-                "overCount": 305,
-                "logLoss": 0.6679851546609574,
-                "brier": 0.23701439667884808
+                "overCount": 306,
+                "logLoss": 0.6660451809673068,
+                "brier": 0.23613139354120602
               }
             ]
           },
@@ -1651,38 +1651,38 @@
         },
         "negativeBinomial": {
           "n": 13159,
-          "mae": 4.479763362545492,
-          "poissonDeviance": 1.304146737089999,
+          "mae": 4.479763362560413,
+          "poissonDeviance": 1.3041467370930055,
           "lines": [
             {
               "line": 19.5,
               "overCount": 10473,
-              "logLoss": 0.48171370467978536,
-              "brier": 0.15475017723870407
+              "logLoss": 0.48171370468060365,
+              "brier": 0.1547501772391527
             },
             {
               "line": 21.5,
               "overCount": 8921,
-              "logLoss": 0.5956686004400324,
-              "brier": 0.2042514100803715
+              "logLoss": 0.5956686004399633,
+              "brier": 0.20425141008039008
             },
             {
               "line": 23.5,
               "overCount": 7195,
-              "logLoss": 0.6512072230539429,
-              "brier": 0.22979267833952918
+              "logLoss": 0.6512072230540102,
+              "brier": 0.22979267833963102
             },
             {
               "line": 25.5,
               "overCount": 5410,
-              "logLoss": 0.6402655174570716,
-              "brier": 0.22492594135342447
+              "logLoss": 0.6402655174581658,
+              "brier": 0.2249259413540119
             },
             {
               "line": 27.5,
               "overCount": 3809,
-              "logLoss": 0.5723743789008897,
-              "brier": 0.19429571739412307
+              "logLoss": 0.5723743789024075,
+              "brier": 0.19429571739474635
             }
           ]
         },
@@ -1720,14 +1720,14 @@
       "test": {
         "leagueRollingMeanBaseline": {
           "n": 15605,
-          "mae": 4.685386094200577,
-          "poissonDeviance": 1.405197297864892,
+          "mae": 4.684488945850689,
+          "poissonDeviance": 1.4040851323460695,
           "lines": [
             {
               "line": 19.5,
-              "overCount": 12640,
-              "logLoss": 0.4657381804346231,
-              "brier": 0.14571204566389495
+              "overCount": 12641,
+              "logLoss": 0.4656213506626603,
+              "brier": 0.14566578598944585
             },
             {
               "line": 21.5,
@@ -1757,14 +1757,14 @@
         },
         "poissonRegression": {
           "n": 15605,
-          "mae": 4.574871154022216,
-          "poissonDeviance": 1.3379813831629366,
+          "mae": 4.573974005672328,
+          "poissonDeviance": 1.3369623159688167,
           "lines": [
             {
               "line": 19.5,
-              "overCount": 12640,
-              "logLoss": 0.45098953601083075,
-              "brier": 0.14145331541619516
+              "overCount": 12641,
+              "logLoss": 0.45090118721815375,
+              "brier": 0.14141502263997247
             },
             {
               "line": 21.5,
@@ -1794,38 +1794,38 @@
         },
         "negativeBinomial": {
           "n": 15605,
-          "mae": 4.578734573403525,
-          "poissonDeviance": 1.344437923508411,
+          "mae": 4.577837425056192,
+          "poissonDeviance": 1.343566272874763,
           "lines": [
             {
               "line": 19.5,
-              "overCount": 12640,
-              "logLoss": 0.44958037299831866,
-              "brier": 0.1415269208656675
+              "overCount": 12641,
+              "logLoss": 0.44954076204675797,
+              "brier": 0.14150772280398194
             },
             {
               "line": 21.5,
               "overCount": 10941,
-              "logLoss": 0.5697417834072717,
-              "brier": 0.19253157182043787
+              "logLoss": 0.5697417834078423,
+              "brier": 0.19253157182057296
             },
             {
               "line": 23.5,
               "overCount": 8998,
-              "logLoss": 0.6392037290839693,
-              "brier": 0.22437065517594623
+              "logLoss": 0.6392037290850975,
+              "brier": 0.22437065517630744
             },
             {
               "line": 25.5,
               "overCount": 6977,
-              "logLoss": 0.648901547173751,
-              "brier": 0.22903860486631422
+              "logLoss": 0.6489015471744616,
+              "brier": 0.2290386048665099
             },
             {
               "line": 27.5,
               "overCount": 5054,
-              "logLoss": 0.5942687078234655,
-              "brier": 0.20411599082641174
+              "logLoss": 0.5942687078242838,
+              "brier": 0.2041159908266855
             }
           ]
         },
@@ -1834,28 +1834,28 @@
           "lines": [
             {
               "line": 19.5,
-              "logLoss": 0.4530804779380348,
-              "brier": 0.14189895259363025
+              "logLoss": 0.45302803894041127,
+              "brier": 0.14187410445560286
             },
             {
               "line": 21.5,
-              "logLoss": 0.5793268357621356,
-              "brier": 0.19248291827213213
+              "logLoss": 0.5793268357697133,
+              "brier": 0.19248291827544806
             },
             {
               "line": 23.5,
-              "logLoss": 0.6479396875089876,
-              "brier": 0.22461165087835608
+              "logLoss": 0.6479396875136586,
+              "brier": 0.22461165088312576
             },
             {
               "line": 25.5,
-              "logLoss": 0.6607649235180442,
-              "brier": 0.22917829113063048
+              "logLoss": 0.6607649235143831,
+              "brier": 0.22917829112883703
             },
             {
               "line": 27.5,
-              "logLoss": 0.6024805948446317,
-              "brier": 0.20453162419566165
+              "logLoss": 0.6024805948615882,
+              "brier": 0.2045316242020214
             }
           ]
         }
@@ -1865,20 +1865,20 @@
         "metric": "validation mean logLoss across lines",
         "deadband": 0.0005,
         "poissonMeanLogLoss": 0.5891410928893036,
-        "negativeBinomialMeanLogLoss": 0.5882458849063444,
+        "negativeBinomialMeanLogLoss": 0.5882458849070301,
         "selected": "nb"
       },
       "calibration": {
         "method": "isotonic (out_of_bounds=clip), fitted on validation only, applied to the selected distribution",
         "deploymentRule": "deploy only if cross-fitted within-validation logLoss gain (early half fit, late half evaluation) exceeds 0.0005; deployed calibrator refit on full validation",
-        "crossFitGain": -0.006744751171305796,
-        "crossFitRawLateMeanLogLoss": 0.5840460189912752,
-        "crossFitCalibratedLateMeanLogLoss": 0.590790770162581,
+        "crossFitGain": -0.006744751164332374,
+        "crossFitRawLateMeanLogLoss": 0.5840460189922287,
+        "crossFitCalibratedLateMeanLogLoss": 0.5907907701565611,
         "deployed": false,
         "lines": {},
         "validationInSampleMeanLogLoss": 0.5846704397905971,
-        "testMeanLogLossRaw": 0.5803392280973553,
-        "testMeanLogLossCalibrated": 0.5887185039143668
+        "testMeanLogLossRaw": 0.5803313059076886,
+        "testMeanLogLossCalibrated": 0.5887080161199509
       },
       "poissonTuning": {
         "selectionMetric": "validation Poisson deviance (lower is better)",
@@ -2265,14 +2265,14 @@
         },
         "selectedTest": {
           "n": 15605,
-          "mae": 4.574871154022216,
-          "poissonDeviance": 1.3379813831629366,
+          "mae": 4.573974005672328,
+          "poissonDeviance": 1.3369623159688167,
           "lines": [
             {
               "line": 19.5,
-              "overCount": 12640,
-              "logLoss": 0.45098953601083075,
-              "brier": 0.14145331541619516
+              "overCount": 12641,
+              "logLoss": 0.45090118721815375,
+              "brier": 0.14141502263997247
             },
             {
               "line": 21.5,
@@ -2636,14 +2636,14 @@
           },
           "G1": {
             "n": 566,
-            "mae": 4.591989097837991,
-            "poissonDeviance": 1.4623024159576223,
+            "mae": 4.567254115505835,
+            "poissonDeviance": 1.434206049236354,
             "lines": [
               {
                 "line": 19.5,
-                "overCount": 411,
-                "logLoss": 0.5572846093682986,
-                "brier": 0.1875194732678974
+                "overCount": 412,
+                "logLoss": 0.5548487738387504,
+                "brier": 0.18646371571850698
               },
               {
                 "line": 21.5,
@@ -3137,38 +3137,38 @@
         },
         "negativeBinomial": {
           "n": 13159,
-          "mae": 2.426660701947071,
-          "poissonDeviance": 1.1245955497613547,
+          "mae": 2.4266599389253294,
+          "poissonDeviance": 1.1245949186485686,
           "lines": [
             {
               "line": 7.5,
               "overCount": 7832,
-              "logLoss": 0.6570733036508498,
-              "brier": 0.23250777817748436
+              "logLoss": 0.6570732537801454,
+              "brier": 0.23250775386643832
             },
             {
               "line": 8.5,
               "overCount": 6150,
-              "logLoss": 0.6729065040366382,
-              "brier": 0.2400462764094813
+              "logLoss": 0.6729064394710436,
+              "brier": 0.2400462387015008
             },
             {
               "line": 9.5,
               "overCount": 4499,
-              "logLoss": 0.6234186957014427,
-              "brier": 0.21656028431105034
+              "logLoss": 0.62341852183512,
+              "brier": 0.21656020333822298
             },
             {
               "line": 10.5,
               "overCount": 3185,
-              "logLoss": 0.5361020628244367,
-              "brier": 0.17709794580059307
+              "logLoss": 0.5361018023747584,
+              "brier": 0.17709785335322636
             },
             {
               "line": 11.5,
               "overCount": 2147,
-              "logLoss": 0.432508861091248,
-              "brier": 0.13313297576426755
+              "logLoss": 0.43250864684922935,
+              "brier": 0.13313291662477475
             }
           ]
         },
@@ -3206,112 +3206,112 @@
       "test": {
         "leagueRollingMeanBaseline": {
           "n": 15605,
-          "mae": 2.495477090676065,
-          "poissonDeviance": 1.1802290725251394,
+          "mae": 2.4939557834027557,
+          "poissonDeviance": 1.1775018960467731,
           "lines": [
             {
               "line": 7.5,
-              "overCount": 9315,
-              "logLoss": 0.6681037787903564,
-              "brier": 0.23753112582113017
+              "overCount": 9314,
+              "logLoss": 0.6681205436267839,
+              "brier": 0.23753946075480667
             },
             {
               "line": 8.5,
-              "overCount": 7368,
-              "logLoss": 0.6853096341608936,
-              "brier": 0.2460406097635028
+              "overCount": 7367,
+              "logLoss": 0.6852904187514711,
+              "brier": 0.24603107340619704
             },
             {
               "line": 9.5,
-              "overCount": 5493,
-              "logLoss": 0.6418475144497604,
-              "brier": 0.22488031379076825
+              "overCount": 5492,
+              "logLoss": 0.6417931052756856,
+              "brier": 0.22485463370060854
             },
             {
               "line": 10.5,
-              "overCount": 3865,
-              "logLoss": 0.5525792139946204,
-              "brier": 0.18351165845404754
+              "overCount": 3864,
+              "logLoss": 0.5524892599446679,
+              "brier": 0.1834728535090776
             },
             {
               "line": 11.5,
-              "overCount": 2614,
-              "logLoss": 0.4438922373735037,
-              "brier": 0.13706269079534458
+              "overCount": 2613,
+              "logLoss": 0.4437654857512454,
+              "brier": 0.13701418538950122
             }
           ]
         },
         "poissonRegression": {
           "n": 15605,
-          "mae": 2.4537320197490344,
-          "poissonDeviance": 1.1440556001887798,
+          "mae": 2.4522094212507453,
+          "poissonDeviance": 1.1413242917709359,
           "lines": [
             {
               "line": 7.5,
-              "overCount": 9315,
-              "logLoss": 0.6582073078685853,
-              "brier": 0.23294023079313744
+              "overCount": 9314,
+              "logLoss": 0.6582237121458364,
+              "brier": 0.232948388432669
             },
             {
               "line": 8.5,
-              "overCount": 7368,
-              "logLoss": 0.6737829472991127,
-              "brier": 0.24042700554354018
+              "overCount": 7367,
+              "logLoss": 0.6737633634481551,
+              "brier": 0.2404172891227231
             },
             {
               "line": 9.5,
-              "overCount": 5493,
-              "logLoss": 0.6308644294047323,
-              "brier": 0.21993924539010898
+              "overCount": 5492,
+              "logLoss": 0.630809632447964,
+              "brier": 0.21991340274336335
             },
             {
               "line": 10.5,
-              "overCount": 3865,
-              "logLoss": 0.5427469915368338,
-              "brier": 0.17984900549070057
+              "overCount": 3864,
+              "logLoss": 0.5426566195608561,
+              "brier": 0.17981006846909756
             },
             {
               "line": 11.5,
-              "overCount": 2614,
-              "logLoss": 0.4352476509909814,
-              "brier": 0.13459303112435655
+              "overCount": 2613,
+              "logLoss": 0.43512044125913013,
+              "brier": 0.13454442816233472
             }
           ]
         },
         "negativeBinomial": {
           "n": 15605,
-          "mae": 2.4571948083248425,
-          "poissonDeviance": 1.1473206122107367,
+          "mae": 2.455689374744,
+          "poissonDeviance": 1.1446447555357855,
           "lines": [
             {
               "line": 7.5,
-              "overCount": 9315,
-              "logLoss": 0.6582918069014642,
-              "brier": 0.23302565688454943
+              "overCount": 9314,
+              "logLoss": 0.6583080916937419,
+              "brier": 0.23303375786169012
             },
             {
               "line": 8.5,
-              "overCount": 7368,
-              "logLoss": 0.6744646053336422,
-              "brier": 0.24078724812398447
+              "overCount": 7367,
+              "logLoss": 0.6744488231989497,
+              "brier": 0.24077939883228883
             },
             {
               "line": 9.5,
-              "overCount": 5493,
-              "logLoss": 0.6317514184435837,
-              "brier": 0.22036180192754395
+              "overCount": 5492,
+              "logLoss": 0.631704692892656,
+              "brier": 0.22033941985828978
             },
             {
               "line": 10.5,
-              "overCount": 3865,
-              "logLoss": 0.5441345033761775,
-              "brier": 0.18038288024726515
+              "overCount": 3864,
+              "logLoss": 0.5440571029230641,
+              "brier": 0.1803482878220169
             },
             {
               "line": 11.5,
-              "overCount": 2614,
-              "logLoss": 0.4370739288194768,
-              "brier": 0.1350660158948473
+              "overCount": 2613,
+              "logLoss": 0.4369653871699588,
+              "brier": 0.13502183513656332
             }
           ]
         },
@@ -3320,28 +3320,28 @@
           "lines": [
             {
               "line": 7.5,
-              "logLoss": 0.6607647991029677,
-              "brier": 0.23306553685346873
+              "logLoss": 0.6607741521252442,
+              "brier": 0.2330702050804549
             },
             {
               "line": 8.5,
-              "logLoss": 0.6759338182938112,
-              "brier": 0.24096926936324095
+              "logLoss": 0.675906758234444,
+              "brier": 0.24095593686139696
             },
             {
               "line": 9.5,
-              "logLoss": 0.6333707601734438,
-              "brier": 0.22056468820155095
+              "logLoss": 0.6333067582840979,
+              "brier": 0.22053510631868214
             },
             {
               "line": 10.5,
-              "logLoss": 0.5439963391222197,
-              "brier": 0.18032927579149585
+              "logLoss": 0.5438977075621039,
+              "brier": 0.18028783516719699
             },
             {
               "line": 11.5,
-              "logLoss": 0.43590684374261,
-              "brier": 0.13481262640033476
+              "logLoss": 0.4357768854241568,
+              "brier": 0.13476344913017008
             }
           ]
         }
@@ -3351,7 +3351,7 @@
         "metric": "validation mean logLoss across lines",
         "deadband": 0.0005,
         "poissonMeanLogLoss": 0.5827954008574843,
-        "negativeBinomialMeanLogLoss": 0.5844018854609231,
+        "negativeBinomialMeanLogLoss": 0.5844017328620593,
         "selected": "poisson"
       },
       "calibration": {
@@ -3363,8 +3363,8 @@
         "deployed": false,
         "lines": {},
         "validationInSampleMeanLogLoss": 0.580649153630956,
-        "testMeanLogLossRaw": 0.5881698654200491,
-        "testMeanLogLossCalibrated": 0.5899945120870105
+        "testMeanLogLossRaw": 0.5881147537723883,
+        "testMeanLogLossCalibrated": 0.5899324523260093
       },
       "poissonTuning": {
         "selectionMetric": "validation Poisson deviance (lower is better)",
@@ -3751,38 +3751,38 @@
         },
         "selectedTest": {
           "n": 15605,
-          "mae": 2.4537320197490344,
-          "poissonDeviance": 1.1440556001887798,
+          "mae": 2.4522094212507453,
+          "poissonDeviance": 1.1413242917709359,
           "lines": [
             {
               "line": 7.5,
-              "overCount": 9315,
-              "logLoss": 0.6582073078685853,
-              "brier": 0.23294023079313744
+              "overCount": 9314,
+              "logLoss": 0.6582237121458364,
+              "brier": 0.232948388432669
             },
             {
               "line": 8.5,
-              "overCount": 7368,
-              "logLoss": 0.6737829472991127,
-              "brier": 0.24042700554354018
+              "overCount": 7367,
+              "logLoss": 0.6737633634481551,
+              "brier": 0.2404172891227231
             },
             {
               "line": 9.5,
-              "overCount": 5493,
-              "logLoss": 0.6308644294047323,
-              "brier": 0.21993924539010898
+              "overCount": 5492,
+              "logLoss": 0.630809632447964,
+              "brier": 0.21991340274336335
             },
             {
               "line": 10.5,
-              "overCount": 3865,
-              "logLoss": 0.5427469915368338,
-              "brier": 0.17984900549070057
+              "overCount": 3864,
+              "logLoss": 0.5426566195608561,
+              "brier": 0.17981006846909756
             },
             {
               "line": 11.5,
-              "overCount": 2614,
-              "logLoss": 0.4352476509909814,
-              "brier": 0.13459303112435655
+              "overCount": 2613,
+              "logLoss": 0.43512044125913013,
+              "brier": 0.13454442816233472
             }
           ]
         },
@@ -4122,38 +4122,38 @@
           },
           "G1": {
             "n": 566,
-            "mae": 2.706491647565252,
-            "poissonDeviance": 1.5204333008453195,
+            "mae": 2.6645125847281546,
+            "poissonDeviance": 1.445129294024729,
             "lines": [
               {
                 "line": 7.5,
-                "overCount": 322,
-                "logLoss": 0.6895507845806242,
-                "brier": 0.24704444485784358
+                "overCount": 321,
+                "logLoss": 0.6900030615179098,
+                "brier": 0.2472693564565884
               },
               {
                 "line": 8.5,
-                "overCount": 244,
-                "logLoss": 0.692737638094648,
-                "brier": 0.2493695616824836
+                "overCount": 243,
+                "logLoss": 0.692197698175579,
+                "brier": 0.24910167343716413
               },
               {
                 "line": 9.5,
-                "overCount": 183,
-                "logLoss": 0.6292125997781574,
-                "brier": 0.21904416871012797
+                "overCount": 182,
+                "logLoss": 0.6277018108905773,
+                "brier": 0.21833166958916395
               },
               {
                 "line": 10.5,
-                "overCount": 132,
-                "logLoss": 0.5368228695727416,
-                "brier": 0.17685826368841534
+                "overCount": 131,
+                "logLoss": 0.5343312535212731,
+                "brier": 0.17578474386135698
               },
               {
                 "line": 11.5,
-                "overCount": 85,
-                "logLoss": 0.4117824521253273,
-                "brier": 0.12452749222654365
+                "overCount": 84,
+                "logLoss": 0.40827519441236093,
+                "brier": 0.12318747593263879
               }
             ]
           },
