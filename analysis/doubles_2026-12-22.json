@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T06:50:27.099Z",
+  "generated_at_utc": "2026-12-22T12:48:20.872Z",
   "data_status": "ok",
   "candidate_prices": [
     {
@@ -28,7 +28,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.8766006253445537,
-      "odds": 1.04,
+      "odds": 1.05,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "70825891"
@@ -58,7 +58,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.866987354203096,
-      "odds": 1.07,
+      "odds": 1.09,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "70825891"
@@ -73,7 +73,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.866987354203096,
-      "odds": 1.068,
+      "odds": 1.086,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30784124"
@@ -88,7 +88,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.866987354203096,
-      "odds": 1.09,
+      "odds": 1.1,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17401560"
@@ -103,8 +103,23 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.866987354203096,
-      "odds": 1.06,
+      "odds": 1.08,
       "market_key": "DC",
+      "bookmaker": "Tennisi",
+      "match_id": "2543468"
+    },
+    {
+      "time": "2026-12-22T18:45:00.000Z",
+      "model_key": "model|P1|sp braga|academico viseu",
+      "event_id": 215607,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Braga",
+      "away": "Academico Viseu",
+      "model": "ЖК",
+      "label": "ТМ 6.5",
+      "p_model": 0.863506087460013,
+      "odds": 1.21,
+      "market_key": "TOTAL_CARDS:6.5",
       "bookmaker": "Tennisi",
       "match_id": "2543468"
     },
@@ -118,7 +133,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8283019827359528,
-      "odds": 1.134,
+      "odds": 1.137,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30784124"
@@ -133,7 +148,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8283019827359528,
-      "odds": 1.17,
+      "odds": 1.19,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17401560"
@@ -148,7 +163,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8283019827359528,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2543468"
@@ -178,7 +193,7 @@
       "model": "Угловые",
       "label": "ТМ 12.5",
       "p_model": 0.8265918962834841,
-      "odds": 1.25,
+      "odds": 1.22,
       "market_key": "TOTAL_CORNERS:12.5",
       "bookmaker": "Tennisi",
       "match_id": "2543468"
@@ -193,7 +208,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7983033454094773,
-      "odds": 1.17,
+      "odds": 1.23,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Fonbet",
       "match_id": "70825891"
@@ -208,7 +223,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7983033454094773,
-      "odds": 1.19,
+      "odds": 1.222,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30784124"
@@ -223,22 +238,37 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7983033454094773,
+      "odds": 1.21,
+      "market_key": "IT_AWAY_GOALS:1.5",
+      "bookmaker": "Winline",
+      "match_id": "17401560"
+    },
+    {
+      "time": "2026-12-22T18:45:00.000Z",
+      "model_key": "model|P1|sp braga|academico viseu",
+      "event_id": 215607,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Braga",
+      "away": "Academico Viseu",
+      "model": "ЖК",
+      "label": "ТБ 2.5",
+      "p_model": 0.794266908811591,
+      "odds": 1.09,
+      "market_key": "TOTAL_CARDS:2.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2543468"
+    },
+    {
+      "time": "2026-12-22T18:45:00.000Z",
+      "model_key": "model|P1|sp braga|academico viseu",
+      "event_id": 215607,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Braga",
+      "away": "Academico Viseu",
+      "model": "Голы",
+      "label": "12",
+      "p_model": 0.7941342300820572,
       "odds": 1.18,
-      "market_key": "IT_AWAY_GOALS:1.5",
-      "bookmaker": "Winline",
-      "match_id": "17401560"
-    },
-    {
-      "time": "2026-12-22T18:45:00.000Z",
-      "model_key": "model|P1|sp braga|academico viseu",
-      "event_id": 215607,
-      "league": "Portugal - Primeira Liga",
-      "home": "Sp Braga",
-      "away": "Academico Viseu",
-      "model": "Голы",
-      "label": "12",
-      "p_model": 0.7941342300820572,
-      "odds": 1.17,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "70825891"
@@ -253,7 +283,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7941342300820572,
-      "odds": 1.176,
+      "odds": 1.183,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30784124"
@@ -268,7 +298,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7941342300820572,
-      "odds": 1.17,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17401560"
@@ -283,7 +313,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7941342300820572,
-      "odds": 1.16,
+      "odds": 1.17,
       "market_key": "DC",
       "bookmaker": "Tennisi",
       "match_id": "2543468"
@@ -298,7 +328,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.793470463291875,
-      "odds": 1.16,
+      "odds": 1.156,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30784124"
@@ -313,7 +343,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.793470463291875,
-      "odds": 1.2,
+      "odds": 1.17,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17401560"
@@ -328,7 +358,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.793470463291875,
-      "odds": 1.19,
+      "odds": 1.17,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2543468"
@@ -358,7 +388,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8892092864123802,
-      "odds": 1.099,
+      "odds": 1.093,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30867314"
@@ -388,7 +418,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8778059723553462,
-      "odds": 1.134,
+      "odds": 1.143,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30867314"
@@ -403,7 +433,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8778059723553462,
-      "odds": 1.17,
+      "odds": 1.18,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17434750"
@@ -420,6 +450,21 @@
       "p_model": 0.8778059723553462,
       "odds": 1.17,
       "market_key": "TOTAL_GOALS:4.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2549849"
+    },
+    {
+      "time": "2026-12-22T19:45:00.000Z",
+      "model_key": "model|E2|mansfield|leyton orient",
+      "event_id": 657125,
+      "league": "England - League One",
+      "home": "Mansfield",
+      "away": "Leyton Orient",
+      "model": "ЖК",
+      "label": "ТМ 5.5",
+      "p_model": 0.8545806899154069,
+      "odds": 1.14,
+      "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2549849"
     },
@@ -448,7 +493,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8230539317450797,
-      "odds": 1.26,
+      "odds": 1.28,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30867314"
@@ -463,7 +508,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8230539317450797,
-      "odds": 1.22,
+      "odds": 1.23,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17434750"
@@ -508,7 +553,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.7637426998665713,
-      "odds": 1.13,
+      "odds": 1.12,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17434750"
@@ -566,9 +611,39 @@
       "home": "Sp Lisbon",
       "away": "Estoril",
       "model": "Голы",
+      "label": "1X",
+      "p_model": 0.9566457697868327,
+      "odds": 1.02,
+      "market_key": "DC",
+      "bookmaker": "Winline",
+      "match_id": "17401562"
+    },
+    {
+      "time": "2026-12-22T20:45:00.000Z",
+      "model_key": "model|P1|sp lisbon|estoril",
+      "event_id": 215608,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "model": "Голы",
+      "label": "1X",
+      "p_model": 0.9566457697868327,
+      "odds": 1.01,
+      "market_key": "DC",
+      "bookmaker": "Tennisi",
+      "match_id": "2543605"
+    },
+    {
+      "time": "2026-12-22T20:45:00.000Z",
+      "model_key": "model|P1|sp lisbon|estoril",
+      "event_id": 215608,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "model": "Голы",
       "label": "12",
       "p_model": 0.8987420078339745,
-      "odds": 1.07,
+      "odds": 1.08,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "70825890"
@@ -598,10 +673,25 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.8987420078339745,
-      "odds": 1.07,
+      "odds": 1.08,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17401562"
+    },
+    {
+      "time": "2026-12-22T20:45:00.000Z",
+      "model_key": "model|P1|sp lisbon|estoril",
+      "event_id": 215608,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "model": "Голы",
+      "label": "12",
+      "p_model": 0.8987420078339745,
+      "odds": 1.06,
+      "market_key": "DC",
+      "bookmaker": "Tennisi",
+      "match_id": "2543605"
     },
     {
       "time": "2026-12-22T20:45:00.000Z",
@@ -643,8 +733,23 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8957575933418872,
-      "odds": 1.07,
+      "odds": 1.09,
       "market_key": "TOTAL_GOALS:1.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2543605"
+    },
+    {
+      "time": "2026-12-22T20:45:00.000Z",
+      "model_key": "model|P1|sp lisbon|estoril",
+      "event_id": 215608,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "model": "ЖК",
+      "label": "ТМ 6.5",
+      "p_model": 0.8721748612365806,
+      "odds": 1.12,
+      "market_key": "TOTAL_CARDS:6.5",
       "bookmaker": "Tennisi",
       "match_id": "2543605"
     },
@@ -658,7 +763,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.8622348092703795,
-      "odds": 1.13,
+      "odds": 1.12,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Fonbet",
       "match_id": "70825890"
@@ -688,7 +793,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.8622348092703795,
-      "odds": 1.12,
+      "odds": 1.13,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17401562"
@@ -703,7 +808,7 @@
       "model": "Голы",
       "label": "П1",
       "p_model": 0.8553877776208074,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "1X2",
       "bookmaker": "Fonbet",
       "match_id": "70825890"
@@ -733,7 +838,7 @@
       "model": "Голы",
       "label": "П1",
       "p_model": 0.8553877776208074,
-      "odds": 1.17,
+      "odds": 1.19,
       "market_key": "1X2",
       "bookmaker": "Winline",
       "match_id": "17401562"
@@ -748,25 +853,10 @@
       "model": "Голы",
       "label": "П1",
       "p_model": 0.8553877776208074,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "1X2",
       "bookmaker": "Tennisi",
       "match_id": "2543605"
-    },
-    {
-      "time": "2026-12-22T20:45:00.000Z",
-      "model_key": "model|P1|sp lisbon|estoril",
-      "event_id": 215608,
-      "league": "Portugal - Primeira Liga",
-      "home": "Sp Lisbon",
-      "away": "Estoril",
-      "model": "Голы",
-      "label": "ИТБ1 1.5",
-      "p_model": 0.8239613640451963,
-      "odds": 1.23,
-      "market_key": "IT_HOME_GOALS:1.5",
-      "bookmaker": "Fonbet",
-      "match_id": "70825890"
     },
     {
       "time": "2026-12-22T20:45:00.000Z",
@@ -793,7 +883,7 @@
       "model": "Голы",
       "label": "ИТБ1 1.5",
       "p_model": 0.8239613640451963,
-      "odds": 1.18,
+      "odds": 1.19,
       "market_key": "IT_HOME_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17401562"
@@ -823,8 +913,38 @@
       "model": "Угловые",
       "label": "ТМ 12.5",
       "p_model": 0.8101817424682901,
-      "odds": 1.27,
+      "odds": 1.29,
       "market_key": "TOTAL_CORNERS:12.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2543605"
+    },
+    {
+      "time": "2026-12-22T20:45:00.000Z",
+      "model_key": "model|P1|sp lisbon|estoril",
+      "event_id": 215608,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "model": "ЖК",
+      "label": "ТБ 2.5",
+      "p_model": 0.7842025087584921,
+      "odds": 1.15,
+      "market_key": "TOTAL_CARDS:2.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2543605"
+    },
+    {
+      "time": "2026-12-22T20:45:00.000Z",
+      "model_key": "model|P1|sp lisbon|estoril",
+      "event_id": 215608,
+      "league": "Portugal - Primeira Liga",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "model": "ЖК",
+      "label": "ТМ 5.5",
+      "p_model": 0.7599061284726714,
+      "odds": 1.35,
+      "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2543605"
     }
@@ -843,24 +963,24 @@
           "league": "Portugal - Primeira Liga",
           "home": "Sp Braga",
           "away": "Academico Viseu",
-          "model": "Угловые",
-          "label": "ТМ 12.5",
-          "p_model": 0.8265918962834841,
+          "model": "ЖК",
+          "label": "ТМ 6.5",
+          "p_model": 0.863506087460013,
           "bookmaker": "Tennisi",
           "match_id": "2543468",
-          "market_key": "TOTAL_CORNERS:12.5",
-          "odds": 1.25,
-          "fair": 0.7422680412371133,
-          "delta_pp": 8.432385504637075,
-          "ev": 1.033239870354355,
+          "market_key": "TOTAL_CARDS:6.5",
+          "odds": 1.21,
+          "fair": 0.7668593448940271,
+          "delta_pp": 9.664674256598593,
+          "ev": 1.0448423658266157,
           "ev_min": 1.02,
-          "o_min_exact": 1.2339825790527539,
-          "o_min_step": 1.24
+          "o_min_exact": 1.1812308156394253,
+          "o_min_step": 1.19
         }
       ],
-      "odds": 1.25,
-      "probability": 0.8265918962834841,
-      "ev": 1.033239870354355,
+      "odds": 1.21,
+      "probability": 0.863506087460013,
+      "ev": 1.0448423658266157,
       "status": "prepared"
     },
     {
@@ -882,18 +1002,51 @@
           "bookmaker": "Tennisi",
           "match_id": "2543605",
           "market_key": "TOTAL_CORNERS:12.5",
-          "odds": 1.27,
-          "fair": 0.7292110874200427,
-          "delta_pp": 8.09706550482474,
-          "ev": 1.0289308129347285,
+          "odds": 1.29,
+          "fair": 0.718954248366013,
+          "delta_pp": 9.122749410227716,
+          "ev": 1.0451344477840943,
           "ev_min": 1.02,
           "o_min_exact": 1.2589767783367718,
           "o_min_step": 1.26
         }
       ],
-      "odds": 1.27,
+      "odds": 1.29,
       "probability": 0.8101817424682901,
-      "ev": 1.0289308129347285,
+      "ev": 1.0451344477840943,
+      "status": "prepared"
+    },
+    {
+      "coupon_id": "session4-single-3",
+      "type": "single",
+      "session_id": "session4",
+      "bookmaker": "Tennisi",
+      "legs": [
+        {
+          "time": "2026-12-22T20:45:00.000Z",
+          "model_key": "model|P1|sp lisbon|estoril",
+          "event_id": 215608,
+          "league": "Portugal - Primeira Liga",
+          "home": "Sp Lisbon",
+          "away": "Estoril",
+          "model": "ЖК",
+          "label": "ТМ 5.5",
+          "p_model": 0.7599061284726714,
+          "bookmaker": "Tennisi",
+          "match_id": "2543605",
+          "market_key": "TOTAL_CARDS:5.5",
+          "odds": 1.35,
+          "fair": 0.6867749419953596,
+          "delta_pp": 7.3131186477311765,
+          "ev": 1.0258732734381064,
+          "ev_min": 1.02,
+          "o_min_exact": 1.3422710539920095,
+          "o_min_step": 1.35
+        }
+      ],
+      "odds": 1.35,
+      "probability": 0.7599061284726714,
+      "ev": 1.0258732734381064,
       "status": "prepared"
     },
     {
@@ -909,19 +1062,19 @@
           "league": "Portugal - Primeira Liga",
           "home": "Sp Braga",
           "away": "Academico Viseu",
-          "model": "Угловые",
-          "label": "ТМ 12.5",
-          "p_model": 0.8265918962834841,
+          "model": "ЖК",
+          "label": "ТМ 6.5",
+          "p_model": 0.863506087460013,
           "bookmaker": "Tennisi",
           "match_id": "2543468",
-          "market_key": "TOTAL_CORNERS:12.5",
-          "odds": 1.25,
-          "fair": 0.7422680412371133,
-          "delta_pp": 8.432385504637075,
-          "ev": 1.033239870354355,
+          "market_key": "TOTAL_CARDS:6.5",
+          "odds": 1.21,
+          "fair": 0.7668593448940271,
+          "delta_pp": 9.664674256598593,
+          "ev": 1.0448423658266157,
           "ev_min": 1.02,
-          "o_min_exact": 1.2339825790527539,
-          "o_min_step": 1.24
+          "o_min_exact": 1.1812308156394253,
+          "o_min_step": 1.19
         },
         {
           "time": "2026-12-22T20:45:00.000Z",
@@ -936,38 +1089,38 @@
           "bookmaker": "Tennisi",
           "match_id": "2543605",
           "market_key": "TOTAL_CORNERS:12.5",
-          "odds": 1.27,
-          "fair": 0.7292110874200427,
-          "delta_pp": 8.09706550482474,
-          "ev": 1.0289308129347285,
+          "odds": 1.29,
+          "fair": 0.718954248366013,
+          "delta_pp": 9.122749410227716,
+          "ev": 1.0451344477840943,
           "ev_min": 1.02,
           "o_min_exact": 1.2589767783367718,
           "o_min_step": 1.26
         }
       ],
-      "odds": 1.5875,
-      "probability": 0.6696896628411213,
-      "ev": 1.06313233976028,
-      "o_min_AB": 1.5624,
+      "odds": 1.5609,
+      "probability": 0.699596866570329,
+      "ev": 1.0920007490296266,
+      "o_min_AB": 1.4993999999999998,
       "status": "prepared"
     }
   ],
   "summary": {
     "model_candidates": 45,
-    "candidate_prices": 55,
-    "eligible_prices_before_dedup": 2,
-    "eligible_legs": 2,
-    "double_candidates": 1,
-    "rejected": 178,
+    "candidate_prices": 63,
+    "eligible_prices_before_dedup": 3,
+    "eligible_legs": 3,
+    "double_candidates": 2,
+    "rejected": 177,
     "rejection_reasons": {
-      "ev_below_threshold": 3,
-      "incomplete_market": 87,
+      "ev_below_threshold": 8,
+      "incomplete_market": 81,
       "info_only_market": 76,
       "market_not_confirmed": 12
     },
     "no_price": {
-      "total": 24,
-      "line_absent": 24,
+      "total": 18,
+      "line_absent": 18,
       "price_incomplete": 0,
       "unmapped_market": 0,
       "no_line_match": 0
@@ -992,10 +1145,10 @@
         "double_candidates": 0
       },
       "session4": {
-        "eligible_legs": 2,
-        "singles": 2,
+        "eligible_legs": 3,
+        "singles": 3,
         "doubles": 1,
-        "double_candidates": 1
+        "double_candidates": 2
       },
       "session5": {
         "eligible_legs": 0,
@@ -1015,19 +1168,19 @@
   "sources": {
     "Fonbet": {
       "status": "ok",
-      "captured_at_utc": "2026-12-22T06:48:11.257655+00:00"
+      "captured_at_utc": "2026-12-22T12:46:09.417862+00:00"
     },
     "Marathonbet": {
       "status": "ok",
-      "captured_at_utc": "2026-12-22T06:49:26.608731+00:00"
+      "captured_at_utc": "2026-12-22T12:47:29.603998+00:00"
     },
     "Winline": {
       "status": "ok",
-      "captured_at_utc": "2026-12-22T06:49:55.676087+00:00"
+      "captured_at_utc": "2026-12-22T12:47:51.269086+00:00"
     },
     "Tennisi": {
       "status": "ok",
-      "captured_at_utc": "2026-12-22T06:49:55.693745+00:00"
+      "captured_at_utc": "2026-12-22T12:47:51.281715+00:00"
     }
   }
 }
