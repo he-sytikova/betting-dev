@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at_utc": "2026-12-22T04:01:49.997738Z",
+  "results": [
+    {
+      "event_id": "s9-99.781588651",
+      "time": "2026-12-21T22:40:31.000Z",
+      "league": "Brazil. Copa Interbairros Macae",
+      "home": "Trapiche",
+      "away": "Nova Esperanca",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.781587765",
+      "time": "2026-12-21T23:00:00.000Z",
+      "league": "Antigua and Barbuda. Premier League",
+      "home": "Aston Villa St. John's",
+      "away": "Freemansville Scorpions",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.781600620",
+      "time": "2026-12-22T00:30:00.000Z",
+      "league": "Aruba Championship",
+      "home": "Estrella",
+      "away": "Rasing Club Aruba",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 4,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.781600694",
+      "time": "2026-12-22T00:30:00.000Z",
+      "league": "China. University League Guangdong",
+      "home": "Guangdong Songshan Vocational and Technical College",
+      "away": "Guangzhou Huashang Vocational College",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
+}
