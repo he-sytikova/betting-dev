@@ -1,144 +1,48 @@
 {
- "date": "2026-12-21",
- "fetchedAt": "2026-12-21T17:48:28.822074+00:00",
+ "date": "2026-12-22",
+ "fetchedAt": "2026-12-22T08:18:42.820270+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 312,
-  "remaining": 188
+  "used": 314,
+  "remaining": 186
  },
  "matches": [
   {
-   "home": "HamKam",
-   "away": "Kongsvinger",
-   "commenceTime": "2026-12-21T17:00:00Z",
-   "bookmakers": 6,
-   "markets": {
-    "totals": {
-     "1.75": {
-      "avg": {
-       "over": 1.91,
-       "under": 1.93
-      },
-      "max": {
-       "over": 1.91,
-       "under": 1.93
-      }
-     },
-     "2.5": {
-      "avg": {
-       "over": 1.63,
-       "under": 2.002
-      },
-      "max": {
-       "over": 1.7,
-       "under": 2.06
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_norway_eliteserien",
-   "leagueCode": "NOR"
-  },
-  {
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "commenceTime": "2026-12-21T17:00:00Z",
-   "bookmakers": 11,
-   "markets": {
-    "totals": {
-     "1.5": {
-      "avg": {
-       "over": 1.998,
-       "under": 1.731
-      },
-      "max": {
-       "over": 2.34,
-       "under": 2.06
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_turkey_super_league",
-   "leagueCode": "T1"
-  },
-  {
-   "home": "Rio Ave FC",
-   "away": "Benfica",
-   "commenceTime": "2026-12-21T18:45:00Z",
+   "home": "Braga",
+   "away": "Académico de Viseu",
+   "commenceTime": "2026-12-22T18:45:00Z",
    "bookmakers": 12,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.21,
-       "under": 4.15
+       "over": 1.61,
+       "under": 2.163
       },
       "max": {
-       "over": 1.21,
-       "under": 4.15
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 1.55,
-       "under": 2.218
-      },
-      "max": {
-       "over": 1.57,
-       "under": 2.31
-      }
-     },
-     "4.0": {
-      "avg": {
-       "over": 1.82,
-       "under": 1.983
-      },
-      "max": {
-       "over": 1.83,
-       "under": 2.02
-      }
-     },
-     "4.5": {
-      "avg": {
-       "over": 2.29,
-       "under": 1.58
-      },
-      "max": {
-       "over": 2.3,
-       "under": 1.61
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_portugal_primeira_liga",
-   "leagueCode": "P1"
-  },
-  {
-   "home": "Famalicão",
-   "away": "FC Porto",
-   "commenceTime": "2026-12-21T20:45:00Z",
-   "bookmakers": 12,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.676,
-       "under": 2.073
-      },
-      "max": {
-       "over": 1.74,
-       "under": 2.2
+       "over": 1.65,
+       "under": 2.25
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.91,
-       "under": 1.98
+       "over": 1.82,
+       "under": 2.02
       },
       "max": {
-       "over": 1.91,
-       "under": 1.98
+       "over": 1.85,
+       "under": 2.05
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.07,
+       "under": 1.73
+      },
+      "max": {
+       "over": 2.07,
+       "under": 1.73
       }
      }
     }
@@ -147,110 +51,78 @@
    "leagueCode": "P1"
   },
   {
-   "home": "Celta Fortuna",
-   "away": "CD Eldense",
-   "commenceTime": "2026-12-21T19:30:00Z",
-   "bookmakers": 14,
+   "home": "Sporting Lisbon",
+   "away": "Estoril",
+   "commenceTime": "2026-12-22T20:45:00Z",
+   "bookmakers": 12,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.802,
-       "under": 1.938
+       "over": 1.35,
+       "under": 3.05
       },
       "max": {
-       "over": 1.97,
+       "over": 1.35,
+       "under": 3.05
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 1.869,
+       "under": 1.866
+      },
+      "max": {
+       "over": 2.0,
+       "under": 1.96
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_portugal_primeira_liga",
+   "leagueCode": "P1"
+  },
+  {
+   "home": "Mansfield Town",
+   "away": "Leyton Orient",
+   "commenceTime": "2026-12-22T19:45:00Z",
+   "bookmakers": 10,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.609,
+       "under": 2.157
+      },
+      "max": {
+       "over": 1.63,
+       "under": 2.23
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.81,
+       "under": 2.005
+      },
+      "max": {
+       "over": 1.85,
        "under": 2.03
       }
-     }
-    }
-   },
-   "sportKey": "soccer_spain_segunda_division",
-   "leagueCode": "SP2"
-  },
-  {
-   "home": "Athletic Bilbao",
-   "away": "Real Betis",
-   "commenceTime": "2026-12-21T20:00:00Z",
-   "bookmakers": 13,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.516,
-       "under": 2.431
-      },
-      "max": {
-       "over": 1.58,
-       "under": 2.55
-      }
      },
      "3.0": {
       "avg": {
-       "over": 1.93,
-       "under": 1.953
+       "over": 1.99,
+       "under": 1.76
       },
       "max": {
-       "over": 1.94,
-       "under": 1.96
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.323,
-       "under": 1.623
-      },
-      "max": {
-       "over": 2.42,
-       "under": 1.66
+       "over": 1.99,
+       "under": 1.76
       }
      }
     }
    },
-   "sportKey": "soccer_spain_la_liga",
-   "leagueCode": "SP1"
-  },
-  {
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "commenceTime": "2026-12-21T20:00:00Z",
-   "bookmakers": 16,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.555,
-       "under": 2.45
-      },
-      "max": {
-       "over": 1.56,
-       "under": 2.45
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 1.915,
-       "under": 1.942
-      },
-      "max": {
-       "over": 1.94,
-       "under": 1.96
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.319,
-       "under": 1.581
-      },
-      "max": {
-       "over": 2.46,
-       "under": 1.64
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_epl",
-   "leagueCode": "E0"
+   "sportKey": "soccer_england_league1",
+   "leagueCode": "E2"
   }
  ]
 }
