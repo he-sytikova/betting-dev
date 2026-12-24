@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at_utc": "2026-12-23T19:00:40.036842Z",
+  "generated_at_utc": "2026-12-24T00:21:32.054824Z",
   "results": [
     {
       "event_id": "s9-99.781996830",
@@ -207,6 +207,19 @@
       "source": "Euro365",
       "status": "finished",
       "home_goals": 4,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782019892",
+      "time": "2026-12-23T17:30:00.000Z",
+      "league": "Turkish Cup",
+      "home": "Galatasaray",
+      "away": "Mus Spor",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 7,
       "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
