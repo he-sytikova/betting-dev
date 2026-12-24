@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at_utc": "2026-12-24T04:01:52.519276Z",
+  "results": [
+    {
+      "event_id": "s9-99.782090115",
+      "time": "2026-12-24T00:00:00.000Z",
+      "league": "Jamaica. National Premier League",
+      "home": "Waterhouse",
+      "away": "Humble Lions",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 6,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782100574",
+      "time": "2026-12-24T00:30:00.000Z",
+      "league": "Brazil. Copa Interbairros Macae",
+      "home": "Barreto Macae",
+      "away": "Lagomar",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782099637",
+      "time": "2026-12-24T01:00:00.000Z",
+      "league": "Costa Rica. Segunda Division. Women",
+      "home": "Somos La Union (Women)",
+      "away": "FF San Ramon (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
+}
