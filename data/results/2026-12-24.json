@@ -1,6 +1,72 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T10:14:46.264225Z",
-  "results": []
+  "generated_at_utc": "2026-12-24T11:23:29.853003Z",
+  "results": [
+    {
+      "event_id": "s9-99.782160461",
+      "time": "2026-12-24T08:15:17.000Z",
+      "league": "Ghana. Regional League",
+      "home": "JP",
+      "away": "Medi Accra",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782161439",
+      "time": "2026-12-24T08:30:00.000Z",
+      "league": "Indonesia. Super League",
+      "home": "Borneo",
+      "away": "Arema",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 4,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782172197",
+      "time": "2026-12-24T08:30:00.000Z",
+      "league": "Myanmar. League Cup",
+      "home": "Enjoy Brother",
+      "away": "Yarmanya United",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782166266",
+      "time": "2026-12-24T09:02:01.000Z",
+      "league": "Nepal. Palpa Gold Cup",
+      "home": "Horizon Waling",
+      "away": "Shree Tokha Bhagwati",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 4,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782171133",
+      "time": "2026-12-24T09:30:00.000Z",
+      "league": "Myanmar. League Cup",
+      "home": "Elite Kings",
+      "away": "Yangon City",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
