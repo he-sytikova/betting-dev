@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T11:23:29.853003Z",
+  "generated_at_utc": "2026-12-24T17:17:18.290546Z",
   "results": [
     {
       "event_id": "s9-99.782160461",
@@ -30,6 +30,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.782162371",
+      "time": "2026-12-24T08:30:00.000Z",
+      "league": "Thailand Championship U21",
+      "home": "Rasi Salai United U21",
+      "away": "Suphanburi U21",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 5,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.782172197",
       "time": "2026-12-24T08:30:00.000Z",
       "league": "Myanmar. League Cup",
@@ -39,6 +52,19 @@
       "status": "finished",
       "home_goals": 3,
       "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782166588",
+      "time": "2026-12-24T09:00:01.000Z",
+      "league": "Ghana. Regional League",
+      "home": "Accraen Verum Ipsum",
+      "away": "Negenta",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
     },
@@ -65,6 +91,45 @@
       "status": "finished",
       "home_goals": 0,
       "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782175083",
+      "time": "2026-12-24T10:00:00.000Z",
+      "league": "Turkish Cup",
+      "home": "Gaziantep",
+      "away": "Balikesirspor",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 5,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782176690",
+      "time": "2026-12-24T10:00:00.000Z",
+      "league": "Azerbaijan. Division 1",
+      "home": "Baku Sporting",
+      "away": "Ganjabasar",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782176753",
+      "time": "2026-12-24T10:00:00.000Z",
+      "league": "Thailand Championship U21",
+      "home": "Kasetsart U21",
+      "away": "Prachuap U21",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
       "total_corners": null,
       "evidence": "scores_endpoint"
     }
