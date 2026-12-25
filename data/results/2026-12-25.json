@@ -1,6 +1,85 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at_utc": "2026-12-25T05:54:36.218250Z",
-  "results": []
+  "generated_at_utc": "2026-12-25T11:29:36.358135Z",
+  "results": [
+    {
+      "event_id": "s9-99.782339815",
+      "time": "2026-12-25T04:45:00.000Z",
+      "league": "Japan. Universities Championship. Women",
+      "home": "Tezukayama Gakuin University (Women)",
+      "away": "Niigata University of Health and Welfare (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782339115",
+      "time": "2026-12-25T05:00:00.000Z",
+      "league": "Japan. Universities Championship. Women",
+      "home": "Jumonji University (Women)",
+      "away": "Toyo University (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782339751",
+      "time": "2026-12-25T05:00:00.000Z",
+      "league": "Japan. Universities Championship. Women",
+      "home": "Chukyo University (Women)",
+      "away": "Nihon University (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782339988",
+      "time": "2026-12-25T05:00:00.000Z",
+      "league": "Japan. Universities Championship. Women",
+      "home": "Kokushikan University (Women)",
+      "away": "Meiji University of Integrative Medicine (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782344093",
+      "time": "2026-12-25T05:30:01.000Z",
+      "league": "China. Shigatse Sports Lottery Cup",
+      "home": "Namling County",
+      "away": "Everest City Investment",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 6,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782343985",
+      "time": "2026-12-25T05:31:01.000Z",
+      "league": "China. Shigatse Sports Lottery Cup",
+      "home": "Kangma County",
+      "away": "Dingjie County",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
