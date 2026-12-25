@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('access-pending');</script>
+  <script src="access-gate.js"></script>
+  <link rel="stylesheet" href="access-gate.css" />
+  <title>Тест-контур агентов — Betting Dev</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e293b'/%3E%3Cpath d='M32 10 50 23 43 45H21L14 23Z' fill='none' stroke='%2338bdf8' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%234ade80'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="daily-board.css" />
+  <style>
+    .at-wrap{max-width:1200px;margin:0 auto;padding:16px}
+    .at-card{background:var(--card-bg,#1e293b);border:1px solid var(--border,#334155);border-radius:12px;padding:16px;margin-bottom:16px}
+    .at-badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.75rem;font-weight:700;background:#0ea5e9;color:#0f172a}
+    .at-note{white-space:pre-wrap;line-height:1.55;font-size:.95rem}
+    .at-muted{opacity:.75;font-size:.85rem}
+    .at-table{width:100%;border-collapse:collapse;font-size:.88rem}
+    .at-table th,.at-table td{padding:7px 8px;border-bottom:1px solid rgba(148,163,184,.2);text-align:left;vertical-align:top}
+    .at-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:10px 0}
+    .at-stat{background:rgba(15,23,42,.45);border-radius:10px;padding:10px 12px}
+    .at-stat b{display:block;font-size:1.4rem}
+    .at-coupon{border:1px solid rgba(148,163,184,.25);border-radius:10px;padding:10px 12px;margin-bottom:10px}
+    .at-coupon ul{margin:6px 0 0;padding-left:18px}
+    .at-coupon li{margin:4px 0}
+    a.back{color:#38bdf8;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <h1>🤖 Тест-контур агентов</h1>
+    <p class="subtitle">Изолированная песочница: сбор купонов управляется агентами в n8n, файлы пишутся только в <code>analysis/agent/</code></p>
+    <a class="back" href="coupons.html">← Претенденты и купоны (боевой контур)</a>
+    <button id="at-refresh" class="refresh-btn" type="button" style="margin-left:12px">Обновить</button>
+  </header>
+  <main class="at-wrap">
+    <div class="at-card">
+      <span class="at-badge">Sandbox · без влияния на боевую схему</span>
+      <p class="at-muted">Данные: <code>analysis/agent/doubles_&lt;дата&gt;.json</code> и <code>ai-note_&lt;дата&gt;.md</code>. Сбор запускает воркфлоу n8n «Агентский тест-контур» в 09:20, 11:05 и 15:00 МСК. Рядом — сравнение с боевым контуром.</p>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <label for="at-date">Дата:</label>
+        <select id="at-date"></select>
+        <span id="at-meta" class="at-muted"></span>
+      </div>
+    </div>
+    <div id="at-error" class="at-card" hidden></div>
+    <div class="at-card">
+      <h2>Комментарий ИИ-аналитика</h2>
+      <div id="at-note" class="at-note">—</div>
+      <p id="at-note-meta" class="at-muted"></p>
+    </div>
+    <div class="at-card">
+      <h2>Показатели дня</h2>
+      <div id="at-stats" class="at-grid"></div>
+      <div id="at-reasons" class="at-muted"></div>
+    </div>
+    <div class="at-card">
+      <h2>Одинары и двойники (песочница)</h2>
+      <div id="at-coupons"></div>
+    </div>
+    <div class="at-card">
+      <h2>Претенденты с ценами БК</h2>
+      <div style="overflow-x:auto"><table class="at-table"><thead><tr><th>Время МСК</th><th>Матч</th><th>Модель / рынок</th><th>P модели</th><th>Кэф БК</th><th>Букмекер</th></tr></thead><tbody id="at-prices"></tbody></table></div>
+    </div>
+  </main>
+  <script>
+  (function(){
+    const $=id=>document.getElementById(id);
+    const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const fmtTime=iso=>{try{return new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Moscow',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(iso));}catch(e){return iso;}};
+    async function getJson(path){
+      const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});
+      if(!r.ok) return null;
+      return r.json();
+    }
+    async function getText(path){
+      const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});
+      if(!r.ok) return null;
+      return r.text();
+    }
+    function mdToHtml(text){
+      const lines=String(text||'').split('\n');
+      return lines.map(l=>{
+        const e=esc(l);
+        if(/^###\s/.test(e)) return '<h4>'+e.replace(/^###\s/,'')+'</h4>';
+        if(/^##\s/.test(e)) return '<h4>'+e.replace(/^##\s/,'')+'</h4>';
+        return e+'<br>';
+      }).join('');
+    }
+    function stat(label,val){return '<div class="at-stat"><b>'+esc(val)+'</b>'+esc(label)+'</div>';}
+    async function load(date){
+      $('at-error').hidden=true;
+      const data=await getJson('analysis/agent/doubles_'+date+'.json');
+      const note=await getText('analysis/agent/ai-note_'+date+'.md');
+      const st=await getJson('analysis/agent/status_'+date+'.json');
+      const prod=await getJson('analysis/doubles_'+date+'.json');
+      if(!data){
+        $('at-coupons').innerHTML='<p class="at-muted">Артефакт песочницы за '+esc(date)+' ещё не создан. Сбор запускается в 09:20, 11:05 и 15:00 МСК.</p>';
+        $('at-prices').innerHTML=''; $('at-stats').innerHTML=''; $('at-reasons').textContent='';
+        $('at-note').innerHTML=note?mdToHtml(note):'—';
+        return;
+      }
+      $('at-meta').textContent='Собран: '+fmtTime(data.generated_at_utc)+' МСК · статус данных: '+data.data_status+(st&&st.last_full_run_url?' · прогон sandbox':'');
+      const s=data.summary||{};
+      $('at-stats').innerHTML=[
+        stat('Кандидатов модели',s.model_candidates??0),
+        stat('С ценой БК',s.candidate_prices??(data.candidate_prices||[]).length),
+        stat('Допущено плеч',s.eligible_legs??0),
+        stat('Купонов собрано',(data.prepared_coupons||[]).length),
+        stat('Купонов боевого контура',prod?(prod.prepared_coupons||[]).length:'нет данных')
+      ].join('');
+      $('at-reasons').textContent='Причины отсева: '+JSON.stringify(s.rejection_reasons||{});
+      const cs=data.prepared_coupons||[];
+      $('at-coupons').innerHTML=cs.length?cs.map(c=>{
+        const legs=(c.legs||[]).map(l=>'<li>'+esc(l.home)+'–'+esc(l.away)+' · '+esc(l.model||'')+' '+esc(l.label)+' · кэф <b>'+esc(l.odds)+'</b> · p='+(l.p_model*100).toFixed(1)+'% · EV='+(l.ev??0).toFixed(3)+' ('+esc(l.bookmaker)+')</li>').join('');
+        const kind=c.type==='double'?'Двойник':(c.type==='single'?'Одинар':esc(c.type));
+        return '<div class="at-coupon"><div><b>'+kind+'</b> · сессия '+esc(c.session_id)+' · '+esc(c.bookmaker||'')+' · итоговый кэф <b>'+esc(c.odds)+'</b> · EV='+(c.ev??0).toFixed(3)+'</div><ul>'+legs+'</ul></div>';
+      }).join(''):'<p class="at-muted">Подготовленных купонов нет (ни одно плечо не прошло пороги цены/EV).</p>';
+      const cp=data.candidate_prices||[];
+      $('at-prices').innerHTML=cp.map(p=>'<tr><td>'+esc(fmtTime(p.time))+'</td><td>'+esc(p.home)+'–'+esc(p.away)+'<br><span class="at-muted">'+esc(p.league)+'</span></td><td>'+esc(p.model)+' · '+esc(p.label)+'</td><td>'+(p.p_model*100).toFixed(1)+'%</td><td><b>'+esc(p.odds)+'</b></td><td>'+esc(p.bookmaker)+'</td></tr>').join('')||'<tr><td colspan="6" class="at-muted">Нет строк</td></tr>';
+      $('at-note').innerHTML=note?mdToHtml(note):'<span class="at-muted">Комментарий ИИ ещё не записан.</span>';
+      $('at-note-meta').textContent=st&&st.note_at?('Комментарий обновлён: '+fmtTime(st.note_at)+' МСК'):'';
+    }
+    async function init(){
+      const idx=await getJson('analysis/agent/index.json');
+      const sel=$('at-date');
+      const dates=(idx&&idx.dates&&idx.dates.length)?idx.dates:[new Date(Date.now()+3*3600*1000).toISOString().slice(0,10)];
+      sel.innerHTML=dates.map(d=>'<option value="'+esc(d)+'">'+esc(d)+'</option>').join('');
+      const params=new URLSearchParams(location.search);
+      const want=params.get('date');
+      if(want){ if(!dates.includes(want)){sel.innerHTML='<option value="'+esc(want)+'">'+esc(want)+'</option>'+sel.innerHTML;} sel.value=want; }
+      sel.addEventListener('change',()=>load(sel.value));
+      $('at-refresh').addEventListener('click',()=>load(sel.value));
+      load(sel.value);
+    }
+    init();
+  })();
+  </script>
+</body>
+</html>
