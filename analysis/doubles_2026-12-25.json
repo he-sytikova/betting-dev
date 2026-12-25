@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-25",
+  "generated_at_utc": "2026-12-25T06:15:13.385Z",
+  "data_status": "no_line_match",
+  "candidate_prices": [],
+  "prepared_coupons": [],
+  "summary": {
+    "model_candidates": 0,
+    "candidate_prices": 0,
+    "eligible_prices_before_dedup": 0,
+    "eligible_legs": 0,
+    "double_candidates": 0,
+    "rejected": 0,
+    "rejection_reasons": {},
+    "no_price": {
+      "total": 0,
+      "line_absent": 0,
+      "price_incomplete": 0,
+      "unmapped_market": 0,
+      "no_line_match": 0
+    },
+    "sessions": {
+      "session1": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session2": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session3": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session4": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      },
+      "session5": {
+        "eligible_legs": 0,
+        "singles": 0,
+        "doubles": 0,
+        "double_candidates": 0
+      }
+    },
+    "money_ev_min": {
+      "Угловые": 1.02,
+      "ЖК": 1.02,
+      "Фолы": 1.02,
+      "Удары": 1.02,
+      "Еврокубки": 1.03
+    }
+  },
+  "sources": {
+    "Fonbet": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-25T06:12:51.666550+00:00"
+    },
+    "Marathonbet": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-25T06:14:35.675303+00:00"
+    },
+    "Winline": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-25T06:15:00.599913+00:00"
+    },
+    "Tennisi": {
+      "status": "ok",
+      "captured_at_utc": "2026-12-25T06:15:00.621515+00:00"
+    }
+  }
+}
