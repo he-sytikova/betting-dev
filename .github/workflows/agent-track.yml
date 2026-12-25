@@ -1,0 +1,171 @@
+name: "Агентный тест-контур — сборка"
+
+# Изолированный тестовый контур: запускается ТОЛЬКО вручную/по dispatch из n8n.
+# Читает data.json и модели как вход, пишет ТОЛЬКО в analysis/agent/ и не меняет
+# ни data.json, ни боевые analysis/doubles_<date>.json.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Игровой день YYYY-MM-DD (пусто — текущий МСК игровой день)"
+        type: string
+        default: ""
+        required: false
+      mode:
+        description: "full — сборка с линиями; note — только записать комментарий ИИ"
+        type: choice
+        options:
+          - full
+          - note
+        default: full
+        required: true
+      note:
+        description: "Markdown-комментарий ИИ-аналитика (для mode=note)"
+        type: string
+        default: ""
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: agent-track-sandbox
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout dev repository
+        uses: actions/checkout@v4
+
+      - name: Resolve game day and validate inputs
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          DATE="$INPUT_DATE"
+          if [ -z "$DATE" ]; then
+            DATE="$(node -e "process.stdout.write(require('./daily-board.js').gameDayKeyMsk(Date.now()))")"
+          fi
+          echo "$DATE" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "Resolved game day: $DATE, mode=$INPUT_MODE"
+        id: date
+
+      - name: Validate current model snapshot (full mode)
+        if: inputs.mode != 'note'
+        env:
+          TARGET_DATE: ${{ steps.date.outputs.date }}
+        run: |
+          node - "$TARGET_DATE" <<'NODE'
+          const fs = require('node:fs');
+          const targetDate = process.argv[2];
+          const data = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+          if (!data || !Array.isArray(data.predictions)) throw new Error('data.json must contain predictions[]');
+          if (data.date !== targetDate) {
+            throw new Error(`Snapshot date ${data.date} !== target ${targetDate}; sandbox refuses to publish mismatched day`);
+          }
+          console.log(`Snapshot accepted: ${data.date}, records=${data.predictions.length}`);
+          NODE
+
+      - name: Set up Python
+        if: inputs.mode != 'note'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install acquisition dependencies
+        if: inputs.mode != 'note'
+        run: |
+          python3 -m pip install --requirement scripts/lines/requirements-winline.txt --requirement scripts/lines/requirements-tennisi.txt
+          python3 -m playwright install --with-deps chromium
+
+      - name: Acquire fresh bookmaker lines into isolated probe directory
+        if: inputs.mode != 'note'
+        env:
+          TARGET_DATE: ${{ steps.date.outputs.date }}
+        run: |
+          python3 scripts/acquire_bookmaker_lines.py --date "$TARGET_DATE" --fixtures data.json --output "probe-out/agent-lines_${TARGET_DATE}"
+
+      - name: Build sandbox artifact
+        if: inputs.mode != 'note'
+        env:
+          TARGET_DATE: ${{ steps.date.outputs.date }}
+        run: |
+          mkdir -p analysis/agent
+          node scripts/lines/build_daily_coupons.cjs \
+            --data data.json \
+            --acquisition "probe-out/agent-lines_${TARGET_DATE}" \
+            --output "analysis/agent/doubles_${TARGET_DATE}.json"
+
+      - name: Write sandbox status and note files
+        env:
+          TARGET_DATE: ${{ steps.date.outputs.date }}
+          INPUT_MODE: ${{ inputs.mode }}
+          NOTE_TEXT: ${{ inputs.note }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const date = process.env.TARGET_DATE;
+          const dir = 'analysis/agent';
+          fs.mkdirSync(dir, { recursive: true });
+          const statusPath = path.join(dir, `status_${date}.json`);
+          const prev = fs.existsSync(statusPath) ? JSON.parse(fs.readFileSync(statusPath, 'utf8')) : {};
+          const status = { date, updated_at: new Date().toISOString(), last_run_url: process.env.RUN_URL, last_mode: process.env.INPUT_MODE, last_full_run_url: prev.last_full_run_url || null };
+          if (process.env.INPUT_MODE === 'full') {
+            status.last_full_run_url = process.env.RUN_URL;
+            status.last_full_at = new Date().toISOString();
+            status.note_present = fs.existsSync(path.join(dir, `ai-note_${date}.md`));
+          }
+          fs.writeFileSync(statusPath, JSON.stringify(status, null, 2) + '\n');
+          if (process.env.INPUT_MODE === 'note') {
+            const note = (process.env.NOTE_TEXT || '').trim() || 'Комментарий ИИ не получен.';
+            fs.writeFileSync(path.join(dir, `ai-note_${date}.md`), note + '\n');
+            if (fs.existsSync(statusPath)) {
+              status.note_present = true;
+              status.note_at = new Date().toISOString();
+              fs.writeFileSync(statusPath, JSON.stringify(status, null, 2) + '\n');
+            }
+          }
+          const dates = new Set();
+          for (const f of fs.readdirSync(dir)) {
+            const m = f.match(/^doubles_(\d{4}-\d{2}-\d{2})\.json$/);
+            if (m) dates.add(m[1]);
+          }
+          fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify({ updated_at: new Date().toISOString(), dates: [...dates].sort().reverse() }, null, 2) + '\n');
+          console.log('index.json dates:', [...dates].sort().reverse());
+          NODE
+
+      - name: Commit only analysis/agent and push with rebase
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- analysis/agent/
+          if git diff --cached --quiet; then
+            echo "No changes in analysis/agent — nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: agent sandbox update for ${{ steps.date.outputs.date }} (${{ inputs.mode }})"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "Pushed sandbox changes (attempt $attempt)"
+              exit 0
+            fi
+            echo "Push attempt $attempt failed — retrying after rebase"
+            sleep 5
+          done
+          exit 1
+
+      - name: Trigger Pages deploy for sandbox page
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run deploy-pages.yml --ref main
+          echo "Dispatched deploy-pages.yml"
