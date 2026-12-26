@@ -1,67 +1,13 @@
 {
  "date": "2026-12-26",
- "fetchedAt": "2026-12-26T08:00:18.305841+00:00",
+ "fetchedAt": "2026-12-26T14:49:43.152576+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 323,
-  "remaining": 177
+  "used": 329,
+  "remaining": 171
  },
  "matches": [
-  {
-   "home": "Bolton Wanderers",
-   "away": "Burnley",
-   "commenceTime": "2026-12-26T12:30:00Z",
-   "bookmakers": 14,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.58,
-       "under": 2.247
-      },
-      "max": {
-       "over": 1.62,
-       "under": 2.39
-      }
-     },
-     "3.0": {
-      "avg": {
-       "over": 1.973,
-       "under": 1.87
-      },
-      "max": {
-       "over": 1.98,
-       "under": 1.91
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_efl_champ",
-   "leagueCode": "E1"
-  },
-  {
-   "home": "Sheffield United",
-   "away": "Middlesbrough",
-   "commenceTime": "2026-12-26T12:30:00Z",
-   "bookmakers": 15,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.851,
-       "under": 1.901
-      },
-      "max": {
-       "over": 1.98,
-       "under": 2.0
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_efl_champ",
-   "leagueCode": "E1"
-  },
   {
    "home": "Blackburn Rovers",
    "away": "Birmingham City",
@@ -71,12 +17,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.834,
-       "under": 1.912
+       "over": 1.831,
+       "under": 1.935
       },
       "max": {
-       "over": 1.97,
-       "under": 2.0
+       "over": 1.94,
+       "under": 2.04
       }
      }
     }
@@ -93,22 +39,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.674,
-       "under": 2.114
+       "over": 1.701,
+       "under": 2.091
       },
       "max": {
-       "over": 1.77,
+       "over": 1.79,
        "under": 2.24
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.94,
-       "under": 1.94
+       "over": 1.98,
+       "under": 1.9
       },
       "max": {
-       "over": 1.94,
-       "under": 1.94
+       "over": 1.98,
+       "under": 1.9
       }
      }
     }
@@ -125,32 +71,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.415,
-       "under": 2.87
+       "over": 1.37,
+       "under": 3.065
       },
       "max": {
-       "over": 1.42,
-       "under": 2.89
-      }
-     },
-     "3.25": {
-      "avg": {
-       "over": 1.85,
-       "under": 2.04
-      },
-      "max": {
-       "over": 1.85,
-       "under": 2.04
+       "over": 1.37,
+       "under": 3.08
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.012,
-       "under": 1.735
+       "over": 1.942,
+       "under": 1.823
       },
       "max": {
-       "over": 2.12,
-       "under": 1.85
+       "over": 2.02,
+       "under": 2.02
       }
      }
     }
@@ -167,32 +103,42 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.613,
-       "under": 2.193
+       "over": 1.523,
+       "under": 2.375
       },
       "max": {
-       "over": 1.65,
-       "under": 2.3
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 1.79,
-       "under": 2.0
-      },
-      "max": {
-       "over": 1.79,
-       "under": 2.0
+       "over": 1.55,
+       "under": 2.54
       }
      },
      "3.0": {
       "avg": {
-       "over": 2.03,
-       "under": 1.815
+       "over": 1.795,
+       "under": 2.035
       },
       "max": {
-       "over": 2.05,
-       "under": 1.85
+       "over": 1.81,
+       "under": 2.06
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.08,
+       "under": 1.83
+      },
+      "max": {
+       "over": 2.08,
+       "under": 1.83
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.208,
+       "under": 1.604
+      },
+      "max": {
+       "over": 2.29,
+       "under": 1.67
       }
      }
     }
@@ -207,14 +153,24 @@
    "bookmakers": 15,
    "markets": {
     "totals": {
-     "2.5": {
+     "2.25": {
       "avg": {
-       "over": 1.964,
-       "under": 1.791
+       "over": 1.85,
+       "under": 2.05
       },
       "max": {
-       "over": 2.12,
-       "under": 1.86
+       "over": 1.85,
+       "under": 2.05
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.009,
+       "under": 1.762
+      },
+      "max": {
+       "over": 2.19,
+       "under": 1.84
       }
      }
     }
@@ -231,32 +187,32 @@
     "totals": {
      "2.0": {
       "avg": {
-       "over": 1.685,
-       "under": 2.135
+       "over": 1.66,
+       "under": 2.28
       },
       "max": {
-       "over": 1.71,
-       "under": 2.19
+       "over": 1.66,
+       "under": 2.28
       }
      },
      "2.25": {
       "avg": {
-       "over": 2.06,
-       "under": 1.83
+       "over": 1.97,
+       "under": 1.92
       },
       "max": {
-       "over": 2.06,
-       "under": 1.83
+       "over": 1.97,
+       "under": 1.92
       }
      },
      "2.5": {
       "avg": {
-       "over": 2.163,
-       "under": 1.643
+       "over": 2.142,
+       "under": 1.663
       },
       "max": {
-       "over": 2.4,
-       "under": 1.69
+       "over": 2.29,
+       "under": 1.76
       }
      }
     }
@@ -273,42 +229,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.56,
-       "under": 2.295
+       "over": 1.625,
+       "under": 2.165
       },
       "max": {
-       "over": 1.62,
-       "under": 2.35
+       "over": 1.78,
+       "under": 2.25
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.83,
-       "under": 2.06
+       "over": 1.93,
+       "under": 1.96
       },
       "max": {
-       "over": 1.83,
-       "under": 2.06
+       "over": 1.93,
+       "under": 1.96
       }
      },
      "3.0": {
       "avg": {
-       "over": 2.015,
-       "under": 1.775
+       "over": 2.135,
+       "under": 1.72
       },
       "max": {
-       "over": 2.02,
-       "under": 1.78
-      }
-     },
-     "3.5": {
-      "avg": {
-       "over": 2.3,
-       "under": 1.52
-      },
-      "max": {
-       "over": 2.3,
-       "under": 1.52
+       "over": 2.21,
+       "under": 1.74
       }
      }
     }
@@ -323,14 +269,24 @@
    "bookmakers": 15,
    "markets": {
     "totals": {
-     "2.5": {
+     "2.25": {
       "avg": {
-       "over": 1.98,
-       "under": 1.777
+       "over": 1.92,
+       "under": 1.97
       },
       "max": {
-       "over": 2.12,
-       "under": 1.85
+       "over": 1.92,
+       "under": 1.97
+      }
+     },
+     "2.5": {
+      "avg": {
+       "over": 2.084,
+       "under": 1.71
+      },
+      "max": {
+       "over": 2.28,
+       "under": 1.76
       }
      }
     }
@@ -342,27 +298,27 @@
    "home": "Stoke City",
    "away": "Wrexham AFC",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 14,
+   "bookmakers": 15,
    "markets": {
     "totals": {
      "2.0": {
       "avg": {
-       "over": 1.83,
-       "under": 1.977
+       "over": 1.873,
+       "under": 1.97
       },
       "max": {
        "over": 1.89,
-       "under": 1.99
+       "under": 2.01
       }
      },
      "2.5": {
       "avg": {
-       "over": 2.369,
-       "under": 1.526
+       "over": 2.398,
+       "under": 1.536
       },
       "max": {
-       "over": 2.5,
-       "under": 1.56
+       "over": 2.62,
+       "under": 1.6
       }
      }
     }
@@ -379,31 +335,31 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.595,
-       "under": 2.255
+       "over": 1.589,
+       "under": 2.287
       },
       "max": {
-       "over": 1.65,
-       "under": 2.48
+       "over": 1.64,
+       "under": 2.52
       }
      },
      "3.0": {
       "avg": {
-       "over": 2.007,
-       "under": 1.813
+       "over": 1.943,
+       "under": 1.9
       },
       "max": {
-       "over": 2.04,
-       "under": 1.85
+       "over": 1.97,
+       "under": 1.92
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.25,
+       "over": 2.2,
        "under": 1.55
       },
       "max": {
-       "over": 2.25,
+       "over": 2.2,
        "under": 1.55
       }
      }
@@ -411,28 +367,6 @@
    },
    "sportKey": "soccer_efl_champ",
    "leagueCode": "E1"
-  },
-  {
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "commenceTime": "2026-12-26T12:30:00Z",
-   "bookmakers": 16,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.806,
-       "under": 1.997
-      },
-      "max": {
-       "over": 1.88,
-       "under": 2.1
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_epl",
-   "leagueCode": "E0"
   },
   {
    "home": "Tottenham Hotspur",
@@ -443,22 +377,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.735,
-       "under": 2.092
+       "over": 1.655,
+       "under": 2.177
       },
       "max": {
-       "over": 1.83,
-       "under": 2.2
+       "over": 1.71,
+       "under": 2.27
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.94,
-       "under": 1.94
+       "over": 1.87,
+       "under": 2.04
       },
       "max": {
-       "over": 1.94,
-       "under": 1.94
+       "over": 1.87,
+       "under": 2.04
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.1,
+       "under": 1.78
+      },
+      "max": {
+       "over": 2.12,
+       "under": 1.8
       }
      }
     }
@@ -475,32 +419,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.581,
-       "under": 2.36
+       "over": 1.545,
+       "under": 2.403
       },
       "max": {
-       "over": 1.65,
-       "under": 2.45
+       "over": 1.57,
+       "under": 2.51
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.927,
-       "under": 1.932
+       "over": 1.885,
+       "under": 1.98
       },
       "max": {
-       "over": 1.95,
-       "under": 1.97
+       "over": 1.91,
+       "under": 2.0
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.285,
-       "under": 1.555
+       "over": 2.3,
+       "under": 1.587
       },
       "max": {
-       "over": 2.31,
-       "under": 1.57
+       "over": 2.37,
+       "under": 1.62
       }
      }
     }
@@ -512,27 +456,17 @@
    "home": "Fulham",
    "away": "Brighton and Hove Albion",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 16,
+   "bookmakers": 17,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.789,
-       "under": 2.017
+       "over": 1.754,
+       "under": 2.077
       },
       "max": {
-       "over": 1.89,
-       "under": 2.08
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 2.06,
-       "under": 1.83
-      },
-      "max": {
-       "over": 2.06,
-       "under": 1.83
+       "over": 1.81,
+       "under": 2.22
       }
      }
     }
@@ -549,22 +483,22 @@
     "totals": {
      "2.25": {
       "avg": {
-       "over": 1.98,
-       "under": 1.875
+       "over": 1.82,
+       "under": 2.065
       },
       "max": {
-       "over": 2.0,
-       "under": 1.89
+       "over": 1.84,
+       "under": 2.08
       }
      },
      "2.5": {
       "avg": {
-       "over": 2.163,
-       "under": 1.686
+       "over": 2.056,
+       "under": 1.747
       },
       "max": {
-       "over": 2.27,
-       "under": 1.76
+       "over": 2.14,
+       "under": 1.82
       }
      }
     }
@@ -581,31 +515,31 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.415,
-       "under": 2.91
+       "over": 1.42,
+       "under": 2.89
       },
       "max": {
        "over": 1.42,
-       "under": 2.92
+       "under": 2.9
       }
      },
      "3.25": {
       "avg": {
-       "over": 1.86,
+       "over": 1.88,
        "under": 2.03
       },
       "max": {
-       "over": 1.86,
+       "over": 1.88,
        "under": 2.03
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.069,
-       "under": 1.755
+       "over": 2.071,
+       "under": 1.754
       },
       "max": {
-       "over": 2.16,
+       "over": 2.2,
        "under": 1.85
       }
      }
@@ -623,32 +557,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.545,
-       "under": 2.505
+       "over": 1.505,
+       "under": 2.585
       },
       "max": {
-       "over": 1.55,
-       "under": 2.51
+       "over": 1.51,
+       "under": 2.59
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.86,
-       "under": 1.992
+       "over": 1.853,
+       "under": 2.015
       },
       "max": {
-       "over": 1.87,
-       "under": 2.02
+       "over": 1.86,
+       "under": 2.05
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.323,
-       "under": 1.578
+       "over": 2.288,
+       "under": 1.596
       },
       "max": {
-       "over": 2.45,
-       "under": 1.65
+       "over": 2.39,
+       "under": 1.68
       }
      }
     }
@@ -665,22 +599,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.786,
-       "under": 1.938
+       "over": 1.748,
+       "under": 1.991
       },
       "max": {
-       "over": 1.85,
-       "under": 2.12
+       "over": 1.84,
+       "under": 2.16
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.97,
-       "under": 1.83
+       "over": 1.96,
+       "under": 1.845
       },
       "max": {
-       "over": 1.99,
-       "under": 1.85
+       "over": 1.97,
+       "under": 1.87
       }
      }
     }
@@ -697,32 +631,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.607,
-       "under": 2.201
+       "over": 1.606,
+       "under": 2.205
       },
       "max": {
-       "over": 1.7,
-       "under": 2.34
+       "over": 1.71,
+       "under": 2.36
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.81,
-       "under": 1.99
+       "over": 1.795,
+       "under": 2.025
       },
       "max": {
-       "over": 1.83,
-       "under": 2.01
+       "over": 1.81,
+       "under": 2.05
       }
      },
      "3.0": {
       "avg": {
-       "over": 2.02,
-       "under": 1.74
+       "over": 1.99,
+       "under": 1.76
       },
       "max": {
-       "over": 2.02,
-       "under": 1.74
+       "over": 1.99,
+       "under": 1.76
       }
      }
     }
@@ -739,22 +673,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.719,
-       "under": 2.021
+       "over": 1.572,
+       "under": 2.275
       },
       "max": {
-       "over": 1.8,
-       "under": 2.18
+       "over": 1.63,
+       "under": 2.56
       }
      },
-     "2.75": {
+     "3.0": {
       "avg": {
-       "over": 1.94,
-       "under": 1.86
+       "over": 1.89,
+       "under": 1.893
       },
       "max": {
-       "over": 1.96,
-       "under": 1.88
+       "over": 1.93,
+       "under": 1.92
+      }
+     },
+     "3.5": {
+      "avg": {
+       "over": 2.2,
+       "under": 1.55
+      },
+      "max": {
+       "over": 2.2,
+       "under": 1.55
       }
      }
     }
@@ -771,22 +715,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.761,
-       "under": 1.968
+       "over": 1.738,
+       "under": 2.001
       },
       "max": {
        "over": 1.84,
-       "under": 2.14
+       "under": 2.16
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.985,
-       "under": 1.815
+       "over": 1.965,
+       "under": 1.84
       },
       "max": {
-       "over": 2.0,
-       "under": 1.84
+       "over": 1.98,
+       "under": 1.86
       }
      }
     }
@@ -803,22 +747,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.72,
-       "under": 2.029
+       "over": 1.727,
+       "under": 2.016
       },
       "max": {
-       "over": 1.79,
-       "under": 2.2
+       "over": 1.83,
+       "under": 2.16
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.93,
-       "under": 1.865
+       "over": 1.95,
+       "under": 1.855
       },
       "max": {
-       "over": 1.93,
-       "under": 1.9
+       "over": 1.97,
+       "under": 1.87
       }
      }
     }
@@ -835,34 +779,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.803,
-       "under": 1.932
-      },
-      "max": {
-       "over": 1.92,
-       "under": 2.04
-      }
-     }
-    }
-   },
-   "sportKey": "soccer_england_league2",
-   "leagueCode": "E3"
-  },
-  {
-   "home": "Fleetwood Town",
-   "away": "Crewe Alexandra",
-   "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 14,
-   "markets": {
-    "totals": {
-     "2.5": {
-      "avg": {
-       "over": 1.766,
-       "under": 1.976
+       "over": 1.801,
+       "under": 1.935
       },
       "max": {
        "over": 1.89,
-       "under": 2.06
+       "under": 2.08
       }
      }
     }
@@ -879,21 +801,21 @@
     "totals": {
      "2.25": {
       "avg": {
-       "over": 1.87,
+       "over": 1.88,
        "under": 1.92
       },
       "max": {
-       "over": 1.88,
-       "under": 1.95
+       "over": 1.89,
+       "under": 1.94
       }
      },
      "2.5": {
       "avg": {
-       "over": 2.104,
-       "under": 1.665
+       "over": 2.093,
+       "under": 1.674
       },
       "max": {
-       "over": 2.26,
+       "over": 2.28,
        "under": 1.76
       }
      }
@@ -921,22 +843,22 @@
      },
      "3.0": {
       "avg": {
-       "over": 1.823,
-       "under": 1.953
+       "over": 1.83,
+       "under": 1.95
       },
       "max": {
-       "over": 1.84,
-       "under": 2.0
+       "over": 1.85,
+       "under": 1.98
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.283,
-       "under": 1.585
+       "over": 2.302,
+       "under": 1.575
       },
       "max": {
-       "over": 2.48,
-       "under": 1.64
+       "over": 2.54,
+       "under": 1.63
       }
      }
     }
@@ -953,22 +875,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.662,
-       "under": 2.116
+       "over": 1.655,
+       "under": 2.129
       },
       "max": {
-       "over": 1.74,
+       "over": 1.76,
        "under": 2.28
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.845,
-       "under": 1.945
+       "over": 1.84,
+       "under": 1.96
       },
       "max": {
-       "over": 1.87,
-       "under": 1.96
+       "over": 1.85,
+       "under": 1.98
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 2.11,
+       "under": 1.68
+      },
+      "max": {
+       "over": 2.11,
+       "under": 1.68
       }
      }
     }
@@ -985,8 +917,8 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.694,
-       "under": 2.062
+       "over": 1.692,
+       "under": 2.064
       },
       "max": {
        "over": 1.79,
@@ -995,8 +927,8 @@
      },
      "2.75": {
       "avg": {
-       "over": 1.915,
-       "under": 1.875
+       "over": 1.93,
+       "under": 1.87
       },
       "max": {
        "over": 1.94,
@@ -1017,11 +949,33 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.802,
-       "under": 1.933
+       "over": 1.88,
+       "under": 1.853
       },
       "max": {
-       "over": 1.9,
+       "over": 2.0,
+       "under": 1.97
+      }
+     }
+    }
+   },
+   "sportKey": "soccer_england_league2",
+   "leagueCode": "E3"
+  },
+  {
+   "home": "Fleetwood Town",
+   "away": "Crewe Alexandra",
+   "commenceTime": "2026-12-26T15:30:00Z",
+   "bookmakers": 14,
+   "markets": {
+    "totals": {
+     "2.5": {
+      "avg": {
+       "over": 1.78,
+       "under": 1.964
+      },
+      "max": {
+       "over": 1.92,
        "under": 2.06
       }
      }
@@ -1049,32 +1003,32 @@
      },
      "3.0": {
       "avg": {
-       "over": 1.7,
-       "under": 2.08
+       "over": 1.68,
+       "under": 2.11
       },
       "max": {
-       "over": 1.7,
-       "under": 2.08
+       "over": 1.68,
+       "under": 2.11
       }
      },
      "3.25": {
       "avg": {
-       "over": 1.935,
-       "under": 1.875
+       "over": 1.975,
+       "under": 1.845
       },
       "max": {
-       "over": 1.97,
-       "under": 1.9
+       "over": 2.0,
+       "under": 1.87
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.19,
-       "under": 1.61
+       "over": 2.109,
+       "under": 1.669
       },
       "max": {
-       "over": 2.26,
-       "under": 1.75
+       "over": 2.34,
+       "under": 1.72
       }
      }
     }
@@ -1086,37 +1040,37 @@
    "home": "Huddersfield Town",
    "away": "Blackpool",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 12,
+   "bookmakers": 13,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.555,
-       "under": 2.29
+       "over": 1.52,
+       "under": 2.48
       },
       "max": {
-       "over": 1.58,
-       "under": 2.32
+       "over": 1.52,
+       "under": 2.48
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.923,
-       "under": 1.867
+       "over": 1.83,
+       "under": 1.963
       },
       "max": {
-       "over": 2.02,
-       "under": 1.92
+       "over": 1.87,
+       "under": 2.0
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.284,
-       "under": 1.548
+       "over": 2.271,
+       "under": 1.581
       },
       "max": {
-       "over": 2.38,
-       "under": 1.55
+       "over": 2.48,
+       "under": 1.66
       }
      }
     }
@@ -1133,12 +1087,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.828,
-       "under": 1.912
+       "over": 1.815,
+       "under": 1.926
       },
       "max": {
-       "over": 1.96,
-       "under": 1.99
+       "over": 1.95,
+       "under": 2.0
       }
      }
     }
@@ -1165,21 +1119,21 @@
      },
      "3.25": {
       "avg": {
-       "over": 1.89,
-       "under": 1.91
+       "over": 1.94,
+       "under": 1.875
       },
       "max": {
-       "over": 1.92,
-       "under": 1.93
+       "over": 1.95,
+       "under": 1.9
       }
      },
      "3.5": {
       "avg": {
-       "over": 1.954,
-       "under": 1.752
+       "over": 1.999,
+       "under": 1.721
       },
       "max": {
-       "over": 2.02,
+       "over": 2.09,
        "under": 1.77
       }
      }
@@ -1192,27 +1146,27 @@
    "home": "Burton Albion",
    "away": "Sheffield Wednesday",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 10,
+   "bookmakers": 11,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.7,
-       "under": 2.03
+       "over": 1.732,
+       "under": 2.023
       },
       "max": {
-       "over": 1.71,
-       "under": 2.06
+       "over": 1.86,
+       "under": 2.14
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.975,
-       "under": 1.835
+       "over": 2.005,
+       "under": 1.82
       },
       "max": {
-       "over": 2.01,
-       "under": 1.86
+       "over": 2.03,
+       "under": 1.85
       }
      }
     }
@@ -1227,24 +1181,44 @@
    "bookmakers": 13,
    "markets": {
     "totals": {
-     "2.25": {
+     "1.5": {
       "avg": {
-       "over": 1.885,
-       "under": 1.925
+       "over": 1.41,
+       "under": 2.77
       },
       "max": {
-       "over": 1.92,
-       "under": 1.95
+       "over": 1.41,
+       "under": 2.77
+      }
+     },
+     "2.0": {
+      "avg": {
+       "over": 1.66,
+       "under": 2.14
+      },
+      "max": {
+       "over": 1.66,
+       "under": 2.14
+      }
+     },
+     "2.25": {
+      "avg": {
+       "over": 2.04,
+       "under": 1.795
+      },
+      "max": {
+       "over": 2.06,
+       "under": 1.83
       }
      },
      "2.5": {
       "avg": {
-       "over": 2.073,
-       "under": 1.69
+       "over": 2.281,
+       "under": 1.568
       },
       "max": {
-       "over": 2.3,
-       "under": 1.74
+       "over": 2.5,
+       "under": 1.64
       }
      }
     }
@@ -1261,12 +1235,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.777,
-       "under": 1.975
+       "over": 1.783,
+       "under": 1.972
       },
       "max": {
-       "over": 1.89,
-       "under": 2.08
+       "over": 1.92,
+       "under": 2.06
       }
      }
     }
@@ -1278,37 +1252,37 @@
    "home": "Leicester City",
    "away": "Wimbledon",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 13,
+   "bookmakers": 12,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.41,
-       "under": 2.75
+       "over": 1.39,
+       "under": 2.85
       },
       "max": {
-       "over": 1.41,
-       "under": 2.75
+       "over": 1.39,
+       "under": 2.85
       }
      },
      "3.25": {
       "avg": {
-       "over": 1.845,
-       "under": 1.965
+       "over": 1.82,
+       "under": 1.99
       },
       "max": {
-       "over": 1.86,
+       "over": 1.85,
        "under": 2.0
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.017,
-       "under": 1.731
+       "over": 1.98,
+       "under": 1.739
       },
       "max": {
-       "over": 2.16,
-       "under": 1.83
+       "over": 2.02,
+       "under": 1.8
       }
      }
     }
@@ -1320,27 +1294,37 @@
    "home": "Milton Keynes Dons",
    "away": "Leyton Orient",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 13,
+   "bookmakers": 12,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.616,
-       "under": 2.204
+       "over": 1.649,
+       "under": 2.111
       },
       "max": {
        "over": 1.7,
-       "under": 2.38
+       "under": 2.2
+      }
+     },
+     "2.75": {
+      "avg": {
+       "over": 1.915,
+       "under": 1.9
+      },
+      "max": {
+       "over": 1.94,
+       "under": 1.98
       }
      },
      "3.0": {
       "avg": {
-       "over": 2.02,
-       "under": 1.783
+       "over": 2.06,
+       "under": 1.71
       },
       "max": {
-       "over": 2.04,
-       "under": 1.84
+       "over": 2.06,
+       "under": 1.71
       }
      }
     }
@@ -1352,36 +1336,36 @@
    "home": "Oxford United",
    "away": "Plymouth Argyle",
    "commenceTime": "2026-12-26T15:00:00Z",
-   "bookmakers": 12,
+   "bookmakers": 13,
    "markets": {
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.559,
-       "under": 2.277
+       "over": 1.581,
+       "under": 2.289
       },
       "max": {
-       "over": 1.58,
-       "under": 2.38
+       "over": 1.67,
+       "under": 2.44
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.91,
-       "under": 1.873
+       "over": 1.977,
+       "under": 1.82
       },
       "max": {
-       "over": 1.93,
-       "under": 1.93
+       "over": 2.01,
+       "under": 1.86
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.33,
-       "under": 1.51
+       "over": 2.235,
+       "under": 1.545
       },
       "max": {
-       "over": 2.4,
+       "over": 2.27,
        "under": 1.55
       }
      }
@@ -1399,32 +1383,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.533,
-       "under": 2.32
+       "over": 1.549,
+       "under": 2.311
       },
       "max": {
-       "over": 1.58,
+       "over": 1.6,
        "under": 2.35
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.95,
-       "under": 1.843
+       "over": 1.937,
+       "under": 1.857
       },
       "max": {
-       "over": 2.0,
+       "over": 1.99,
        "under": 1.88
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.33,
-       "under": 1.56
+       "over": 2.29,
+       "under": 1.545
       },
       "max": {
-       "over": 2.33,
-       "under": 1.56
+       "over": 2.38,
+       "under": 1.55
       }
      }
     }
@@ -1441,12 +1425,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.858,
-       "under": 1.883
+       "over": 1.921,
+       "under": 1.827
       },
       "max": {
-       "over": 2.02,
-       "under": 1.95
+       "over": 2.1,
+       "under": 1.89
       }
      }
     }
@@ -1463,18 +1447,18 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.69,
-       "under": 2.071
+       "over": 1.693,
+       "under": 2.081
       },
       "max": {
-       "over": 1.78,
+       "over": 1.8,
        "under": 2.22
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.905,
-       "under": 1.91
+       "over": 1.91,
+       "under": 1.915
       },
       "max": {
        "over": 1.95,
@@ -1495,32 +1479,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.29,
-       "under": 3.45
+       "over": 1.32,
+       "under": 3.25
       },
       "max": {
-       "over": 1.29,
-       "under": 3.45
+       "over": 1.32,
+       "under": 3.25
       }
      },
      "3.5": {
       "avg": {
-       "over": 1.73,
-       "under": 2.013
+       "over": 1.794,
+       "under": 1.966
       },
       "max": {
-       "over": 1.85,
-       "under": 2.12
-      }
-     },
-     "3.75": {
-      "avg": {
-       "over": 2.01,
-       "under": 1.86
-      },
-      "max": {
-       "over": 2.01,
-       "under": 1.86
+       "over": 1.96,
+       "under": 2.06
       }
      }
     }
@@ -1537,22 +1511,12 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.742,
-       "under": 1.992
+       "over": 1.841,
+       "under": 1.901
       },
       "max": {
-       "over": 1.88,
-       "under": 2.1
-      }
-     },
-     "2.75": {
-      "avg": {
-       "over": 2.015,
-       "under": 1.815
-      },
-      "max": {
-       "over": 2.05,
-       "under": 1.85
+       "over": 1.99,
+       "under": 1.99
       }
      }
     }
@@ -1569,32 +1533,42 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.515,
-       "under": 2.345
+       "over": 1.552,
+       "under": 2.315
       },
       "max": {
-       "over": 1.55,
-       "under": 2.42
+       "over": 1.65,
+       "under": 2.52
       }
      },
      "3.0": {
       "avg": {
-       "over": 1.86,
-       "under": 1.95
+       "over": 1.94,
+       "under": 1.885
       },
       "max": {
-       "over": 1.9,
-       "under": 1.99
+       "over": 1.98,
+       "under": 1.9
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 2.1,
+       "under": 1.69
+      },
+      "max": {
+       "over": 2.1,
+       "under": 1.69
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.338,
-       "under": 1.566
+       "over": 2.307,
+       "under": 1.557
       },
       "max": {
-       "over": 2.5,
-       "under": 1.63
+       "over": 2.37,
+       "under": 1.57
       }
      }
     }
@@ -1612,31 +1586,41 @@
      "2.5": {
       "avg": {
        "over": 1.44,
-       "under": 2.68
+       "under": 2.72
       },
       "max": {
        "over": 1.44,
-       "under": 2.68
+       "under": 2.72
+      }
+     },
+     "3.0": {
+      "avg": {
+       "over": 1.7,
+       "under": 2.12
+      },
+      "max": {
+       "over": 1.7,
+       "under": 2.12
       }
      },
      "3.25": {
       "avg": {
-       "over": 2.02,
-       "under": 1.86
+       "over": 2.0,
+       "under": 1.89
       },
       "max": {
-       "over": 2.02,
-       "under": 1.86
+       "over": 2.0,
+       "under": 1.89
       }
      },
      "3.5": {
       "avg": {
-       "over": 2.044,
-       "under": 1.701
+       "over": 2.072,
+       "under": 1.676
       },
       "max": {
-       "over": 2.2,
-       "under": 1.78
+       "over": 2.28,
+       "under": 1.76
       }
      }
     }
@@ -1653,22 +1637,22 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.715,
-       "under": 1.992
+       "over": 1.74,
+       "under": 1.956
       },
       "max": {
-       "over": 1.77,
-       "under": 2.14
+       "over": 1.78,
+       "under": 2.04
       }
      },
      "2.75": {
       "avg": {
-       "over": 1.965,
-       "under": 1.86
+       "over": 2.03,
+       "under": 1.815
       },
       "max": {
-       "over": 2.0,
-       "under": 1.88
+       "over": 2.06,
+       "under": 1.84
       }
      }
     }
