@@ -1,6 +1,20 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at_utc": "2026-12-27T04:01:57.734833Z",
-  "results": []
+  "generated_at_utc": "2026-12-27T04:03:17.625930Z",
+  "results": [
+    {
+      "event_id": "s9-99.782771028",
+      "time": "2026-12-27T00:30:00.000Z",
+      "league": "Indonesia Championship. Women",
+      "home": "Persija Jakarta (Women)",
+      "away": "Dewa United (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
