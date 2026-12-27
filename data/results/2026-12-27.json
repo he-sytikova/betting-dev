@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at_utc": "2026-12-27T10:10:15.789522Z",
-  "results": []
+  "generated_at_utc": "2026-12-27T11:05:27.873617Z",
+  "results": [
+    {
+      "event_id": "s9-99.782842011",
+      "time": "2026-12-27T08:30:00.000Z",
+      "league": "Thailand. 3rd League Cup",
+      "home": "Siam Navy",
+      "away": "Phichit United",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782842013",
+      "time": "2026-12-27T08:30:00.000Z",
+      "league": "Ethiopia. Higher League",
+      "home": "Nib",
+      "away": "Sululta Ketema",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782845293",
+      "time": "2026-12-27T08:45:00.000Z",
+      "league": "Malaysia. Liga A2",
+      "home": "Perak II",
+      "away": "Kuala Perlis Titans",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.782845530",
+      "time": "2026-12-27T09:00:00.000Z",
+      "league": "Australia. A League",
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
