@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-27T11:05:31.096326+00:00",
+ "generatedAt": "2026-12-27T18:03:28.360792+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.782558956",
@@ -59,6 +59,13 @@
    "away": "Canberra United (Women)"
   },
   {
+   "eventId": "s9-99.782683630",
+   "time": "2026-12-28T06:00:00+00:00",
+   "league": "Vietnam Championship U19",
+   "home": "Ha Noi U19",
+   "away": "Van Xuan Dan Phuong U19"
+  },
+  {
    "eventId": "s9-99.782657521",
    "time": "2026-12-28T06:30:00+00:00",
    "league": "Vietnam Championship U19",
@@ -66,11 +73,32 @@
    "away": "Dak Lak U19"
   },
   {
+   "eventId": "s9-99.782887993",
+   "time": "2026-12-28T07:00:00+00:00",
+   "league": "East Timor. Division 1",
+   "home": "AD Santo Antonio",
+   "away": "Coracao"
+  },
+  {
    "eventId": "s9-99.779264607",
    "time": "2026-12-28T08:00:00+00:00",
    "league": "Australia. A League",
    "home": "Sydney",
    "away": "Macarthur Sydney"
+  },
+  {
+   "eventId": "s9-99.782937125",
+   "time": "2026-12-28T08:00:00+00:00",
+   "league": "Vietnam Championship U19",
+   "home": "PVF-CAND U19",
+   "away": "Viettel U19"
+  },
+  {
+   "eventId": "s9-99.782937128",
+   "time": "2026-12-28T08:00:00+00:00",
+   "league": "Vietnam Championship U19",
+   "home": "TT TT Ninh Binh II U19",
+   "away": "Hong Linh Ha Tinh U19"
   },
   {
    "eventId": "s9-99.782645838",
@@ -178,11 +206,53 @@
    "away": "Halaba Ketema"
   },
   {
+   "eventId": "s9-99.782897250",
+   "time": "2026-12-28T12:30:00+00:00",
+   "league": "Saudi Arabia. Division 1",
+   "home": "Al Jandal",
+   "away": "Al-Ula"
+  },
+  {
+   "eventId": "s9-99.782897247",
+   "time": "2026-12-28T12:30:00+00:00",
+   "league": "Saudi Arabia. Division 1",
+   "home": "Al-Ta'ee",
+   "away": "Al Jeel Club"
+  },
+  {
    "eventId": "s9-99.782848426",
    "time": "2026-12-28T12:45:00+00:00",
    "league": "Hong Kong. Premier League U22",
    "home": "North District U22",
    "away": "Tai Po U22"
+  },
+  {
+   "eventId": "s9-99.782902572",
+   "time": "2026-12-28T12:50:00+00:00",
+   "league": "UAE Cup U21",
+   "home": "Al Jazira U21",
+   "away": "Al Dhaid U21"
+  },
+  {
+   "eventId": "s9-99.782920751",
+   "time": "2026-12-28T12:50:00+00:00",
+   "league": "UAE Cup U21",
+   "home": "Al Wasl U21",
+   "away": "Baniyas U21"
+  },
+  {
+   "eventId": "s9-99.782903154",
+   "time": "2026-12-28T12:50:00+00:00",
+   "league": "UAE Cup U21",
+   "home": "Emirates Cultural U21",
+   "away": "Al Fujairah U21"
+  },
+  {
+   "eventId": "s9-99.782903157",
+   "time": "2026-12-28T12:50:00+00:00",
+   "league": "UAE Cup U21",
+   "home": "Shabab Al-Ahli Dubai U21",
+   "away": "Al Oruba Fujairah U21"
   },
   {
    "eventId": "s9-99.781762897",
@@ -192,7 +262,7 @@
    "away": "Maldon & Tiptree"
   },
   {
-   "eventId": "s9-99.782857100",
+   "eventId": "s9-99.782923168",
    "time": "2026-12-28T13:00:00+00:00",
    "league": "England. Isthmian League. 1st Division. North",
    "home": "Felixstowe & Walton United",
@@ -227,6 +297,13 @@
    "away": "Vipers"
   },
   {
+   "eventId": "s9-99.782914500",
+   "time": "2026-12-28T13:30:00+00:00",
+   "league": "India Championship. Women",
+   "home": "East Bengal (Women)",
+   "away": "Kickstart (Women)"
+  },
+  {
    "eventId": "s9-99.782826123",
    "time": "2026-12-28T13:30:00+00:00",
    "league": "Libya. Premier League",
@@ -241,11 +318,25 @@
    "away": "FAR Rabat (Women)"
   },
   {
-   "eventId": "s9-99.782865546",
+   "eventId": "s9-99.782874218",
    "time": "2026-12-28T14:00:00+00:00",
    "league": "Nigeria. Premier League",
    "home": "Doma United",
    "away": "Shooting Stars"
+  },
+  {
+   "eventId": "s9-99.782914496",
+   "time": "2026-12-28T14:30:00+00:00",
+   "league": "Jordan Championship. Women",
+   "home": "Al Naser (Women)",
+   "away": "Al Orthodoxi (Women)"
+  },
+  {
+   "eventId": "s9-99.782929046",
+   "time": "2026-12-28T14:50:00+00:00",
+   "league": "Saudi Arabia. Division 1",
+   "home": "Al-Anwar Club",
+   "away": "Al-Raed"
   },
   {
    "eventId": "s9-99.782001004",
@@ -591,11 +682,39 @@
    "away": "Al-Ahly Tripoli"
   },
   {
-   "eventId": "s9-99.782865552",
+   "eventId": "s9-99.782910720",
+   "time": "2026-12-28T15:00:00+00:00",
+   "league": "Niger Cup",
+   "home": "AS ZAM",
+   "away": "AS Police Niamey"
+  },
+  {
+   "eventId": "s9-99.782914982",
+   "time": "2026-12-28T15:00:00+00:00",
+   "league": "Nigeria. Premier League",
+   "home": "Enyimba",
+   "away": "Kwara United"
+  },
+  {
+   "eventId": "s9-99.782913933",
+   "time": "2026-12-28T15:00:00+00:00",
+   "league": "Nigeria. Premier League",
+   "home": "Inter Lagos",
+   "away": "Niger Tornadoes"
+  },
+  {
+   "eventId": "s9-99.782874215",
    "time": "2026-12-28T15:00:00+00:00",
    "league": "Nigeria. Premier League",
    "home": "Kun Khalifat",
    "away": "Ikorodu City"
+  },
+  {
+   "eventId": "s9-99.782914979",
+   "time": "2026-12-28T15:00:00+00:00",
+   "league": "Nigeria. Premier League",
+   "home": "Nasarawa United",
+   "away": "Abia Warriors"
   },
   {
    "eventId": "s9-99.782865549",
@@ -603,6 +722,13 @@
    "league": "Nigeria. Premier League",
    "home": "Plateau United",
    "away": "Rangers International"
+  },
+  {
+   "eventId": "s9-99.782917501",
+   "time": "2026-12-28T15:00:00+00:00",
+   "league": "Nigeria. Premier League",
+   "home": "Ranchers Bees",
+   "away": "Sporting Lagos"
   },
   {
    "eventId": "s9-99.782820206",
@@ -634,21 +760,14 @@
   },
   {
    "eventId": "s9-99.782820182",
-   "time": "2026-12-28T16:30:00+00:00",
+   "time": "2026-12-28T16:00:00+00:00",
    "league": "Gambian Championship. 1st Division",
    "home": "Bombada",
    "away": "Banjul Hawks"
   },
   {
-   "eventId": "s9-99.782556501",
-   "time": "2026-12-28T16:30:00+00:00",
-   "league": "Gambian Championship. 1st Division",
-   "home": "Gambia Ports Authority",
-   "away": "TMT"
-  },
-  {
    "eventId": "s9-99.782836027",
-   "time": "2026-12-28T16:30:00+00:00",
+   "time": "2026-12-28T16:00:00+00:00",
    "league": "Gambian Championship. 1st Division",
    "home": "Hart Academy",
    "away": "Gambian Dutch Lions"
