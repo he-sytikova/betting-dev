@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T06:30:13.722905Z",
-  "results": []
+  "generated_at_utc": "2026-12-28T12:58:43.863796Z",
+  "results": [
+    {
+      "event_id": "s9-99.783063480",
+      "time": "2026-12-28T06:00:00.000Z",
+      "league": "Vietnam Championship U19",
+      "home": "Ha Noi U19",
+      "away": "Van Xuan Dan Phuong U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 8,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783063481",
+      "time": "2026-12-28T06:00:00.000Z",
+      "league": "Australia. A League. Women",
+      "home": "Western Sydney Wanderers (Women)",
+      "away": "Canberra United (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783063960",
+      "time": "2026-12-28T06:00:00.000Z",
+      "league": "China. Shigatse Sports Lottery Cup",
+      "home": "Shengxiong Group",
+      "away": "Sangzhuzi District",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783063633",
+      "time": "2026-12-28T06:00:01.000Z",
+      "league": "China. Shigatse Sports Lottery Cup",
+      "home": "Angren County",
+      "away": "Lhatse County",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
