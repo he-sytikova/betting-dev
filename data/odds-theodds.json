@@ -1,38 +1,38 @@
 {
  "date": "2026-12-28",
- "fetchedAt": "2026-12-28T09:08:20.322029+00:00",
+ "fetchedAt": "2026-12-28T18:52:19.428588+00:00",
  "bookmaker": "The Odds API (регион eu, консенсус европейских букмекеров)",
  "note": "Текущие котировки нескольких букмекеров, агрегаты avg/max по линии; рынка двойного шанса у провайдера нет. Участвует в отборе плеч (лучшая текущая цена из Euro365 и The Odds API Max); не для обучения моделей.",
  "credits": {
-  "used": 338,
-  "remaining": 162
+  "used": 339,
+  "remaining": 161
  },
  "matches": [
   {
    "home": "CS Maritimo",
    "away": "Braga",
-   "commenceTime": "2026-12-28T18:00:00Z",
-   "bookmakers": 13,
+   "commenceTime": "2026-12-28T17:58:00Z",
+   "bookmakers": 10,
    "markets": {
     "totals": {
-     "2.5": {
+     "1.5": {
       "avg": {
-       "over": 1.788,
-       "under": 1.954
+       "over": 1.887,
+       "under": 1.796
       },
       "max": {
-       "over": 1.87,
-       "under": 2.1
+       "over": 2.06,
+       "under": 1.92
       }
      },
-     "2.75": {
+     "1.75": {
       "avg": {
        "over": 2.04,
-       "under": 1.85
+       "under": 1.83
       },
       "max": {
        "over": 2.04,
-       "under": 1.85
+       "under": 1.83
       }
      }
     }
@@ -47,24 +47,34 @@
    "bookmakers": 13,
    "markets": {
     "totals": {
-     "2.25": {
+     "2.0": {
       "avg": {
-       "over": 1.88,
-       "under": 2.01
+       "over": 1.61,
+       "under": 2.11
       },
       "max": {
-       "over": 1.88,
-       "under": 2.01
+       "over": 1.61,
+       "under": 2.11
+      }
+     },
+     "2.25": {
+      "avg": {
+       "over": 1.87,
+       "under": 2.03
+      },
+      "max": {
+       "over": 1.87,
+       "under": 2.03
       }
      },
      "2.5": {
       "avg": {
-       "over": 2.052,
-       "under": 1.711
+       "over": 2.159,
+       "under": 1.628
       },
       "max": {
-       "over": 2.2,
-       "under": 1.81
+       "over": 2.32,
+       "under": 1.78
       }
      }
     }
@@ -81,22 +91,32 @@
     "totals": {
      "2.5": {
       "avg": {
-       "over": 1.32,
-       "under": 3.25
+       "over": 1.37,
+       "under": 2.95
       },
       "max": {
-       "over": 1.32,
-       "under": 3.25
+       "over": 1.37,
+       "under": 2.95
+      }
+     },
+     "3.25": {
+      "avg": {
+       "over": 1.85,
+       "under": 2.03
+      },
+      "max": {
+       "over": 1.85,
+       "under": 2.03
       }
      },
      "3.5": {
       "avg": {
-       "over": 1.81,
-       "under": 1.935
+       "over": 1.941,
+       "under": 1.803
       },
       "max": {
-       "over": 1.96,
-       "under": 2.02
+       "over": 2.14,
+       "under": 1.86
       }
      }
     }
