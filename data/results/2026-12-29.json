@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T19:58:02.040458Z",
+  "generated_at_utc": "2026-12-29T21:12:59.069678Z",
   "results": [
     {
       "event_id": "s9-99.783421543",
@@ -17,6 +17,19 @@
       "evidence": "scores_endpoint"
     },
     {
+      "event_id": "s9-99.783422181",
+      "time": "2026-12-29T18:00:00.000Z",
+      "league": "Egypt. Premier League",
+      "home": "Al-Masry",
+      "away": "Modern Sport",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
       "event_id": "s9-99.783422182",
       "time": "2026-12-29T18:00:00.000Z",
       "league": "Portugal. Segunda Liga",
@@ -26,6 +39,84 @@
       "status": "finished",
       "home_goals": 1,
       "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783422183",
+      "time": "2026-12-29T18:00:00.000Z",
+      "league": "Israel. Premier League",
+      "home": "Beitar Jerusalem",
+      "away": "Bnei Sakhnin",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783422184",
+      "time": "2026-12-29T18:00:00.000Z",
+      "league": "Israel. Division 2 U19",
+      "home": "Sektzia Nes Tziona U19",
+      "away": "AS Nordia Jerusalem U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783422185",
+      "time": "2026-12-29T18:00:00.000Z",
+      "league": "Egypt. Premier League",
+      "home": "ZED",
+      "away": "Smouha",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783433654",
+      "time": "2026-12-29T18:45:00.000Z",
+      "league": "Portugal. Primeira Liga",
+      "home": "Casa Pia",
+      "away": "Famalicao",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783435717",
+      "time": "2026-12-29T19:00:00.000Z",
+      "league": "Algeria. Ligue 1",
+      "home": "MC Alger",
+      "away": "JS Saoura",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783435719",
+      "time": "2026-12-29T19:00:00.000Z",
+      "league": "England. National League",
+      "home": "Forest Green Rovers",
+      "away": "Solihull Moors",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 6,
+      "away_goals": 0,
       "total_corners": null,
       "evidence": "scores_endpoint"
     }
