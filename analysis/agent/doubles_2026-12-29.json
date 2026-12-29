@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T06:28:43.426Z",
+  "generated_at_utc": "2026-12-29T08:13:47.719Z",
   "data_status": "ok",
   "candidate_prices": [
     {
@@ -100,21 +100,6 @@
       "league": "England - Championship",
       "home": "Wrexham",
       "away": "Blackburn",
-      "model": "Голы",
-      "label": "ТМ 4.5",
-      "p_model": 0.8972016412934009,
-      "odds": 1.08,
-      "market_key": "TOTAL_GOALS:4.5",
-      "bookmaker": "Tennisi",
-      "match_id": "2559807"
-    },
-    {
-      "time": "2026-12-29T18:00:00.000Z",
-      "model_key": "model|E1|wrexham|blackburn",
-      "event_id": 214261,
-      "league": "England - Championship",
-      "home": "Wrexham",
-      "away": "Blackburn",
       "model": "ЖК",
       "label": "ТМ 5.5",
       "p_model": 0.8567631841579854,
@@ -178,7 +163,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8086357840337036,
-      "odds": 1.23,
+      "odds": 1.22,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111882"
@@ -208,7 +193,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8086357840337036,
-      "odds": 1.19,
+      "odds": 1.21,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17463701"
@@ -223,7 +208,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.7770573316648592,
-      "odds": 1.16,
+      "odds": 1.17,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71111882"
@@ -238,7 +223,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.7770573316648592,
-      "odds": 1.18,
+      "odds": 1.17,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17463701"
@@ -283,7 +268,7 @@
       "model": "Голы",
       "label": "ТМ 3.5",
       "p_model": 0.7673023316525492,
-      "odds": 1.26,
+      "odds": 1.25,
       "market_key": "TOTAL_GOALS:3.5",
       "bookmaker": "Tennisi",
       "match_id": "2559807"
@@ -328,7 +313,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.7661876184515879,
-      "odds": 1.2,
+      "odds": 1.19,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17463701"
@@ -358,7 +343,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7528790050258216,
-      "odds": 1.25,
+      "odds": 1.23,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Fonbet",
       "match_id": "71111882"
@@ -388,7 +373,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7528790050258216,
-      "odds": 1.23,
+      "odds": 1.22,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17463701"
@@ -490,6 +475,21 @@
       "league": "Portugal - Primeira Liga",
       "home": "Casa Pia",
       "away": "Famalicao",
+      "model": "ЖК",
+      "label": "ТБ 2.5",
+      "p_model": 0.8441442732903819,
+      "odds": 1.15,
+      "market_key": "TOTAL_CARDS:2.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2555592"
+    },
+    {
+      "time": "2026-12-29T18:45:00.000Z",
+      "model_key": "model|P1|casa pia|famalicao",
+      "event_id": 215610,
+      "league": "Portugal - Primeira Liga",
+      "home": "Casa Pia",
+      "away": "Famalicao",
       "model": "Угловые",
       "label": "ТМ 12.5",
       "p_model": 0.8367952020127412,
@@ -557,6 +557,21 @@
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17454935"
+    },
+    {
+      "time": "2026-12-29T18:45:00.000Z",
+      "model_key": "model|P1|casa pia|famalicao",
+      "event_id": 215610,
+      "league": "Portugal - Primeira Liga",
+      "home": "Casa Pia",
+      "away": "Famalicao",
+      "model": "ЖК",
+      "label": "ТМ 6.5",
+      "p_model": 0.8093526366758175,
+      "odds": 1.11,
+      "market_key": "TOTAL_CARDS:6.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2555592"
     },
     {
       "time": "2026-12-29T18:45:00.000Z",
@@ -673,7 +688,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.7604131735633022,
-      "odds": 1.3,
+      "odds": 1.32,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71016806"
@@ -718,7 +733,7 @@
       "model": "ЖК",
       "label": "ТМ 6.5",
       "p_model": 0.926121412636156,
-      "odds": 1.05,
+      "odds": 1.04,
       "market_key": "TOTAL_CARDS:6.5",
       "bookmaker": "Tennisi",
       "match_id": "2554862"
@@ -733,7 +748,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.9013508668232132,
-      "odds": 1.037,
+      "odds": 1.031,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30012861"
@@ -778,7 +793,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8847333519968718,
-      "odds": 1.09,
+      "odds": 1.1,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17431643"
@@ -808,7 +823,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8844751410419228,
-      "odds": 1.14,
+      "odds": 1.15,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17431643"
@@ -823,7 +838,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8844751410419228,
-      "odds": 1.14,
+      "odds": 1.16,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2554865"
@@ -838,7 +853,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8733856875688235,
-      "odds": 1.044,
+      "odds": 1.042,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30012861"
@@ -853,7 +868,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8733856875688235,
-      "odds": 1.08,
+      "odds": 1.09,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2554862"
@@ -898,7 +913,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8397843061883107,
-      "odds": 1.2,
+      "odds": 1.22,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "70997802"
@@ -928,7 +943,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8397843061883107,
-      "odds": 1.17,
+      "odds": 1.18,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17431643"
@@ -958,7 +973,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8005211793907674,
-      "odds": 1.23,
+      "odds": 1.24,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30012861"
@@ -1153,7 +1168,7 @@
       "model": "ЖК",
       "label": "ТМ 5.5",
       "p_model": 0.7505234559095288,
-      "odds": 1.36,
+      "odds": 1.37,
       "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2554865"
@@ -1198,7 +1213,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.9337893869310367,
-      "odds": 1.04,
+      "odds": 1.05,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464269"
@@ -1228,7 +1243,7 @@
       "model": "ЖК",
       "label": "ТМ 6.5",
       "p_model": 0.9285542424037959,
-      "odds": 1.18,
+      "odds": 1.14,
       "market_key": "TOTAL_CARDS:6.5",
       "bookmaker": "Tennisi",
       "match_id": "2559808"
@@ -1243,7 +1258,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.927771047608307,
-      "odds": 1.042,
+      "odds": 1.044,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921689"
@@ -1318,7 +1333,7 @@
       "model": "ЖК",
       "label": "ТМ 6.5",
       "p_model": 0.9262927057561889,
-      "odds": 1.11,
+      "odds": 1.09,
       "market_key": "TOTAL_CARDS:6.5",
       "bookmaker": "Tennisi",
       "match_id": "2559798"
@@ -1333,7 +1348,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.9247255024480671,
-      "odds": 1.027,
+      "odds": 1.031,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942798"
@@ -1408,7 +1423,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.9184495673759734,
-      "odds": 1.027,
+      "odds": 1.025,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942682"
@@ -1693,7 +1708,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8904680323768878,
-      "odds": 1.1,
+      "odds": 1.09,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111752"
@@ -1708,7 +1723,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8904680323768878,
-      "odds": 1.102,
+      "odds": 1.113,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921670"
@@ -2023,7 +2038,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8830521113722718,
-      "odds": 1.05,
+      "odds": 1.04,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464197"
@@ -2057,6 +2072,21 @@
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17464183"
+    },
+    {
+      "time": "2026-12-29T19:45:00.000Z",
+      "model_key": "model|E1|bristol city|stoke",
+      "event_id": 214251,
+      "league": "England - Championship",
+      "home": "Bristol City",
+      "away": "Stoke",
+      "model": "Голы",
+      "label": "ТМ 4.5",
+      "p_model": 0.8828746433727223,
+      "odds": 1.07,
+      "market_key": "TOTAL_GOALS:4.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2559806"
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
@@ -2203,7 +2233,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.876646609836994,
-      "odds": 1.09,
+      "odds": 1.07,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464181"
@@ -2323,7 +2353,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8738428943468906,
-      "odds": 1.21,
+      "odds": 1.22,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17464181"
@@ -2338,7 +2368,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8738428943468906,
-      "odds": 1.22,
+      "odds": 1.23,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559817"
@@ -2368,7 +2398,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8727125377957934,
-      "odds": 1.05,
+      "odds": 1.054,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942806"
@@ -2383,7 +2413,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8725098267366211,
-      "odds": 1.074,
+      "odds": 1.069,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942806"
@@ -2398,7 +2428,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8712627948191374,
-      "odds": 1.06,
+      "odds": 1.07,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111926"
@@ -2503,7 +2533,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.8711543574392838,
-      "odds": 1.066,
+      "odds": 1.079,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30922089"
@@ -2518,7 +2548,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.8711543574392838,
-      "odds": 1.08,
+      "odds": 1.1,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464241"
@@ -2563,10 +2593,25 @@
       "model": "ЖК",
       "label": "ТМ 6.5",
       "p_model": 0.86856307767795,
-      "odds": 1.14,
+      "odds": 1.12,
       "market_key": "TOTAL_CARDS:6.5",
       "bookmaker": "Tennisi",
       "match_id": "2559802"
+    },
+    {
+      "time": "2026-12-29T19:45:00.000Z",
+      "model_key": "model|E1|west brom|preston",
+      "event_id": 214260,
+      "league": "England - Championship",
+      "home": "West Brom",
+      "away": "Preston",
+      "model": "Угловые",
+      "label": "ТБ 7.5",
+      "p_model": 0.8663755281872482,
+      "odds": 1.14,
+      "market_key": "TOTAL_CORNERS:7.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2559801"
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
@@ -2705,21 +2750,6 @@
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
-      "model_key": "model|E2|barnsley|burton",
-      "event_id": 224299,
-      "league": "England - League One",
-      "home": "Barnsley",
-      "away": "Burton",
-      "model": "Голы",
-      "label": "ТМ 4.5",
-      "p_model": 0.8638722603592441,
-      "odds": 1.21,
-      "market_key": "TOTAL_GOALS:4.5",
-      "bookmaker": "Tennisi",
-      "match_id": "2559830"
-    },
-    {
-      "time": "2026-12-29T19:45:00.000Z",
       "model_key": "model|E2|wycombe|stevenage",
       "event_id": 224308,
       "league": "England - League One",
@@ -2758,7 +2788,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8638630630584286,
-      "odds": 1.09,
+      "odds": 1.1,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559814"
@@ -2803,6 +2833,21 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.8627170224242717,
+      "odds": 1.03,
+      "market_key": "IT_HOME_GOALS:0.5",
+      "bookmaker": "Fonbet",
+      "match_id": "71111869"
+    },
+    {
+      "time": "2026-12-29T19:45:00.000Z",
+      "model_key": "model|E1|middlesbrough|bolton",
+      "event_id": 214254,
+      "league": "England - Championship",
+      "home": "Middlesbrough",
+      "away": "Bolton",
+      "model": "Голы",
+      "label": "ИТБ1 0.5",
+      "p_model": 0.8627170224242717,
       "odds": 1.05,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Winline",
@@ -2818,7 +2863,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8625886134327231,
-      "odds": 1.12,
+      "odds": 1.11,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112258"
@@ -2863,7 +2908,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.862532141404513,
-      "odds": 1.09,
+      "odds": 1.1,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71112158"
@@ -2893,7 +2938,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.8610914504858532,
-      "odds": 1.07,
+      "odds": 1.06,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71111856"
@@ -2908,7 +2953,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.8610914504858532,
-      "odds": 1.07,
+      "odds": 1.09,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17464269"
@@ -3058,7 +3103,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.85797132043995,
-      "odds": 1.09,
+      "odds": 1.08,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17464288"
@@ -3253,7 +3298,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8495611223343218,
-      "odds": 1.155,
+      "odds": 1.177,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942822"
@@ -3268,7 +3313,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8495611223343218,
-      "odds": 1.18,
+      "odds": 1.2,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17478074"
@@ -3283,7 +3328,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8495611223343218,
-      "odds": 1.19,
+      "odds": 1.21,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559826"
@@ -3388,7 +3433,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8472546658831951,
-      "odds": 1.15,
+      "odds": 1.154,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942682"
@@ -3418,7 +3463,7 @@
       "model": "ЖК",
       "label": "ТМ 5.5",
       "p_model": 0.8471740762434528,
-      "odds": 1.45,
+      "odds": 1.39,
       "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2559808"
@@ -3478,7 +3523,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8449851852337881,
-      "odds": 1.147,
+      "odds": 1.136,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921689"
@@ -3508,7 +3553,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8449851852337881,
-      "odds": 1.17,
+      "odds": 1.16,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559802"
@@ -3523,7 +3568,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.844661358496592,
-      "odds": 1.07,
+      "odds": 1.06,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71111833"
@@ -3553,7 +3598,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8436120928097335,
-      "odds": 1.19,
+      "odds": 1.2,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111895"
@@ -3583,7 +3628,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8436120928097335,
-      "odds": 1.15,
+      "odds": 1.16,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464197"
@@ -3635,6 +3680,21 @@
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
+      "model_key": "model|E1|millwall|portsmouth",
+      "event_id": 214255,
+      "league": "England - Championship",
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "model": "ЖК",
+      "label": "ТМ 5.5",
+      "p_model": 0.8433959292070043,
+      "odds": 1.28,
+      "market_key": "TOTAL_CARDS:5.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2559798"
+    },
+    {
+      "time": "2026-12-29T19:45:00.000Z",
       "model_key": "model|E1|swansea|qpr",
       "event_id": 214258,
       "league": "England - Championship",
@@ -3673,7 +3733,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8414721795960789,
-      "odds": 1.15,
+      "odds": 1.14,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112289"
@@ -3703,7 +3763,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8393970984768035,
-      "odds": 1.18,
+      "odds": 1.2,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112395"
@@ -3718,7 +3778,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8393970984768035,
-      "odds": 1.193,
+      "odds": 1.21,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942822"
@@ -3733,7 +3793,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8393970984768035,
-      "odds": 1.15,
+      "odds": 1.17,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17478074"
@@ -3748,7 +3808,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8390368214830236,
-      "odds": 1.097,
+      "odds": 1.093,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942798"
@@ -3763,7 +3823,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8390368214830236,
-      "odds": 1.14,
+      "odds": 1.15,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17478064"
@@ -3778,7 +3838,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8390368214830236,
-      "odds": 1.13,
+      "odds": 1.15,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559833"
@@ -3793,7 +3853,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8385626385724284,
-      "odds": 1.128,
+      "odds": 1.148,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921670"
@@ -3808,7 +3868,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8385626385724284,
-      "odds": 1.15,
+      "odds": 1.17,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559805"
@@ -3860,6 +3920,21 @@
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
+      "model_key": "model|E1|burnley|lincoln",
+      "event_id": 214252,
+      "league": "England - Championship",
+      "home": "Burnley",
+      "away": "Lincoln",
+      "model": "Голы",
+      "label": "ТМ 4.5",
+      "p_model": 0.8382664544707707,
+      "odds": 1.11,
+      "market_key": "TOTAL_GOALS:4.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2559808"
+    },
+    {
+      "time": "2026-12-29T19:45:00.000Z",
       "model_key": "model|E3|rochdale|salford",
       "event_id": 224807,
       "league": "England - League Two",
@@ -3868,7 +3943,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.8372478810638024,
-      "odds": 1.11,
+      "odds": 1.12,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71116734"
@@ -3913,7 +3988,7 @@
       "model": "ЖК",
       "label": "ТМ 5.5",
       "p_model": 0.8371474315350719,
-      "odds": 1.27,
+      "odds": 1.25,
       "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2559803"
@@ -3958,7 +4033,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.83632610557192,
-      "odds": 1.13,
+      "odds": 1.15,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464269"
@@ -3973,7 +4048,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.83632610557192,
-      "odds": 1.13,
+      "odds": 1.12,
       "market_key": "DC",
       "bookmaker": "Tennisi",
       "match_id": "2559804"
@@ -4063,7 +4138,7 @@
       "model": "ЖК",
       "label": "ТМ 5.5",
       "p_model": 0.833342704773264,
-      "odds": 1.16,
+      "odds": 1.15,
       "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2559801"
@@ -4078,7 +4153,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8332682244572474,
-      "odds": 1.12,
+      "odds": 1.11,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111942"
@@ -4183,7 +4258,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8326501409221346,
-      "odds": 1.22,
+      "odds": 1.197,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942806"
@@ -4258,7 +4333,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8305637767601666,
-      "odds": 1.28,
+      "odds": 1.31,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464181"
@@ -4273,7 +4348,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8304908235974842,
-      "odds": 1.17,
+      "odds": 1.2,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112395"
@@ -4288,7 +4363,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8304908235974842,
-      "odds": 1.186,
+      "odds": 1.21,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942822"
@@ -4303,7 +4378,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8304908235974842,
-      "odds": 1.15,
+      "odds": 1.17,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17478074"
@@ -4348,7 +4423,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.8283565258368292,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464184"
@@ -4423,7 +4498,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8256390365294154,
-      "odds": 1.2,
+      "odds": 1.19,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112289"
@@ -4573,7 +4648,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.8218515483183637,
-      "odds": 1.07,
+      "odds": 1.1,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464245"
@@ -4783,7 +4858,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8185550424836903,
-      "odds": 1.26,
+      "odds": 1.25,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2559699"
@@ -4828,7 +4903,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.8156520487535922,
-      "odds": 1.15,
+      "odds": 1.16,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "71111833"
@@ -4843,7 +4918,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.8156520487535922,
-      "odds": 1.145,
+      "odds": 1.158,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30921689"
@@ -4858,7 +4933,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.8156520487535922,
-      "odds": 1.15,
+      "odds": 1.17,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464162"
@@ -4888,7 +4963,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8151266318649381,
-      "odds": 1.104,
+      "odds": 1.122,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30922089"
@@ -4910,6 +4985,21 @@
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
+      "model_key": "model|E1|west brom|preston",
+      "event_id": 214260,
+      "league": "England - Championship",
+      "home": "West Brom",
+      "away": "Preston",
+      "model": "Голы",
+      "label": "ТМ 4.5",
+      "p_model": 0.8151266318649381,
+      "odds": 1.14,
+      "market_key": "TOTAL_GOALS:4.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2559801"
+    },
+    {
+      "time": "2026-12-29T19:45:00.000Z",
       "model_key": "model|E3|grimsby|oldham",
       "event_id": 224803,
       "league": "England - League Two",
@@ -4918,7 +5008,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.814333253908631,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "71112533"
@@ -4933,7 +5023,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.814333253908631,
-      "odds": 1.159,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30942798"
@@ -4948,25 +5038,10 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.814333253908631,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17478064"
-    },
-    {
-      "time": "2026-12-29T19:45:00.000Z",
-      "model_key": "model|E3|grimsby|oldham",
-      "event_id": 224803,
-      "league": "England - League Two",
-      "home": "Grimsby",
-      "away": "Oldham",
-      "model": "Голы",
-      "label": "1X",
-      "p_model": 0.814333253908631,
-      "odds": 1.17,
-      "market_key": "DC",
-      "bookmaker": "Tennisi",
-      "match_id": "2559833"
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
@@ -5113,7 +5188,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8054971976024865,
-      "odds": 1.21,
+      "odds": 1.185,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30922089"
@@ -5308,7 +5383,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8029151556772911,
-      "odds": 1.11,
+      "odds": 1.12,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2559699"
@@ -5368,7 +5443,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.802538095823754,
-      "odds": 1.22,
+      "odds": 1.2,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71111926"
@@ -5443,7 +5518,7 @@
       "model": "Угловые",
       "label": "ТБ 7.5",
       "p_model": 0.8016333856977945,
-      "odds": 1.18,
+      "odds": 1.19,
       "market_key": "TOTAL_CORNERS:7.5",
       "bookmaker": "Tennisi",
       "match_id": "2559802"
@@ -5488,7 +5563,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.8006583696691101,
-      "odds": 1.17,
+      "odds": 1.19,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464241"
@@ -5563,7 +5638,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.7954275055762112,
-      "odds": 1.119,
+      "odds": 1.103,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30942682"
@@ -5578,7 +5653,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7942733645072908,
-      "odds": 1.18,
+      "odds": 1.19,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Fonbet",
       "match_id": "71111908"
@@ -5593,7 +5668,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7942733645072908,
-      "odds": 1.16,
+      "odds": 1.188,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30922089"
@@ -5608,7 +5683,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.7942733645072908,
-      "odds": 1.16,
+      "odds": 1.17,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17464241"
@@ -5803,7 +5878,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.7916074030620734,
-      "odds": 1.15,
+      "odds": 1.14,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464288"
@@ -5818,7 +5893,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.7915274674597716,
-      "odds": 1.2,
+      "odds": 1.22,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71111955"
@@ -5848,7 +5923,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.7915274674597716,
-      "odds": 1.22,
+      "odds": 1.23,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17464288"
@@ -5893,7 +5968,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.7900056646994829,
-      "odds": 1.18,
+      "odds": 1.17,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71112479"
@@ -6058,7 +6133,7 @@
       "model": "ЖК",
       "label": "ТБ 2.5",
       "p_model": 0.7884846057819432,
-      "odds": 1.1,
+      "odds": 1.12,
       "market_key": "TOTAL_CARDS:2.5",
       "bookmaker": "Tennisi",
       "match_id": "2559802"
@@ -6133,7 +6208,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7846390175616754,
-      "odds": 1.28,
+      "odds": 1.27,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2559808"
@@ -6148,7 +6223,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.784218762239406,
-      "odds": 1.179,
+      "odds": 1.16,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921670"
@@ -6163,7 +6238,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.784218762239406,
-      "odds": 1.2,
+      "odds": 1.19,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2559805"
@@ -6178,7 +6253,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7833668972948193,
-      "odds": 1.177,
+      "odds": 1.182,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942798"
@@ -6193,7 +6268,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7833668972948193,
-      "odds": 1.22,
+      "odds": 1.21,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17478064"
@@ -6208,7 +6283,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7833668972948193,
-      "odds": 1.22,
+      "odds": 1.2,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2559833"
@@ -6358,7 +6433,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7780762372056421,
-      "odds": 1.18,
+      "odds": 1.21,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464269"
@@ -6373,7 +6448,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7780762372056421,
-      "odds": 1.19,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Tennisi",
       "match_id": "2559804"
@@ -6388,7 +6463,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7778074543466647,
-      "odds": 1.19,
+      "odds": 1.18,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "71112158"
@@ -6418,7 +6493,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7778074543466647,
-      "odds": 1.21,
+      "odds": 1.23,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464184"
@@ -6448,7 +6523,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.7776033204255268,
-      "odds": 1.18,
+      "odds": 1.19,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111926"
@@ -6493,7 +6568,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.777154849128376,
-      "odds": 1.158,
+      "odds": 1.168,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921689"
@@ -6523,7 +6598,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.777154849128376,
-      "odds": 1.18,
+      "odds": 1.19,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2559802"
@@ -6568,7 +6643,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.777072957735348,
-      "odds": 1.13,
+      "odds": 1.16,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464245"
@@ -6598,7 +6673,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.774866562805133,
-      "odds": 1.139,
+      "odds": 1.136,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942682"
@@ -6673,7 +6748,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7728266726587234,
-      "odds": 1.152,
+      "odds": 1.135,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942822"
@@ -6688,7 +6763,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7728266726587234,
-      "odds": 1.17,
+      "odds": 1.16,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17478074"
@@ -6703,7 +6778,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7728266726587234,
-      "odds": 1.17,
+      "odds": 1.15,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2559826"
@@ -6823,7 +6898,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.767305014233811,
-      "odds": 1.2,
+      "odds": 1.22,
       "market_key": "DC",
       "bookmaker": "Fonbet",
       "match_id": "71112533"
@@ -6838,7 +6913,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.767305014233811,
-      "odds": 1.22,
+      "odds": 1.23,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30942798"
@@ -6853,25 +6928,10 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.767305014233811,
-      "odds": 1.19,
+      "odds": 1.22,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17478064"
-    },
-    {
-      "time": "2026-12-29T19:45:00.000Z",
-      "model_key": "model|E3|grimsby|oldham",
-      "event_id": 224803,
-      "league": "England - League Two",
-      "home": "Grimsby",
-      "away": "Oldham",
-      "model": "Голы",
-      "label": "12",
-      "p_model": 0.767305014233811,
-      "odds": 1.21,
-      "market_key": "DC",
-      "bookmaker": "Tennisi",
-      "match_id": "2559833"
     },
     {
       "time": "2026-12-29T19:45:00.000Z",
@@ -7003,7 +7063,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7655723890146201,
-      "odds": 1.2,
+      "odds": 1.21,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30921689"
@@ -7018,7 +7078,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7655723890146201,
-      "odds": 1.2,
+      "odds": 1.22,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464162"
@@ -7123,7 +7183,7 @@
       "model": "Голы",
       "label": "ИТМ2 1.5",
       "p_model": 0.765112148461931,
-      "odds": 1.27,
+      "odds": 1.28,
       "market_key": "IT_AWAY_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17464269"
@@ -7168,7 +7228,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.7631901291053372,
-      "odds": 1.29,
+      "odds": 1.31,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17464288"
@@ -7258,7 +7318,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.7625219252508806,
-      "odds": 1.26,
+      "odds": 1.27,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17478085"
@@ -7423,7 +7483,7 @@
       "model": "Голы",
       "label": "ТМ 3.5",
       "p_model": 0.7598186170144172,
-      "odds": 1.25,
+      "odds": 1.24,
       "market_key": "TOTAL_GOALS:3.5",
       "bookmaker": "Tennisi",
       "match_id": "2559837"
@@ -7468,7 +7528,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7590754540337439,
-      "odds": 1.21,
+      "odds": 1.23,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17478085"
@@ -7543,7 +7603,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7580022402657511,
-      "odds": 1.179,
+      "odds": 1.173,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30942682"
@@ -7618,7 +7678,7 @@
       "model": "Голы",
       "label": "X2",
       "p_model": 0.7566188806384987,
-      "odds": 1.27,
+      "odds": 1.3,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17478068"
@@ -7648,7 +7708,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.756444334133174,
-      "odds": 1.18,
+      "odds": 1.16,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17478074"
@@ -7663,7 +7723,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.7563711789580895,
-      "odds": 1.1,
+      "odds": 1.08,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71112296"
@@ -7678,7 +7738,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.7563711789580895,
-      "odds": 1.1,
+      "odds": 1.09,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17464181"
@@ -7843,7 +7903,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.754748963252299,
-      "odds": 1.25,
+      "odds": 1.28,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71111752"
@@ -7858,7 +7918,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.754748963252299,
-      "odds": 1.25,
+      "odds": 1.27,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921670"
@@ -7888,7 +7948,7 @@
       "model": "ЖК",
       "label": "ТМ 5.5",
       "p_model": 0.7547148077670565,
-      "odds": 1.4,
+      "odds": 1.36,
       "market_key": "TOTAL_CARDS:5.5",
       "bookmaker": "Tennisi",
       "match_id": "2559802"
@@ -7993,7 +8053,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.75362346163777,
-      "odds": 1.23,
+      "odds": 1.25,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17478068"
@@ -8053,7 +8113,7 @@
       "model": "Голы",
       "label": "ИТМ1 1.5",
       "p_model": 0.7522745649845056,
-      "odds": 1.32,
+      "odds": 1.33,
       "market_key": "IT_HOME_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30921689"
@@ -8083,7 +8143,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.7518934009379322,
-      "odds": 1.18,
+      "odds": 1.17,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71112235"
@@ -8113,7 +8173,7 @@
       "model": "Угловые",
       "label": "ТБ 8.5",
       "p_model": 0.7517454117151519,
-      "odds": 1.24,
+      "odds": 1.25,
       "market_key": "TOTAL_CORNERS:8.5",
       "bookmaker": "Marathonbet",
       "match_id": "30942698"
@@ -8218,7 +8278,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8553932283454212,
-      "odds": 1.15,
+      "odds": 1.16,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112091"
@@ -8233,7 +8293,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8553932283454212,
-      "odds": 1.16,
+      "odds": 1.176,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30922113"
@@ -8248,7 +8308,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8553932283454212,
-      "odds": 1.16,
+      "odds": 1.18,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17464261"
@@ -8323,7 +8383,7 @@
       "model": "Голы",
       "label": "1X",
       "p_model": 0.8489086908985614,
-      "odds": 1.1,
+      "odds": 1.12,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464259"
@@ -8413,7 +8473,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8224923628810044,
-      "odds": 1.062,
+      "odds": 1.052,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30922113"
@@ -8563,7 +8623,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.7957571307814775,
-      "odds": 1.3,
+      "odds": 1.333,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30922113"
@@ -8578,7 +8638,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.7957571307814775,
-      "odds": 1.36,
+      "odds": 1.38,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17464261"
@@ -8638,7 +8698,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7915450602217454,
-      "odds": 1.14,
+      "odds": 1.16,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464259"
@@ -8773,7 +8833,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7592981776762711,
-      "odds": 1.21,
+      "odds": 1.2,
       "market_key": "DC",
       "bookmaker": "Marathonbet",
       "match_id": "30922113"
@@ -8788,7 +8848,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7592981776762711,
-      "odds": 1.21,
+      "odds": 1.23,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17464261"
@@ -8908,7 +8968,7 @@
       "model": "Голы",
       "label": "ИТМ1 2.5",
       "p_model": 0.8462405228123624,
-      "odds": 1.2,
+      "odds": 1.19,
       "market_key": "IT_HOME_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112077"
@@ -8968,7 +9028,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.8233166776341281,
-      "odds": 1.23,
+      "odds": 1.22,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Tennisi",
       "match_id": "2554886"
@@ -8983,7 +9043,7 @@
       "model": "Голы",
       "label": "ИТБ2 0.5",
       "p_model": 0.8220880516751992,
-      "odds": 1.2,
+      "odds": 1.18,
       "market_key": "IT_AWAY_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71112077"
@@ -9058,7 +9118,7 @@
       "model": "Угловые",
       "label": "ТБ 7.5",
       "p_model": 0.8089276347608939,
-      "odds": 1.17,
+      "odds": 1.18,
       "market_key": "TOTAL_CORNERS:7.5",
       "bookmaker": "Tennisi",
       "match_id": "2554886"
@@ -9283,7 +9343,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.7502208564217054,
-      "odds": 1.2,
+      "odds": 1.19,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Fonbet",
       "match_id": "71112077"
@@ -9310,10 +9370,55 @@
       "league": "Portugal - Primeira Liga",
       "home": "Benfica",
       "away": "Sp Lisbon",
+      "model": "Фолы",
+      "label": "ТМ 28.5",
+      "p_model": 0.8616950426000722,
+      "odds": 1.99,
+      "market_key": "TOTAL_FOULS:28.5",
+      "bookmaker": "Fonbet",
+      "match_id": "71016814"
+    },
+    {
+      "time": "2026-12-29T20:45:00.000Z",
+      "model_key": "model|P1|benfica|sp lisbon",
+      "event_id": 213437,
+      "league": "Portugal - Primeira Liga",
+      "home": "Benfica",
+      "away": "Sp Lisbon",
+      "model": "ЖК",
+      "label": "ТМ 6.5",
+      "p_model": 0.8528674486007186,
+      "odds": 2.03,
+      "market_key": "TOTAL_CARDS:6.5",
+      "bookmaker": "Fonbet",
+      "match_id": "71016814"
+    },
+    {
+      "time": "2026-12-29T20:45:00.000Z",
+      "model_key": "model|P1|benfica|sp lisbon",
+      "event_id": 213437,
+      "league": "Portugal - Primeira Liga",
+      "home": "Benfica",
+      "away": "Sp Lisbon",
+      "model": "ЖК",
+      "label": "ТМ 6.5",
+      "p_model": 0.8528674486007186,
+      "odds": 2.04,
+      "market_key": "TOTAL_CARDS:6.5",
+      "bookmaker": "Tennisi",
+      "match_id": "2555593"
+    },
+    {
+      "time": "2026-12-29T20:45:00.000Z",
+      "model_key": "model|P1|benfica|sp lisbon",
+      "event_id": 213437,
+      "league": "Portugal - Primeira Liga",
+      "home": "Benfica",
+      "away": "Sp Lisbon",
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.852446251428954,
-      "odds": 1.06,
+      "odds": 1.07,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Fonbet",
       "match_id": "71016814"
@@ -9328,7 +9433,7 @@
       "model": "Голы",
       "label": "ИТБ1 0.5",
       "p_model": 0.852446251428954,
-      "odds": 1.07,
+      "odds": 1.09,
       "market_key": "IT_HOME_GOALS:0.5",
       "bookmaker": "Winline",
       "match_id": "17454324"
@@ -9358,7 +9463,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8447315766049321,
-      "odds": 1.069,
+      "odds": 1.084,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Marathonbet",
       "match_id": "30902875"
@@ -9373,7 +9478,7 @@
       "model": "Голы",
       "label": "ИТМ2 2.5",
       "p_model": 0.8447315766049321,
-      "odds": 1.06,
+      "odds": 1.07,
       "market_key": "IT_AWAY_GOALS:2.5",
       "bookmaker": "Winline",
       "match_id": "17454324"
@@ -9388,7 +9493,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8422243236148671,
-      "odds": 1.116,
+      "odds": 1.114,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Marathonbet",
       "match_id": "30902875"
@@ -9403,7 +9508,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8422243236148671,
-      "odds": 1.13,
+      "odds": 1.14,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Winline",
       "match_id": "17454324"
@@ -9418,7 +9523,7 @@
       "model": "Голы",
       "label": "ТБ 1.5",
       "p_model": 0.8422243236148671,
-      "odds": 1.13,
+      "odds": 1.14,
       "market_key": "TOTAL_GOALS:1.5",
       "bookmaker": "Tennisi",
       "match_id": "2555593"
@@ -9463,7 +9568,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.768661826631023,
-      "odds": 1.21,
+      "odds": 1.22,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Marathonbet",
       "match_id": "30902875"
@@ -9478,7 +9583,7 @@
       "model": "Голы",
       "label": "ТМ 4.5",
       "p_model": 0.768661826631023,
-      "odds": 1.24,
+      "odds": 1.23,
       "market_key": "TOTAL_GOALS:4.5",
       "bookmaker": "Winline",
       "match_id": "17454324"
@@ -9538,7 +9643,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7676462568778488,
-      "odds": 1.18,
+      "odds": 1.2,
       "market_key": "DC",
       "bookmaker": "Winline",
       "match_id": "17454324"
@@ -9553,7 +9658,7 @@
       "model": "Голы",
       "label": "12",
       "p_model": 0.7676462568778488,
-      "odds": 1.2,
+      "odds": 1.23,
       "market_key": "DC",
       "bookmaker": "Tennisi",
       "match_id": "2555593"
@@ -9612,55 +9717,22 @@
           "bookmaker": "Tennisi",
           "match_id": "2559808",
           "market_key": "TOTAL_CARDS:6.5",
-          "odds": 1.18,
-          "fair": 0.786618444846293,
-          "delta_pp": 14.193579755750296,
-          "ev": 1.095694006036479,
+          "odds": 1.14,
+          "fair": 0.812807881773399,
+          "delta_pp": 11.574636063039689,
+          "ev": 1.0585518363403272,
           "ev_min": 1.02,
           "o_min_exact": 1.0984818693622829,
           "o_min_step": 1.1
         }
       ],
-      "odds": 1.18,
+      "odds": 1.14,
       "probability": 0.9285542424037959,
-      "ev": 1.095694006036479,
+      "ev": 1.0585518363403272,
       "status": "prepared"
     },
     {
       "coupon_id": "session4-single-3",
-      "type": "single",
-      "session_id": "session4",
-      "bookmaker": "Tennisi",
-      "legs": [
-        {
-          "time": "2026-12-29T19:45:00.000Z",
-          "model_key": "model|E1|millwall|portsmouth",
-          "event_id": 214255,
-          "league": "England - Championship",
-          "home": "Millwall",
-          "away": "Portsmouth",
-          "model": "ЖК",
-          "label": "ТМ 6.5",
-          "p_model": 0.9262927057561889,
-          "bookmaker": "Tennisi",
-          "match_id": "2559798",
-          "market_key": "TOTAL_CARDS:6.5",
-          "odds": 1.11,
-          "fair": 0.834575260804769,
-          "delta_pp": 9.171744495141997,
-          "ev": 1.0281849033893697,
-          "ev_min": 1.02,
-          "o_min_exact": 1.1011638045528083,
-          "o_min_step": 1.11
-        }
-      ],
-      "odds": 1.11,
-      "probability": 0.9262927057561889,
-      "ev": 1.0281849033893697,
-      "status": "prepared"
-    },
-    {
-      "coupon_id": "session4-single-4",
       "type": "single",
       "session_id": "session4",
       "bookmaker": "Winline",
@@ -9693,7 +9765,7 @@
       "status": "prepared"
     },
     {
-      "coupon_id": "session4-single-5",
+      "coupon_id": "session4-single-4",
       "type": "single",
       "session_id": "session4",
       "bookmaker": "Winline",
@@ -9723,6 +9795,39 @@
       "odds": 1.12,
       "probability": 0.914250891439176,
       "ev": 1.0239609984118772,
+      "status": "prepared"
+    },
+    {
+      "coupon_id": "session4-single-5",
+      "type": "single",
+      "session_id": "session4",
+      "bookmaker": "Winline",
+      "legs": [
+        {
+          "time": "2026-12-29T19:45:00.000Z",
+          "model_key": "model|E1|watford|wolves",
+          "event_id": 214259,
+          "league": "England - Championship",
+          "home": "Watford",
+          "away": "Wolves",
+          "model": "ЖК",
+          "label": "ТМ 6.5",
+          "p_model": 0.86856307767795,
+          "bookmaker": "Winline",
+          "match_id": "17464162",
+          "market_key": "TOTAL_CARDS:6.5",
+          "odds": 1.2,
+          "fair": 0.7478991596638654,
+          "delta_pp": 12.06639180140846,
+          "ev": 1.04227569321354,
+          "ev_min": 1.02,
+          "o_min_exact": 1.1743533961021084,
+          "o_min_step": 1.18
+        }
+      ],
+      "odds": 1.2,
+      "probability": 0.86856307767795,
+      "ev": 1.04227569321354,
       "status": "prepared"
     },
     {
@@ -9784,77 +9889,77 @@
       "coupon_id": "session4-double-2",
       "type": "double",
       "session_id": "session4",
-      "bookmaker": "Tennisi",
+      "bookmaker": "Winline",
       "legs": [
         {
-          "time": "2026-12-29T19:45:00.000Z",
-          "model_key": "model|E1|burnley|lincoln",
-          "event_id": 214252,
+          "time": "2026-12-29T20:00:00.000Z",
+          "model_key": "model|E1|birmingham|cardiff",
+          "event_id": 214250,
           "league": "England - Championship",
-          "home": "Burnley",
-          "away": "Lincoln",
+          "home": "Birmingham",
+          "away": "Cardiff",
           "model": "ЖК",
           "label": "ТМ 6.5",
-          "p_model": 0.9285542424037959,
-          "bookmaker": "Tennisi",
-          "match_id": "2559808",
+          "p_model": 0.914250891439176,
+          "bookmaker": "Winline",
+          "match_id": "17464261",
           "market_key": "TOTAL_CARDS:6.5",
-          "odds": 1.18,
-          "fair": 0.786618444846293,
-          "delta_pp": 14.193579755750296,
-          "ev": 1.095694006036479,
+          "odds": 1.12,
+          "fair": 0.8003565062388591,
+          "delta_pp": 11.389438520031693,
+          "ev": 1.0239609984118772,
           "ev_min": 1.02,
-          "o_min_exact": 1.0984818693622829,
-          "o_min_step": 1.1
+          "o_min_exact": 1.1156674929726982,
+          "o_min_step": 1.12
         },
         {
           "time": "2026-12-29T19:45:00.000Z",
-          "model_key": "model|E1|millwall|portsmouth",
-          "event_id": 214255,
+          "model_key": "model|E1|watford|wolves",
+          "event_id": 214259,
           "league": "England - Championship",
-          "home": "Millwall",
-          "away": "Portsmouth",
+          "home": "Watford",
+          "away": "Wolves",
           "model": "ЖК",
           "label": "ТМ 6.5",
-          "p_model": 0.9262927057561889,
-          "bookmaker": "Tennisi",
-          "match_id": "2559798",
+          "p_model": 0.86856307767795,
+          "bookmaker": "Winline",
+          "match_id": "17464162",
           "market_key": "TOTAL_CARDS:6.5",
-          "odds": 1.11,
-          "fair": 0.834575260804769,
-          "delta_pp": 9.171744495141997,
-          "ev": 1.0281849033893697,
+          "odds": 1.2,
+          "fair": 0.7478991596638654,
+          "delta_pp": 12.06639180140846,
+          "ev": 1.04227569321354,
           "ev_min": 1.02,
-          "o_min_exact": 1.1011638045528083,
-          "o_min_step": 1.11
+          "o_min_exact": 1.1743533961021084,
+          "o_min_step": 1.18
         }
       ],
-      "odds": 1.3098,
-      "probability": 0.8601130216376003,
-      "ev": 1.1265760357409287,
-      "o_min_AB": 1.2210000000000003,
+      "odds": 1.344,
+      "probability": 0.7940845680382201,
+      "ev": 1.0672496594433678,
+      "o_min_AB": 1.3216,
       "status": "prepared"
     }
   ],
   "summary": {
     "model_candidates": 552,
-    "candidate_prices": 637,
+    "candidate_prices": 644,
     "eligible_prices_before_dedup": 20,
     "eligible_legs": 16,
     "double_candidates": 57,
     "rejected": 2192,
     "rejection_reasons": {
       "deduplicated_lower_price": 4,
-      "delta_anomaly": 7,
-      "ev_below_threshold": 105,
-      "incomplete_market": 978,
+      "delta_anomaly": 10,
+      "ev_below_threshold": 109,
+      "incomplete_market": 971,
       "info_only_market": 704,
       "market_not_confirmed": 186,
       "no_line_match": 208
     },
     "no_price": {
-      "total": 283,
-      "line_absent": 283,
+      "total": 278,
+      "line_absent": 278,
       "price_incomplete": 0,
       "unmapped_market": 0,
       "no_line_match": 0
@@ -9902,19 +10007,19 @@
   "sources": {
     "Fonbet": {
       "status": "ok",
-      "captured_at_utc": "2026-12-29T06:20:44.094936+00:00"
+      "captured_at_utc": "2026-12-29T08:05:43.114815+00:00"
     },
     "Marathonbet": {
       "status": "ok",
-      "captured_at_utc": "2026-12-29T06:22:27.570250+00:00"
+      "captured_at_utc": "2026-12-29T08:07:26.285436+00:00"
     },
     "Winline": {
       "status": "ok",
-      "captured_at_utc": "2026-12-29T06:22:51.511465+00:00"
+      "captured_at_utc": "2026-12-29T08:07:46.055411+00:00"
     },
     "Tennisi": {
       "status": "ok",
-      "captured_at_utc": "2026-12-29T06:22:51.538373+00:00"
+      "captured_at_utc": "2026-12-29T08:07:46.072102+00:00"
     }
   }
 }
