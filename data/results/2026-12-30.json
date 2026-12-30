@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T11:47:21.041539Z",
+  "generated_at_utc": "2026-12-30T11:53:06.315233Z",
   "results": [
     {
       "event_id": "s9-99.783562252",
@@ -39,6 +39,19 @@
       "status": "finished",
       "home_goals": 1,
       "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783577732",
+      "time": "2026-12-30T10:00:00.000Z",
+      "league": "Vietnam Championship U19",
+      "home": "Thanh Hoa U19",
+      "away": "Song Lam Nghe An U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 3,
       "total_corners": null,
       "evidence": "scores_endpoint"
     }
