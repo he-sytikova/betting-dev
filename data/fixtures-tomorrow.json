@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-30T04:47:48.060056+00:00",
+ "generatedAt": "2026-12-30T10:39:26.575748+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.783458989",
@@ -80,6 +80,13 @@
    "away": "Sports Odisha U21"
   },
   {
+   "eventId": "s9-99.783540296",
+   "time": "2026-12-31T11:00:00+00:00",
+   "league": "Portugal. Taca de Portugal",
+   "home": "Felgueiras 1932",
+   "away": "Estrela da Amadora"
+  },
+  {
    "eventId": "s9-99.783342188",
    "time": "2026-12-31T11:15:00+00:00",
    "league": "Iraq. Stars League",
@@ -101,6 +108,13 @@
    "away": "Iran U20"
   },
   {
+   "eventId": "s9-99.783536418",
+   "time": "2026-12-31T12:00:00+00:00",
+   "league": "Jordan. Premier League",
+   "home": "Doqara",
+   "away": "Al Ramtha"
+  },
+  {
    "eventId": "s9-99.783394980",
    "time": "2026-12-31T12:30:00+00:00",
    "league": "Wales. Premier League",
@@ -120,6 +134,13 @@
    "league": "Wales. Premier League",
    "home": "The New Saints",
    "away": "Holywell Town"
+  },
+  {
+   "eventId": "s9-99.783554737",
+   "time": "2026-12-31T12:40:00+00:00",
+   "league": "Saudi Arabia. Division 1",
+   "home": "Damac",
+   "away": "Al Jabalain"
   },
   {
    "eventId": "s9-99.783174724",
@@ -148,6 +169,27 @@
    "league": "Egypt Cup",
    "home": "Zamalek",
    "away": "ENPPI"
+  },
+  {
+   "eventId": "s9-99.783540300",
+   "time": "2026-12-31T13:00:00+00:00",
+   "league": "Jordan. Shield Cup U21",
+   "home": "Al Baqaa U21",
+   "away": "Shabab Al Ordon U21"
+  },
+  {
+   "eventId": "s9-99.783541962",
+   "time": "2026-12-31T13:00:00+00:00",
+   "league": "Rwanda. National League",
+   "home": "Bugesera",
+   "away": "Armee Patriotique Rwandaise"
+  },
+  {
+   "eventId": "s9-99.783558977",
+   "time": "2026-12-31T13:00:00+00:00",
+   "league": "Tanzania. Premier League",
+   "home": "Polisi Tanzania",
+   "away": "Simba SC"
   },
   {
    "eventId": "s9-99.782213609",
@@ -183,6 +225,13 @@
    "league": "Wales. Premier League",
    "home": "Ammanford AFC",
    "away": "Trefelin"
+  },
+  {
+   "eventId": "s9-99.783580420",
+   "time": "2026-12-31T15:00:00+00:00",
+   "league": "Northern Ireland. Championship",
+   "home": "Ards",
+   "away": "Ballinamallard United"
   },
   {
    "eventId": "s9-99.783396480",
@@ -248,6 +297,13 @@
    "away": "Hapoel Ra'anana (Women)"
   },
   {
+   "eventId": "s9-99.783549521",
+   "time": "2026-12-31T16:00:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Hapoel Tirat HaCarmel",
+   "away": "Hapoel Migdal HaEmek"
+  },
+  {
    "eventId": "s9-99.783510761",
    "time": "2026-12-31T16:00:00+00:00",
    "league": "Israel. Liga Alef. South",
@@ -260,6 +316,13 @@
    "league": "Israel. Liga Alef. South",
    "home": "MS Dimona",
    "away": "Maccabi Ashdod"
+  },
+  {
+   "eventId": "s9-99.783540303",
+   "time": "2026-12-31T16:00:00+00:00",
+   "league": "Jordan. Shield Cup U21",
+   "home": "Al-Faisaly Amman U21",
+   "away": "Al Salt U21"
   },
   {
    "eventId": "s9-99.782830435",
@@ -290,11 +353,60 @@
    "away": "Maccabi Ironi Amishav PT"
   },
   {
+   "eventId": "s9-99.783557342",
+   "time": "2026-12-31T17:00:00+00:00",
+   "league": "Mauritania. Championnat D1",
+   "home": "Nouakchott Academy",
+   "away": "AS Douanes Nouakchott"
+  },
+  {
    "eventId": "s9-99.782253019",
    "time": "2026-12-31T17:00:00+00:00",
    "league": "Saudi Arabia. Saudi Professional League",
    "home": "Al-Ittihad Jeddah",
    "away": "Al-Taawon"
+  },
+  {
+   "eventId": "s9-99.783543795",
+   "time": "2026-12-31T18:00:00+00:00",
+   "league": "Israel. Liga Bet. South",
+   "home": "Ironi Beit Dagan",
+   "away": "Beitar Tel Aviv Holon"
+  },
+  {
+   "eventId": "s9-99.783557927",
+   "time": "2026-12-31T19:50:00+00:00",
+   "league": "Mauritania. Championnat D1",
+   "home": "ASC Gendrim",
+   "away": "SNIM"
+  },
+  {
+   "eventId": "s9-99.783530767",
+   "time": "2026-12-31T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Cavalier",
+   "away": "Mount Pleasant Academy"
+  },
+  {
+   "eventId": "s9-99.783529204",
+   "time": "2026-12-31T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Portmore United",
+   "away": "Arnett Gardens"
+  },
+  {
+   "eventId": "s9-99.783528851",
+   "time": "2026-12-31T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Racing United",
+   "away": "Molynes United"
+  },
+  {
+   "eventId": "s9-99.783530354",
+   "time": "2026-12-31T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Tivoli Gardens",
+   "away": "Tru Juice"
   }
  ]
 }
