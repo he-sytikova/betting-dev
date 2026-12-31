@@ -1,6 +1,20 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T10:42:47.375734Z",
-  "results": []
+  "generated_at_utc": "2026-12-31T12:10:18.676890Z",
+  "results": [
+    {
+      "event_id": "s9-99.783818273",
+      "time": "2026-12-31T10:00:00.000Z",
+      "league": "Ethiopia. Higher League",
+      "home": "Lideta Kifle Ketema",
+      "away": "Addis Ketema",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
