@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2026-12-31T04:01:51.526554+00:00",
+ "generatedAt": "2026-12-31T09:25:16.163997+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.783748348",
@@ -67,7 +67,7 @@
   },
   {
    "eventId": "s9-99.783343986",
-   "time": "2027-01-01T08:00:00+00:00",
+   "time": "2027-01-01T08:30:00+00:00",
    "league": "Bangladesh. Premier League",
    "home": "Bangladesh Police",
    "away": "Bashundhara Kings"
@@ -157,6 +157,20 @@
    "away": "USM Khenchela U20"
   },
   {
+   "eventId": "s9-99.783787469",
+   "time": "2027-01-01T09:00:00+00:00",
+   "league": "Myanmar. League 2",
+   "home": "Royal Dagon",
+   "away": "Enjoy Brother"
+  },
+  {
+   "eventId": "s9-99.783797115",
+   "time": "2027-01-01T09:00:00+00:00",
+   "league": "Myanmar. League 2",
+   "home": "Yarmanya United",
+   "away": "Asia Lion"
+  },
+  {
    "eventId": "s9-99.783536432",
    "time": "2027-01-01T09:00:00+00:00",
    "league": "Myanmar. Premier League",
@@ -169,6 +183,55 @@
    "league": "Ethiopia. Higher League",
    "home": "Homosha Shenga",
    "away": "Benchmaji Bunna"
+  },
+  {
+   "eventId": "s9-99.783781457",
+   "time": "2027-01-01T10:00:00+00:00",
+   "league": "Israel. Liga Alef. South",
+   "home": "Hapoel Azor",
+   "away": "AS Nordia Jerusalem"
+  },
+  {
+   "eventId": "s9-99.783782311",
+   "time": "2027-01-01T10:20:00+00:00",
+   "league": "Israel. Liga Alef. South",
+   "home": "Ironi Sport Hadera",
+   "away": "Holon Yermiyahu"
+  },
+  {
+   "eventId": "s9-99.783783900",
+   "time": "2027-01-01T10:25:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "MS Tira",
+   "away": "Maccabi Kiryat-Ata Bialik"
+  },
+  {
+   "eventId": "s9-99.783783611",
+   "time": "2027-01-01T10:30:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Hapoel Nof HaGalil",
+   "away": "Ironi Nesher"
+  },
+  {
+   "eventId": "s9-99.783783608",
+   "time": "2027-01-01T11:00:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Hapoel Ironi Baqa Al-Gharbiyye",
+   "away": "Hapoel Bnei Musmus"
+  },
+  {
+   "eventId": "s9-99.783793650",
+   "time": "2027-01-01T11:00:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Hapoel Ironi Karmiel",
+   "away": "Hapoel Ironi Arraba"
+  },
+  {
+   "eventId": "s9-99.783783614",
+   "time": "2027-01-01T11:00:00+00:00",
+   "league": "Israel. Liga Alef. North",
+   "home": "Tzeirey Tamra",
+   "away": "Maccabi Neve Sha'anan Eldad"
   },
   {
    "eventId": "s9-99.782894759",
@@ -374,11 +437,53 @@
    "away": "Hawassa City"
   },
   {
+   "eventId": "s9-99.783766962",
+   "time": "2027-01-01T13:00:00+00:00",
+   "league": "Ethiopia. Premier League. Women",
+   "home": "Mechal (Women)",
+   "away": "Sheger Ketema (Women)"
+  },
+  {
    "eventId": "s9-99.783394471",
    "time": "2027-01-01T13:00:00+00:00",
    "league": "Israel. Liga Leumit",
    "home": "Bnei Yehuda Tel Aviv",
    "away": "Hapoel Ironi Acre"
+  },
+  {
+   "eventId": "s9-99.783770802",
+   "time": "2027-01-01T13:00:00+00:00",
+   "league": "Israel. Liga Leumit",
+   "home": "Hapoel Kfar Saba",
+   "away": "Maccabi Herzliya"
+  },
+  {
+   "eventId": "s9-99.783771636",
+   "time": "2027-01-01T13:00:00+00:00",
+   "league": "Israel. Liga Leumit",
+   "home": "Hapoel Ra'anana",
+   "away": "Hapoel Afula"
+  },
+  {
+   "eventId": "s9-99.783770805",
+   "time": "2027-01-01T13:00:00+00:00",
+   "league": "Israel. Liga Leumit",
+   "home": "Maccabi Ahi Nazareth",
+   "away": "Maccabi Yafo Kabilyo"
+  },
+  {
+   "eventId": "s9-99.783773437",
+   "time": "2027-01-01T13:00:00+00:00",
+   "league": "Israel. Liga Leumit",
+   "home": "Maccabi Kiryat Gat",
+   "away": "Ironi Modiin"
+  },
+  {
+   "eventId": "s9-99.783801840",
+   "time": "2027-01-01T13:00:00+00:00",
+   "league": "Jordan. Shield Cup U21",
+   "home": "Doqara U21",
+   "away": "Al Ramtha U21"
   },
   {
    "eventId": "s9-99.782835288",
@@ -393,6 +498,13 @@
    "league": "Libya. Premier League",
    "home": "Al Sadaqa Club",
    "away": "Al-Jadida"
+  },
+  {
+   "eventId": "s9-99.783797118",
+   "time": "2027-01-01T13:15:00+00:00",
+   "league": "Qatar Emir Cup",
+   "home": "Muaither",
+   "away": "Al-Mesaimeer"
   },
   {
    "eventId": "s9-99.783758483",
@@ -722,6 +834,13 @@
    "league": "Northern Ireland. Championship",
    "home": "Newry City AFC",
    "away": "Rathfriland Rangers"
+  },
+  {
+   "eventId": "s9-99.783797610",
+   "time": "2027-01-01T16:00:00+00:00",
+   "league": "Qatar Emir Cup",
+   "home": "Al Kharaitiyat",
+   "away": "Al Waab"
   },
   {
    "eventId": "s9-99.783593760",
