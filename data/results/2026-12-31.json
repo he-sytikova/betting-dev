@@ -1,6 +1,46 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T19:49:54.973630Z",
-  "results": []
+  "generated_at_utc": "2026-12-31T23:36:51.745268Z",
+  "results": [
+    {
+      "event_id": "s9-99.783892917",
+      "time": "2026-12-31T18:00:00.000Z",
+      "league": "Israel. Liga Bet. South",
+      "home": "Ironi Beit Dagan",
+      "away": "Beitar Tel Aviv Holon",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 4,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783895445",
+      "time": "2026-12-31T18:15:00.000Z",
+      "league": "Israel. Liga Bet. South",
+      "home": "Beitar Kfar Saba",
+      "away": "Bnei Yehud-Monosson",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 3,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.783909805",
+      "time": "2026-12-31T19:50:00.000Z",
+      "league": "Mauritania. Championnat D1",
+      "home": "ASC Gendrim",
+      "away": "SNIM",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 1,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
 }
