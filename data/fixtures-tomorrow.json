@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2027-01-01T04:01:53.795762+00:00",
+ "generatedAt": "2027-01-01T06:52:58.621908+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.781199898",
@@ -31,7 +31,7 @@
    "away": "Ha Noi U19"
   },
   {
-   "eventId": "s9-99.783903686",
+   "eventId": "s9-99.783970838",
    "time": "2027-01-02T06:30:00+00:00",
    "league": "Vietnam Championship U19",
    "home": "Tay Ninh U19",
@@ -73,11 +73,25 @@
    "away": "CR Temouchent U20"
   },
   {
+   "eventId": "s9-99.783947061",
+   "time": "2027-01-02T08:00:00+00:00",
+   "league": "Algeria Championship U20",
+   "home": "MC Ouled Yaich U20",
+   "away": "USM Blida U20"
+  },
+  {
    "eventId": "s9-99.783947058",
    "time": "2027-01-02T08:00:00+00:00",
    "league": "Algeria Championship U20",
    "home": "Sidi Benali U20",
    "away": "RCG Oran U20"
+  },
+  {
+   "eventId": "s9-99.783938561",
+   "time": "2027-01-02T08:00:00+00:00",
+   "league": "Algeria Championship U20",
+   "home": "USM Annaba U20",
+   "away": "US Boukhadra U20"
   },
   {
    "eventId": "s9-99.783859548",
@@ -101,7 +115,7 @@
    "away": "Yangon City"
   },
   {
-   "eventId": "s9-99.783903689",
+   "eventId": "s9-99.783970835",
    "time": "2027-01-02T08:30:00+00:00",
    "league": "Vietnam Championship U19",
    "home": "Dong Nai U19",
@@ -120,6 +134,13 @@
    "league": "Cyprus Championship U19",
    "home": "Omonia 29th May U19",
    "away": "Omonia U19"
+  },
+  {
+   "eventId": "s9-99.783983988",
+   "time": "2027-01-02T09:00:00+00:00",
+   "league": "Israel Youth Cup",
+   "home": "Hapoel Raanana U19",
+   "away": "Hapoel Kfar Saba U19"
   },
   {
    "eventId": "s9-99.783859031",
@@ -141,13 +162,6 @@
    "league": "Algerian Championship. Women",
    "home": "Constantine (Women)",
    "away": "MC Alger (Women)"
-  },
-  {
-   "eventId": "s9-99.783936345",
-   "time": "2027-01-02T09:30:00+00:00",
-   "league": "Algerian Championship. Women",
-   "home": "MC Oran (Women)",
-   "away": "JS Saoura (Women)"
   },
   {
    "eventId": "s9-99.782822424",
@@ -241,13 +255,6 @@
    "away": "Xuan Thien Phu Tho"
   },
   {
-   "eventId": "s9-99.783892399",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Vietnamese National Cup",
-   "home": "Song Lam Nghe An",
-   "away": "Cong An Nhan Dan"
-  },
-  {
    "eventId": "s9-99.783431434",
    "time": "2027-01-02T11:15:00+00:00",
    "league": "Saudi Arabia. Division 3",
@@ -255,7 +262,7 @@
    "away": "Al Noor"
   },
   {
-   "eventId": "s9-99.783961433",
+   "eventId": "s9-99.783974958",
    "time": "2027-01-02T11:30:00+00:00",
    "league": "Israel. Liga Bet. North",
    "home": "Shafaram",
@@ -402,7 +409,7 @@
    "away": "Akritas Chlorakas"
   },
   {
-   "eventId": "s9-99.783613311",
+   "eventId": "s9-99.783972463",
    "time": "2027-01-02T12:30:00+00:00",
    "league": "Cyprus. Second Division",
    "home": "Doxa Katokopias",
@@ -435,6 +442,34 @@
    "league": "Ethiopia. Premier League",
    "home": "CBE SA",
    "away": "Shaggar City"
+  },
+  {
+   "eventId": "s9-99.783979965",
+   "time": "2027-01-02T12:30:00+00:00",
+   "league": "Republic of Malawi. Premier League. Women",
+   "home": "Silver Strikers (Women)",
+   "away": "Ascent Academy (Women)"
+  },
+  {
+   "eventId": "s9-99.783980337",
+   "time": "2027-01-02T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Blue Eagles",
+   "away": "Kamuzu Barracks"
+  },
+  {
+   "eventId": "s9-99.783982512",
+   "time": "2027-01-02T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Karonga United",
+   "away": "Silver Strikers"
+  },
+  {
+   "eventId": "s9-99.783984920",
+   "time": "2027-01-02T12:30:00+00:00",
+   "league": "Republic of Malawi. Super League",
+   "home": "Mighty Wanderers",
+   "away": "CIVO United"
   },
   {
    "eventId": "s9-99.783432481",
@@ -589,6 +624,62 @@
    "league": "Algeria Championship U20",
    "home": "Zaouia El Abidia U20",
    "away": "MB Rouissat U20"
+  },
+  {
+   "eventId": "s9-99.783985605",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "AS Aïn M'lila",
+   "away": "NASR El Fedjoudj"
+  },
+  {
+   "eventId": "s9-99.783988042",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "Bir El Ater",
+   "away": "USF Constantine"
+  },
+  {
+   "eventId": "s9-99.783984551",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "Boukhadra",
+   "away": "CR Kais"
+  },
+  {
+   "eventId": "s9-99.783986171",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "CRB Ain Yagout",
+   "away": "Sedrata"
+  },
+  {
+   "eventId": "s9-99.783987563",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "CRB Aïn Fakroun",
+   "away": "Chabab Baladiat Mila"
+  },
+  {
+   "eventId": "s9-99.783986852",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "CRB El Milia",
+   "away": "Souk Ahras"
+  },
+  {
+   "eventId": "s9-99.783987096",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "Ferdjioua",
+   "away": "JB Ain Kercha"
+  },
+  {
+   "eventId": "s9-99.783985039",
+   "time": "2027-01-02T13:00:00+00:00",
+   "league": "Algeria. Liga Interregional",
+   "home": "Guelma",
+   "away": "NRB Tazougharet"
   },
   {
    "eventId": "s9-99.783258161",
@@ -808,6 +899,13 @@
    "away": "Garde Cotes"
   },
   {
+   "eventId": "s9-99.783975537",
+   "time": "2027-01-02T14:00:00+00:00",
+   "league": "Israel Youth Cup",
+   "home": "Hapoel Tel Aviv U19",
+   "away": "Hapoel Be'er Sheva U19"
+  },
+  {
    "eventId": "s9-99.783420846",
    "time": "2027-01-02T14:00:00+00:00",
    "league": "Italy. Campionato Nazionale Primavera",
@@ -976,6 +1074,13 @@
    "away": "UDM Moundou"
   },
   {
+   "eventId": "s9-99.783978413",
+   "time": "2027-01-02T14:30:00+00:00",
+   "league": "Jordan Championship. Women",
+   "home": "Nashama Al-Mustaqbal (Women)",
+   "away": "Al Isteklal (Women)"
+  },
+  {
    "eventId": "s9-99.783605750",
    "time": "2027-01-02T14:30:00+00:00",
    "league": "Morocco. Botola 2",
@@ -1023,6 +1128,20 @@
    "league": "Saudi Arabia. Saudi Professional League",
    "home": "Al Draih",
    "away": "Al Shabab Riyadh"
+  },
+  {
+   "eventId": "s9-99.783849338",
+   "time": "2027-01-02T15:00:00+00:00",
+   "league": "Bahrain. Second Division",
+   "home": "Budaiya",
+   "away": "Al-Ittihad Bahrain"
+  },
+  {
+   "eventId": "s9-99.783849675",
+   "time": "2027-01-02T15:00:00+00:00",
+   "league": "Bahrain. Second Division",
+   "home": "Isa Town",
+   "away": "Etehad Al Reef"
   },
   {
    "eventId": "s9-99.781515417",
@@ -1725,6 +1844,13 @@
    "away": "Uxbridge"
   },
   {
+   "eventId": "s9-99.783975540",
+   "time": "2027-01-02T15:00:00+00:00",
+   "league": "Israel Youth Cup",
+   "home": "Maccabi Netanya U19",
+   "away": "Maccabi Haifa U19"
+  },
+  {
    "eventId": "s9-99.783582397",
    "time": "2027-01-02T15:00:00+00:00",
    "league": "Northern Ireland. Championship",
@@ -1970,7 +2096,7 @@
    "away": "Sabadell"
   },
   {
-   "eventId": "s9-99.783950653",
+   "eventId": "s9-99.783970455",
    "time": "2027-01-02T15:30:00+00:00",
    "league": "Burkina Faso. League 2",
    "home": "AS Ouagadougou",
@@ -1982,6 +2108,13 @@
    "league": "Israel. Premier League",
    "home": "Maccabi Netanya",
    "away": "Hapoel Ramat Gan Giv'atayim"
+  },
+  {
+   "eventId": "s9-99.783990594",
+   "time": "2027-01-02T15:30:00+00:00",
+   "league": "Ivory Coast Championship",
+   "home": "Mouna",
+   "away": "Inova SCA"
   },
   {
    "eventId": "s9-99.783420684",
@@ -2101,6 +2234,13 @@
    "league": "Sierra Leone. Premier League",
    "home": "Star Sport Academy",
    "away": "Bhantal"
+  },
+  {
+   "eventId": "s9-99.783870100",
+   "time": "2027-01-02T16:30:00+00:00",
+   "league": "Bahrain. Second Division",
+   "home": "Bahrain SC",
+   "away": "Qalali Club"
   },
   {
    "eventId": "s9-99.783338097",
@@ -2362,11 +2502,25 @@
    "away": "Moghreb Tetouan"
   },
   {
+   "eventId": "s9-99.783975594",
+   "time": "2027-01-02T18:00:00+00:00",
+   "league": "Morocco. Botola",
+   "home": "Widad Temara",
+   "away": "Difaa El Jadida"
+  },
+  {
    "eventId": "s9-99.783654685",
    "time": "2027-01-02T18:00:00+00:00",
    "league": "Northern Ireland. IFA Premiership",
    "home": "Glentoran",
    "away": "Cliftonville"
+  },
+  {
+   "eventId": "s9-99.783974955",
+   "time": "2027-01-02T18:15:00+00:00",
+   "league": "Israel. Liga Bet. North",
+   "home": "Tzeirey Haifa",
+   "away": "Maccabi Ironi Kfar Yona"
   },
   {
    "eventId": "s9-99.783957731",
