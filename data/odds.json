@@ -1,246 +1,1664 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T12:39:48.348980+00:00",
+ "generatedAt": "2027-01-01T16:41:23.743404+00:00",
  "bookmaker": "Euro365",
  "note": "Котировки одного букмекера (Euro365), не консенсус рынка; только для отображения и отбора плеч, не для обучения моделей.",
  "events": {
-  "s9-99.784025945": {
-   "time": "2027-01-01T11:00:00+00:00",
-   "league": "Israel. Liga Alef. North",
-   "home": "Hapoel Ironi Karmiel",
-   "away": "Hapoel Ironi Arraba",
+  "s9-99.784062173": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Rochdale",
+   "away": "Chesterfield",
    "markets": {
+    "1x2": {
+     "1": 8.95,
+     "X": 1.37,
+     "2": 4.21
+    },
     "totals": {
+     "2.5": {
+      "over": 2.79,
+      "under": 1.44
+     },
+     "3.0": {
+      "over": 8.86,
+      "under": 1.06
+     },
+     "3.5": {
+      "over": 10.0,
+      "under": 1.03
+     },
+     "2.25": {
+      "over": 1.96,
+      "under": 1.84
+     },
+     "2.75": {
+      "over": 3.88,
+      "under": 1.23
+     },
+     "0.5": {
+      "over": 6.53,
+      "under": 1.1
+     }
+    }
+   }
+  },
+  "s9-99.784062148": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "Egypt Cup",
+   "home": "Al Ahly Cairo",
+   "away": "Petrojet",
+   "markets": {
+    "1x2": {
+     "1": 3.42,
+     "X": 1.44,
+     "2": 12.2
+    },
+    "doubleChance": {
+     "1X": 1.02,
+     "12": 2.68,
+     "X2": 1.28
+    },
+    "totals": {
+     "0.5": {
+      "over": 2.6,
+      "under": 1.5
+     },
+     "1.0": {
+      "over": 7.8,
+      "under": 1.08
+     },
+     "1.5": {
+      "over": 9.47,
+      "under": 1.03
+     },
+     "0.75": {
+      "over": 3.62,
+      "under": 1.26
+     },
+     "1.25": {
+      "over": 9.29,
+      "under": 1.06
+     }
+    }
+   }
+  },
+  "s9-99.784062178": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Bromley",
+   "away": "Stevenage",
+   "markets": {
+    "1x2": {
+     "1": 32.0,
+     "X": 4.5,
+     "2": 1.18
+    },
+    "totals": {
+     "3.5": {
+      "over": 2.31,
+      "under": 1.62
+     },
+     "4.0": {
+      "over": 5.49,
+      "under": 1.15
+     },
      "4.5": {
-      "over": 1.94,
-      "under": 1.8
+      "over": 7.82,
+      "under": 1.06
      },
-     "5.0": {
-      "over": 3.74,
-      "under": 1.25
+     "3.75": {
+      "over": 3.08,
+      "under": 1.34
      },
-     "5.5": {
-      "over": 5.37,
-      "under": 1.13
+     "4.25": {
+      "over": 6.71,
+      "under": 1.11
      },
-     "4.75": {
-      "over": 2.37,
-      "under": 1.54
+     "2.5": {
+      "over": 4.02,
+      "under": 1.23
      },
-     "5.25": {
-      "over": 4.87,
+     "1.5": {
+      "over": 3.55,
+      "under": 1.28
+     }
+    }
+   }
+  },
+  "s9-99.784062171": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Wimbledon",
+   "away": "Peterborough United",
+   "markets": {
+    "1x2": {
+     "1": 144.0,
+     "X": 34.0,
+     "2": 1.01
+    },
+    "totals": {
+     "2.5": {
+      "over": 2.96,
+      "under": 1.4
+     },
+     "3.0": {
+      "over": 9.39,
+      "under": 1.06
+     },
+     "3.5": {
+      "over": 10.6,
+      "under": 1.02
+     },
+     "2.75": {
+      "over": 4.12,
+      "under": 1.21
+     },
+     "0.5": {
+      "over": 4.97,
       "under": 1.16
      }
     }
    }
   },
-  "s9-99.784025946": {
-   "time": "2027-01-01T11:00:00+00:00",
-   "league": "Israel. Liga Alef. North",
-   "home": "Tzeirey Tamra",
-   "away": "Maccabi Neve Sha'anan Eldad",
+  "s9-99.784062162": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Wigan Athletic",
+   "away": "Bradford City",
    "markets": {
     "1x2": {
-     "1": 1.22,
-     "X": 4.8,
-     "2": 18.8
+     "1": 1.2,
+     "X": 4.33,
+     "2": 32.0
     },
     "totals": {
      "1.5": {
-      "over": 2.31,
-      "under": 1.57
+      "over": 2.44,
+      "under": 1.55
      },
      "2.0": {
-      "over": 5.35,
-      "under": 1.14
+      "over": 6.91,
+      "under": 1.1
      },
      "2.5": {
-      "over": 8.54,
-      "under": 1.05
+      "over": 9.56,
+      "under": 1.03
      },
      "1.75": {
-      "over": 3.1,
-      "under": 1.34
+      "over": 3.34,
+      "under": 1.3
      },
      "2.25": {
-      "over": 7.05,
+      "over": 8.29,
       "under": 1.08
      },
      "0.5": {
-      "over": 3.48,
-      "under": 1.28
+      "over": 3.4,
+      "under": 1.3
+     }
+    }
+   }
+  },
+  "s9-99.784062170": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Leyton Orient",
+   "away": "Oxford United",
+   "markets": {
+    "1x2": {
+     "1": 6.95,
+     "X": 1.38,
+     "2": 4.89
+    },
+    "doubleChance": {
+     "1X": 1.15,
+     "12": 2.89,
+     "X2": 1.1
+    },
+    "totals": {
+     "0.5": {
+      "over": 3.13,
+      "under": 1.37
+     },
+     "1.0": {
+      "over": 9.39,
+      "under": 1.06
+     },
+     "1.5": {
+      "over": 11.2,
+      "under": 1.02
      },
      "0.75": {
-      "over": 4.75,
+      "over": 4.06,
+      "under": 1.22
+     },
+     "1.25": {
+      "over": 11.1,
+      "under": 1.04
+     }
+    }
+   }
+  },
+  "s9-99.784062177": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Reading",
+   "away": "Milton Keynes Dons",
+   "markets": {
+    "1x2": {
+     "1": 27.0,
+     "X": 3.75,
+     "2": 1.25
+    },
+    "totals": {
+     "1.5": {
+      "over": 2.44,
+      "under": 1.55
+     },
+     "2.0": {
+      "over": 6.91,
+      "under": 1.1
+     },
+     "2.5": {
+      "over": 10.0,
+      "under": 1.03
+     },
+     "1.75": {
+      "over": 3.34,
+      "under": 1.3
+     },
+     "2.25": {
+      "over": 8.29,
+      "under": 1.08
+     },
+     "0.5": {
+      "over": 3.21,
+      "under": 1.33
+     },
+     "1.0": {
+      "over": 12.9,
+      "under": 1.02
+     },
+     "0.75": {
+      "over": 4.28,
+      "under": 1.22
+     }
+    }
+   }
+  },
+  "s9-99.784062168": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Wycombe Wanderers",
+   "away": "Leicester City",
+   "markets": {
+    "1x2": {
+     "1": 101.0,
+     "X": 26.0,
+     "2": 1.01
+    },
+    "totals": {
+     "2.5": {
+      "over": 2.4,
+      "under": 1.57
+     },
+     "3.0": {
+      "over": 5.93,
+      "under": 1.11
+     },
+     "3.5": {
+      "over": 7.82,
+      "under": 1.06
+     },
+     "2.75": {
+      "over": 3.08,
+      "under": 1.34
+     },
+     "3.25": {
+      "over": 7.16,
+      "under": 1.1
+     },
+     "0.5": {
+      "over": 4.61,
+      "under": 1.18
+     }
+    }
+   }
+  },
+  "s9-99.784060464": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "markets": {
+    "1x2": {
+     "1": 1.13,
+     "X": 6.0,
+     "2": 48.0
+    },
+    "totals": {
+     "1.5": {
+      "over": 2.93,
+      "under": 1.44
+     },
+     "2.0": {
+      "over": 10.2,
+      "under": 1.05
+     },
+     "2.5": {
+      "over": 13.1,
+      "under": 1.02
+     },
+     "1.75": {
+      "over": 4.04,
+      "under": 1.24
+     },
+     "2.25": {
+      "over": 11.9,
+      "under": 1.03
+     },
+     "0.5": {
+      "over": 4.74,
       "under": 1.19
      }
     }
    }
   },
-  "s9-99.784025943": {
-   "time": "2027-01-01T11:00:00+00:00",
-   "league": "Israel. Liga Alef. North",
-   "home": "Hapoel Ironi Baqa Al-Gharbiyye",
-   "away": "Hapoel Bnei Musmus",
+  "s9-99.784059982": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "markets": {
+    "totals": {
+     "7.5": {
+      "over": 2.74,
+      "under": 1.49
+     },
+     "8.0": {
+      "over": 8.45,
+      "under": 1.07
+     },
+     "8.5": {
+      "over": 11.5,
+      "under": 1.03
+     },
+     "7.75": {
+      "over": 3.71,
+      "under": 1.27
+     },
+     "8.25": {
+      "over": 10.0,
+      "under": 1.05
+     },
+     "0.5": {
+      "over": 9.33,
+      "under": 1.06
+     }
+    }
+   }
+  },
+  "s9-99.784062166": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
    "markets": {
     "1x2": {
-     "1": 4.03,
-     "X": 1.59,
-     "2": 4.93
+     "1": 3.74,
+     "X": 1.48,
+     "2": 8.06
+    },
+    "doubleChance": {
+     "1X": 1.07,
+     "12": 2.57,
+     "X2": 1.24
+    },
+    "totals": {
+     "4.5": {
+      "over": 2.44,
+      "under": 1.55
+     },
+     "5.0": {
+      "over": 6.91,
+      "under": 1.1
+     },
+     "5.5": {
+      "over": 9.56,
+      "under": 1.03
+     },
+     "4.75": {
+      "over": 3.34,
+      "under": 1.3
+     },
+     "5.25": {
+      "over": 8.29,
+      "under": 1.08
+     },
+     "2.5": {
+      "over": 6.07,
+      "under": 1.11
+     },
+     "3.5": {
+      "over": 22.0,
+      "under": 1.02
+     },
+     "2.75": {
+      "over": 4.6,
+      "under": 1.2
+     }
+    }
+   }
+  },
+  "s9-99.784062172": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Grimsby Town",
+   "away": "Tranmere Rovers",
+   "markets": {
+    "1x2": {
+     "1": 21.0,
+     "X": 3.47,
+     "2": 1.36
     },
     "totals": {
      "3.5": {
-      "over": 2.22,
-      "under": 1.62
+      "over": 2.09,
+      "under": 1.74
      },
      "4.0": {
-      "over": 5.79,
+      "over": 5.73,
       "under": 1.12
+     },
+     "4.5": {
+      "over": 8.05,
+      "under": 1.06
+     },
+     "3.75": {
+      "over": 2.81,
+      "under": 1.41
+     },
+     "2.5": {
+      "over": 5.62,
+      "under": 1.13
+     },
+     "1.5": {
+      "over": 2.7,
+      "under": 1.44
+     },
+     "2.0": {
+      "over": 9.15,
+      "under": 1.06
+     },
+     "1.75": {
+      "over": 3.64,
+      "under": 1.29
+     },
+     "2.25": {
+      "over": 10.8,
+      "under": 1.04
+     }
+    }
+   }
+  },
+  "s9-99.784062167": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Crewe Alexandra",
+   "away": "Oldham Athletic",
+   "markets": {
+    "1x2": {
+     "1": 41.0,
+     "X": 5.0,
+     "2": 1.17
+    },
+    "totals": {
+     "3.5": {
+      "over": 2.62,
+      "under": 1.49
+     },
+     "4.0": {
+      "over": 7.87,
+      "under": 1.08
+     },
+     "4.5": {
+      "over": 10.6,
+      "under": 1.02
+     },
+     "3.75": {
+      "over": 3.66,
+      "under": 1.26
+     },
+     "4.25": {
+      "over": 9.37,
+      "under": 1.06
+     },
+     "2.5": {
+      "over": 5.3,
+      "under": 1.14
+     },
+     "1.5": {
+      "over": 4.09,
+      "under": 1.22
+     }
+    }
+   }
+  },
+  "s9-99.784062169": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Port Vale",
+   "away": "Fleetwood Town",
+   "markets": {
+    "1x2": {
+     "1": 41.0,
+     "X": 4.33,
+     "2": 1.2
+    },
+    "totals": {
+     "1.5": {
+      "over": 2.44,
+      "under": 1.55
+     },
+     "2.0": {
+      "over": 6.91,
+      "under": 1.1
+     },
+     "2.5": {
+      "over": 9.56,
+      "under": 1.03
+     },
+     "1.75": {
+      "over": 3.34,
+      "under": 1.3
+     },
+     "2.25": {
+      "over": 8.29,
+      "under": 1.08
+     },
+     "0.5": {
+      "over": 3.65,
+      "under": 1.26
+     }
+    }
+   }
+  },
+  "s9-99.784060169": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "markets": {
+    "1x2": {
+     "1": 2.69,
+     "X": 1.74,
+     "2": 10.7
+    },
+    "doubleChance": {
+     "1X": 1.05,
+     "12": 2.09,
+     "X2": 1.45
+    },
+    "totals": {
+     "2.5": {
+      "over": 1.96,
+      "under": 1.9
+     },
+     "3.0": {
+      "over": 5.15,
+      "under": 1.17
+     },
+     "3.5": {
+      "over": 7.3,
+      "under": 1.09
+     },
+     "2.25": {
+      "over": 1.51,
+      "under": 2.57
+     },
+     "2.75": {
+      "over": 2.55,
+      "under": 1.51
+     },
+     "1.5": {
+      "over": 6.14,
+      "under": 1.13
+     },
+     "2.0": {
+      "over": 6.68,
+      "under": 1.11
+     },
+     "1.75": {
+      "over": 3.06,
+      "under": 1.38
+     }
+    }
+   }
+  },
+  "s9-99.784060327": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "markets": {
+    "totals": {
+     "3.5": {
+      "over": 3.65,
+      "under": 1.31
+     },
+     "4.5": {
+      "over": 14.0,
+      "under": 1.02
+     },
+     "3.25": {
+      "over": 2.37,
+      "under": 1.63
+     },
+     "3.75": {
+      "over": 5.42,
+      "under": 1.15
+     },
+     "0.5": {
+      "over": 8.43,
+      "under": 1.07
+     }
+    }
+   }
+  },
+  "s9-99.784059957": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "markets": {
+    "1x2": {
+     "1": 1.01,
+     "X": 41.0,
+     "2": 201.0
+    },
+    "totals": {
+     "2.5": {
+      "over": 2.55,
+      "under": 1.55
+     },
+     "3.0": {
+      "over": 7.43,
+      "under": 1.09
+     },
+     "3.5": {
+      "over": 9.41,
+      "under": 1.06
+     },
+     "2.75": {
+      "over": 3.39,
+      "under": 1.32
+     },
+     "3.25": {
+      "over": 8.88,
+      "under": 1.06
+     },
+     "0.5": {
+      "over": 4.87,
+      "under": 1.18
+     }
+    }
+   }
+  },
+  "s9-99.784062175": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Newport County",
+   "away": "Barnet",
+   "markets": {
+    "1x2": {
+     "1": 1.01,
+     "X": 26.0,
+     "2": 101.0
+    },
+    "totals": {
+     "2.5": {
+      "over": 2.44,
+      "under": 1.55
+     },
+     "3.0": {
+      "over": 6.91,
+      "under": 1.1
+     },
+     "3.5": {
+      "over": 8.05,
+      "under": 1.06
+     },
+     "2.75": {
+      "over": 3.23,
+      "under": 1.32
+     },
+     "0.5": {
+      "over": 4.09,
+      "under": 1.22
+     }
+    }
+   }
+  },
+  "s9-99.784060368": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "Accrington Stanley",
+   "away": "Shrewsbury Town",
+   "markets": {
+    "1x2": {
+     "1": 6.6,
+     "X": 1.35,
+     "2": 5.58
+    },
+    "doubleChance": {
+     "1X": 1.13,
+     "12": 3.04,
+     "X2": 1.1
+    },
+    "totals": {
+     "0.5": {
+      "over": 3.33,
+      "under": 1.33
+     },
+     "1.0": {
+      "over": 12.0,
+      "under": 1.03
+     },
+     "0.75": {
+      "over": 4.64,
+      "under": 1.17
+     }
+    }
+   }
+  },
+  "s9-99.784062163": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "markets": {
+    "1x2": {
+     "1": 41.0,
+     "X": 5.0,
+     "2": 1.17
+    },
+    "totals": {
+     "3.5": {
+      "over": 2.62,
+      "under": 1.49
+     },
+     "4.0": {
+      "over": 7.87,
+      "under": 1.08
+     },
+     "4.5": {
+      "over": 10.0,
+      "under": 1.03
+     },
+     "3.75": {
+      "over": 3.56,
+      "under": 1.27
+     },
+     "4.25": {
+      "over": 9.37,
+      "under": 1.06
+     },
+     "2.5": {
+      "over": 4.82,
+      "under": 1.17
+     },
+     "1.5": {
+      "over": 4.21,
+      "under": 1.21
+     }
+    }
+   }
+  },
+  "s9-99.784062165": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Blackpool",
+   "away": "Doncaster Rovers",
+   "markets": {
+    "1x2": {
+     "1": 1.33,
+     "X": 3.93,
+     "2": 15.7
+    },
+    "totals": {
+     "3.5": {
+      "over": 1.81,
+      "under": 2.0
+     },
+     "4.0": {
+      "over": 3.33,
+      "under": 1.3
+     },
+     "4.5": {
+      "over": 4.47,
+      "under": 1.18
+     },
+     "5.5": {
+      "over": 10.1,
+      "under": 1.03
+     },
+     "3.75": {
+      "over": 2.14,
+      "under": 1.66
+     },
+     "4.25": {
+      "over": 3.96,
+      "under": 1.25
+     },
+     "1.5": {
+      "over": 2.5,
+      "under": 1.51
+     },
+     "2.0": {
+      "over": 7.21,
+      "under": 1.1
+     },
+     "2.5": {
+      "over": 9.66,
+      "under": 1.04
+     },
+     "1.75": {
+      "over": 3.18,
+      "under": 1.36
+     },
+     "2.25": {
+      "over": 8.63,
+      "under": 1.07
+     }
+    }
+   }
+  },
+  "s9-99.784062149": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "Northern Ireland. Championship",
+   "home": "Newington",
+   "away": "Armagh City",
+   "markets": {
+    "1x2": {
+     "1": 10.9,
+     "X": 3.39,
+     "2": 1.44
+    },
+    "totals": {
+     "4.5": {
+      "over": 2.38,
+      "under": 1.58
+     },
+     "5.0": {
+      "over": 5.38,
+      "under": 1.13
+     },
+     "5.5": {
+      "over": 7.36,
+      "under": 1.07
+     },
+     "4.75": {
+      "over": 2.86,
+      "under": 1.39
+     },
+     "5.25": {
+      "over": 6.53,
+      "under": 1.11
+     },
+     "1.5": {
+      "over": 8.06,
+      "under": 1.08
+     },
+     "3.5": {
+      "over": 2.6,
+      "under": 1.48
+     },
+     "4.0": {
+      "over": 7.72,
+      "under": 1.09
+     },
+     "3.75": {
+      "over": 3.45,
+      "under": 1.31
+     },
+     "4.25": {
+      "over": 9.26,
+      "under": 1.06
+     }
+    }
+   }
+  },
+  "s9-99.784059984": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "markets": {
+    "1x2": {
+     "1": 48.0,
+     "X": 5.5,
+     "2": 1.14
+    },
+    "totals": {
+     "1.5": {
+      "over": 2.55,
+      "under": 1.55
+     },
+     "2.0": {
+      "over": 7.43,
+      "under": 1.09
+     },
+     "2.5": {
+      "over": 11.5,
+      "under": 1.03
+     },
+     "1.75": {
+      "over": 3.39,
+      "under": 1.32
+     },
+     "2.25": {
+      "over": 8.88,
+      "under": 1.06
+     },
+     "0.5": {
+      "over": 4.31,
+      "under": 1.22
+     }
+    }
+   }
+  },
+  "s9-99.784064507": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "Ghana. Division 1",
+   "home": "7th Wave",
+   "away": "Attram De Visser",
+   "markets": {
+    "totals": {
+     "4.5": {
+      "over": 2.53,
+      "under": 1.49
+     },
+     "5.5": {
+      "over": 7.21,
+      "under": 1.08
+     },
+     "3.5": {
+      "over": 4.38,
+      "under": 1.19
+     },
+     "1.5": {
+      "over": 4.22,
+      "under": 1.2
+     }
+    }
+   }
+  },
+  "s9-99.784060190": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "markets": {
+    "1x2": {
+     "1": 4.28,
+     "X": 1.59,
+     "2": 5.53
+    },
+    "doubleChance": {
+     "1X": 1.15,
+     "12": 2.35,
+     "X2": 1.22
+    },
+    "totals": {
+     "2.5": {
+      "over": 2.55,
+      "under": 1.55
+     },
+     "3.0": {
+      "over": 6.22,
+      "under": 1.12
+     },
+     "3.5": {
+      "over": 9.58,
+      "under": 1.06
+     },
+     "2.75": {
+      "over": 3.33,
+      "under": 1.33
+     },
+     "3.25": {
+      "over": 7.57,
+      "under": 1.09
+     },
+     "1.5": {
+      "over": 4.32,
+      "under": 1.22
+     }
+    }
+   }
+  },
+  "s9-99.784060229": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Wrexham",
+   "away": "Bolton Wanderers",
+   "markets": {
+    "1x2": {
+     "1": 32.0,
+     "X": 4.33,
+     "2": 1.21
+    },
+    "totals": {
+     "3.5": {
+      "over": 2.26,
+      "under": 1.69
+     },
+     "4.0": {
+      "over": 5.51,
+      "under": 1.15
+     },
+     "4.5": {
+      "over": 9.41,
+      "under": 1.06
+     },
+     "3.75": {
+      "over": 3.13,
+      "under": 1.37
+     },
+     "4.25": {
+      "over": 6.71,
+      "under": 1.1
+     },
+     "2.5": {
+      "over": 4.31,
+      "under": 1.22
+     },
+     "1.5": {
+      "over": 3.34,
+      "under": 1.33
+     }
+    }
+   }
+  },
+  "s9-99.784062174": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League Two",
+   "home": "York City",
+   "away": "Salford City",
+   "markets": {
+    "1x2": {
+     "1": 36.0,
+     "X": 4.33,
+     "2": 1.22
+    },
+    "totals": {
+     "3.5": {
+      "over": 2.36,
+      "under": 1.59
+     },
+     "4.0": {
+      "over": 6.21,
+      "under": 1.12
+     },
+     "4.5": {
+      "over": 8.74,
+      "under": 1.05
+     },
+     "3.75": {
+      "over": 3.08,
+      "under": 1.34
+     },
+     "4.25": {
+      "over": 7.5,
+      "under": 1.09
+     },
+     "2.5": {
+      "over": 4.82,
+      "under": 1.17
+     },
+     "1.5": {
+      "over": 3.4,
+      "under": 1.3
+     }
+    }
+   }
+  },
+  "s9-99.784060226": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "markets": {
+    "1x2": {
+     "1": 81.0,
+     "X": 8.0,
+     "2": 1.09
+    },
+    "totals": {
+     "3.5": {
+      "over": 3.3,
+      "under": 1.37
+     },
+     "4.0": {
+      "over": 10.8,
+      "under": 1.04
+     },
+     "4.5": {
+      "over": 13.8,
+      "under": 1.02
+     },
+     "3.75": {
+      "over": 4.43,
+      "under": 1.21
+     },
+     "4.25": {
+      "over": 12.6,
+      "under": 1.02
+     },
+     "2.5": {
+      "over": 4.74,
+      "under": 1.19
+     },
+     "1.5": {
+      "over": 6.6,
+      "under": 1.11
+     }
+    }
+   }
+  },
+  "s9-99.784060548": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. Championship",
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "markets": {
+    "1x2": {
+     "1": 3.9,
+     "X": 1.5,
+     "2": 6.76
+    },
+    "totals": {
+     "4.5": {
+      "over": 2.55,
+      "under": 1.55
+     },
+     "5.0": {
+      "over": 6.68,
+      "under": 1.11
+     },
+     "5.5": {
+      "over": 9.41,
+      "under": 1.06
+     },
+     "4.75": {
+      "over": 3.28,
+      "under": 1.34
+     },
+     "5.25": {
+      "over": 8.04,
+      "under": 1.08
+     },
+     "1.5": {
+      "over": 5.21,
+      "under": 1.16
+     },
+     "3.5": {
+      "over": 3.58,
+      "under": 1.3
+     }
+    }
+   }
+  },
+  "s9-99.784063307": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "Ghana. Division 1",
+   "home": "Ebiemo Nzema",
+   "away": "Sefwi All Stars",
+   "markets": {
+    "1x2": {
+     "1": 10.0,
+     "X": 10.0,
+     "2": 1.01
+    },
+    "doubleChance": {
+     "1X": 9.0,
+     "12": 10.0,
+     "X2": 10.0
+    },
+    "totals": {
+     "2.5": {
+      "over": 2.77,
+      "under": 1.37
+     }
+    }
+   }
+  },
+  "s9-99.784062164": {
+   "time": "2027-01-01T15:00:00+00:00",
+   "league": "England. League One",
+   "home": "Sheffield Wednesday",
+   "away": "Huddersfield Town",
+   "markets": {
+    "1x2": {
+     "1": 6.4,
+     "X": 1.35,
+     "2": 5.79
+    },
+    "doubleChance": {
+     "1X": 1.12,
+     "12": 3.06,
+     "X2": 1.1
+    },
+    "totals": {
+     "2.5": {
+      "over": 3.12,
+      "under": 1.37
+     },
+     "3.5": {
+      "over": 11.2,
+      "under": 1.02
+     },
+     "2.75": {
+      "over": 4.36,
+      "under": 1.19
+     },
+     "1.5": {
+      "over": 5.15,
+      "under": 1.15
+     }
+    }
+   }
+  },
+  "s9-99.784064925": {
+   "time": "2027-01-01T15:00:01+00:00",
+   "league": "Ghana. Regional League",
+   "home": "Decide",
+   "away": "Medi Accra",
+   "markets": {
+    "totals": {
+     "1.5": {
+      "over": 2.1,
+      "under": 1.73
+     },
+     "2.0": {
+      "over": 4.77,
+      "under": 1.16
+     },
+     "2.5": {
+      "over": 6.57,
+      "under": 1.08
+     },
+     "1.75": {
+      "over": 2.77,
+      "under": 1.45
+     },
+     "2.25": {
+      "over": 5.8,
+      "under": 1.11
+     },
+     "0.5": {
+      "over": 3.27,
+      "under": 1.31
+     }
+    }
+   }
+  },
+  "s9-99.784068766": {
+   "time": "2027-01-01T15:30:01+00:00",
+   "league": "Ghana. Regional League",
+   "home": "Dansoman Liberty Sporting Academy",
+   "away": "Gbawe Youth",
+   "markets": {
+    "1x2": {
+     "1": 1.23,
+     "X": 4.81,
+     "2": 11.0
+    },
+    "totals": {
+     "3.5": {
+      "over": 1.26,
+      "under": 3.14
+     },
+     "4.0": {
+      "over": 1.47,
+      "under": 2.33
+     },
+     "4.5": {
+      "over": 2.02,
+      "under": 1.69
+     },
+     "5.0": {
+      "over": 2.92,
+      "under": 1.3
+     },
+     "5.5": {
+      "over": 3.49,
+      "under": 1.19
+     },
+     "3.75": {
+      "over": 1.34,
+      "under": 2.73
+     },
+     "4.25": {
+      "over": 1.76,
+      "under": 1.93
+     },
+     "4.75": {
+      "over": 2.3,
+      "under": 1.48
+     },
+     "5.25": {
+      "over": 3.14,
+      "under": 1.24
+     },
+     "1.75": {
+      "over": 1.34,
+      "under": 2.73
+     },
+     "2.25": {
+      "over": 1.76,
+      "under": 1.93
+     },
+     "2.75": {
+      "over": 2.3,
+      "under": 1.48
+     },
+     "3.25": {
+      "over": 3.14,
+      "under": 1.24
+     },
+     "1.5": {
+      "over": 1.26,
+      "under": 3.14
+     },
+     "2.0": {
+      "over": 1.47,
+      "under": 2.33
+     },
+     "2.5": {
+      "over": 2.02,
+      "under": 1.69
+     },
+     "3.0": {
+      "over": 2.92,
+      "under": 1.3
+     },
+     "0.5": {
+      "over": 2.34,
+      "under": 1.52
+     },
+     "1.0": {
+      "over": 6.15,
+      "under": 1.03
+     },
+     "0.75": {
+      "over": 3.16,
+      "under": 1.26
+     }
+    }
+   }
+  },
+  "s9-99.784072603": {
+   "time": "2027-01-01T16:00:00+00:00",
+   "league": "Qatar Emir Cup",
+   "home": "Al Kharaitiyat",
+   "away": "Al Waab",
+   "markets": {
+    "1x2": {
+     "1": 7.34,
+     "X": 3.67,
+     "2": 1.51
+    },
+    "doubleChance": {
+     "1X": 2.46,
+     "12": 1.26,
+     "X2": 1.08
+    },
+    "totals": {
+     "1.5": {
+      "over": 1.18,
+      "under": 4.5
+     },
+     "2.0": {
+      "over": 1.34,
+      "under": 3.08
+     },
+     "2.5": {
+      "over": 2.01,
+      "under": 1.8
+     },
+     "3.0": {
+      "over": 2.82,
+      "under": 1.4
+     },
+     "3.5": {
+      "over": 3.43,
+      "under": 1.29
      },
      "4.5": {
       "over": 7.36,
       "under": 1.07
      },
-     "3.75": {
-      "over": 2.98,
-      "under": 1.37
-     },
-     "4.25": {
-      "over": 6.6,
-      "under": 1.09
-     },
-     "0.5": {
-      "over": 3.48,
-      "under": 1.28
-     },
-     "1.5": {
-      "over": 11.0,
+     "5.5": {
+      "over": 11.9,
       "under": 1.02
-     }
-    }
-   }
-  },
-  "s9-99.784025944": {
-   "time": "2027-01-01T11:00:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Beitar Petah Tikva",
-   "away": "Hapoel Hod HaSharon",
-   "markets": {
-    "1x2": {
-     "1": 29.0,
-     "X": 8.01,
-     "2": 1.09
-    },
-    "totals": {
-     "2.5": {
-      "over": 2.26,
-      "under": 1.59
-     },
-     "3.0": {
-      "over": 5.53,
-      "under": 1.13
-     },
-     "3.5": {
-      "over": 7.28,
-      "under": 1.08
-     },
-     "2.75": {
-      "over": 2.93,
-      "under": 1.38
-     },
-     "0.5": {
-      "over": 5.35,
-      "under": 1.14
-     }
-    }
-   }
-  },
-  "s9-99.784035395": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Tishreen",
-   "away": "Al-Wahda Damascus",
-   "markets": {
-    "1x2": {
-     "1": 8.47,
-     "X": 4.18,
-     "2": 1.39
-    },
-    "doubleChance": {
-     "1X": 2.8,
-     "12": 1.19,
-     "X2": 1.05
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.21,
-      "under": 4.29
-     },
-     "2.0": {
-      "over": 1.33,
-      "under": 3.17
-     },
-     "2.5": {
-      "over": 1.95,
-      "under": 1.82
-     },
-     "3.0": {
-      "over": 3.09,
-      "under": 1.34
-     },
-     "3.5": {
-      "over": 3.86,
-      "under": 1.24
-     },
-     "4.0": {
-      "over": 6.87,
-      "under": 1.08
      },
      "1.75": {
-      "over": 3.68,
-      "under": 1.23
+      "over": 1.3,
+      "under": 3.57
      },
      "2.25": {
       "over": 1.64,
-      "under": 2.21
+      "under": 2.17
      },
      "2.75": {
-      "over": 2.29,
-      "under": 1.55
+      "over": 2.22,
+      "under": 1.62
      },
-     "3.25": {
-      "over": 3.44,
-      "under": 1.26
+     "3.75": {
+      "over": 5.49,
+      "under": 1.15
      },
      "0.5": {
-      "over": 1.68,
-      "under": 2.14
+      "over": 1.69,
+      "under": 2.13
      },
      "1.0": {
-      "over": 2.98,
-      "under": 1.36
+      "over": 2.9,
+      "under": 1.41
      },
      "0.75": {
-      "over": 2.0,
-      "under": 1.72
+      "over": 2.04,
+      "under": 1.78
      },
      "1.25": {
-      "over": 3.56,
-      "under": 1.23
+      "over": 3.64,
+      "under": 1.29
      }
     }
    }
   },
-  "s9-99.784035758": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Homs Al Fidaa",
-   "away": "Al-Karamah",
+  "s9-99.784072601": {
+   "time": "2027-01-01T16:00:00+00:00",
+   "league": "Mauritania. Championnat D1",
+   "home": "Pompier",
+   "away": "Kaedi",
+   "markets": {
+    "totals": {
+     "3.5": {
+      "over": 1.18,
+      "under": 4.61
+     },
+     "4.0": {
+      "over": 1.33,
+      "under": 3.14
+     },
+     "4.5": {
+      "over": 1.84,
+      "under": 1.9
+     },
+     "5.0": {
+      "over": 2.76,
+      "under": 1.42
+     },
+     "5.5": {
+      "over": 3.76,
+      "under": 1.25
+     },
+     "6.5": {
+      "over": 7.38,
+      "under": 1.07
+     },
+     "7.5": {
+      "over": 11.2,
+      "under": 1.02
+     },
+     "3.75": {
+      "over": 1.28,
+      "under": 3.48
+     },
+     "4.25": {
+      "over": 1.6,
+      "under": 2.26
+     },
+     "4.75": {
+      "over": 2.14,
+      "under": 1.66
+     },
+     "5.25": {
+      "over": 3.64,
+      "under": 1.26
+     },
+     "5.75": {
+      "over": 5.66,
+      "under": 1.12
+     },
+     "0.5": {
+      "over": 2.21,
+      "under": 1.62
+     },
+     "1.0": {
+      "over": 5.62,
+      "under": 1.12
+     },
+     "1.5": {
+      "over": 6.77,
+      "under": 1.09
+     },
+     "2.5": {
+      "over": 12.6,
+      "under": 1.02
+     },
+     "0.75": {
+      "over": 2.86,
+      "under": 1.42
+     },
+     "1.25": {
+      "over": 6.95,
+      "under": 1.1
+     }
+    }
+   }
+  },
+  "s9-99.784072602": {
+   "time": "2027-01-01T16:00:00+00:00",
+   "league": "Northern Ireland. Championship",
+   "home": "Newry City AFC",
+   "away": "Rathfriland Rangers",
    "markets": {
     "1x2": {
-     "1": 3.0,
-     "X": 2.45,
-     "2": 3.0
+     "1": 3.22,
+     "X": 3.16,
+     "2": 2.26
+    },
+    "doubleChance": {
+     "1X": 1.61,
+     "12": 1.34,
+     "X2": 1.33
+    },
+    "totals": {
+     "1.5": {
+      "over": 1.15,
+      "under": 5.0
+     },
+     "2.0": {
+      "over": 1.24,
+      "under": 4.05
+     },
+     "2.5": {
+      "over": 1.81,
+      "under": 2.0
+     },
+     "3.0": {
+      "over": 2.42,
+      "under": 1.53
+     },
+     "3.5": {
+      "over": 2.97,
+      "under": 1.37
+     },
+     "4.0": {
+      "over": 5.81,
+      "under": 1.14
+     },
+     "4.5": {
+      "over": 6.23,
+      "under": 1.1
+     },
+     "5.5": {
+      "over": 11.2,
+      "under": 1.02
+     },
+     "1.75": {
+      "over": 6.12,
+      "under": 1.1
+     },
+     "2.25": {
+      "over": 1.49,
+      "under": 2.5
+     },
+     "2.75": {
+      "over": 2.01,
+      "under": 1.81
+     },
+     "3.25": {
+      "over": 2.76,
+      "under": 1.42
+     },
+     "3.75": {
+      "over": 3.87,
+      "under": 1.26
+     },
+     "0.5": {
+      "over": 1.29,
+      "under": 3.5
+     },
+     "1.0": {
+      "over": 1.55,
+      "under": 2.44
+     },
+     "0.75": {
+      "over": 1.39,
+      "under": 3.01
+     },
+     "1.25": {
+      "over": 1.91,
+      "under": 1.89
+     }
+    }
+   }
+  },
+  "s9-99.784074819": {
+   "time": "2027-01-01T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Mighty Blackpool",
+   "away": "Diamond Stars",
+   "markets": {
+    "1x2": {
+     "1": 2.97,
+     "X": 2.46,
+     "2": 2.97
     },
     "doubleChance": {
      "1X": 1.35,
@@ -249,7864 +1667,216 @@
     },
     "totals": {
      "0.5": {
-      "over": 1.26,
-      "under": 3.6
-     },
-     "1.0": {
-      "over": 1.46,
-      "under": 2.54
-     },
-     "1.5": {
-      "over": 2.26,
-      "under": 1.61
-     },
-     "2.0": {
-      "over": 3.74,
-      "under": 1.25
-     },
-     "2.5": {
-      "over": 4.78,
-      "under": 1.18
-     },
-     "3.0": {
-      "over": 8.96,
-      "under": 1.05
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 3.2
-     },
-     "1.25": {
-      "over": 1.86,
-      "under": 1.9
-     },
-     "1.75": {
-      "over": 2.74,
-      "under": 1.4
-     }
-    }
-   }
-  },
-  "s9-99.784035331": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Al Nawair",
-   "away": "Qamislo sport",
-   "markets": {
-    "1x2": {
-     "1": 2.47,
-     "X": 2.46,
-     "2": 3.61
-    },
-    "doubleChance": {
-     "1X": 1.23,
-     "12": 1.47,
-     "X2": 1.46
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.26,
-      "under": 3.64
-     },
-     "1.0": {
-      "over": 1.45,
-      "under": 2.57
-     },
-     "1.5": {
-      "over": 2.23,
-      "under": 1.63
-     },
-     "2.0": {
-      "over": 3.68,
-      "under": 1.25
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 3.23
-     },
-     "1.25": {
-      "over": 1.85,
-      "under": 1.91
-     },
-     "1.75": {
-      "over": 2.71,
-      "under": 1.41
-     }
-    }
-   }
-  },
-  "s9-99.784035303": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Al-Foutoua Deir ez-Zor",
-   "away": "Al-Talia",
-   "markets": {
-    "1x2": {
-     "1": 1.48,
-     "X": 3.74,
-     "2": 7.39
-    },
-    "doubleChance": {
-     "1X": 1.06,
-     "12": 1.24,
-     "X2": 2.48
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.26,
-      "under": 3.64
-     },
-     "2.0": {
-      "over": 1.45,
-      "under": 2.57
-     },
-     "2.5": {
-      "over": 2.23,
-      "under": 1.63
-     },
-     "3.0": {
-      "over": 3.68,
-      "under": 1.25
-     },
-     "3.5": {
-      "over": 4.72,
-      "under": 1.18
-     },
-     "4.0": {
-      "over": 8.82,
-      "under": 1.05
-     },
-     "1.75": {
-      "over": 1.3,
-      "under": 3.23
-     },
-     "2.25": {
-      "over": 1.85,
-      "under": 1.91
-     },
-     "2.75": {
-      "over": 2.71,
-      "under": 1.41
-     },
-     "0.5": {
-      "over": 1.68,
-      "under": 2.14
-     },
-     "1.0": {
-      "over": 2.98,
-      "under": 1.36
-     },
-     "0.75": {
-      "over": 2.0,
-      "under": 1.72
-     },
-     "1.25": {
-      "over": 3.56,
-      "under": 1.23
-     }
-    }
-   }
-  },
-  "s9-99.784035713": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Al-Hurriya",
-   "away": "Al-Jaish Damascus",
-   "markets": {
-    "1x2": {
-     "1": 1.61,
-     "X": 3.02,
-     "2": 7.93
-    },
-    "doubleChance": {
-     "1X": 1.06,
-     "12": 1.34,
-     "X2": 2.17
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.19,
-      "under": 4.33
-     },
-     "1.0": {
-      "over": 1.34,
-      "under": 3.1
-     },
-     "1.5": {
-      "over": 1.94,
-      "under": 1.8
-     },
-     "2.0": {
-      "over": 2.92,
-      "under": 1.38
-     },
-     "2.5": {
-      "over": 3.98,
-      "under": 1.22
-     },
-     "3.5": {
-      "over": 7.82,
-      "under": 1.06
-     },
-     "0.75": {
-      "over": 1.26,
-      "under": 3.66
-     },
-     "1.25": {
-      "over": 1.64,
-      "under": 2.18
-     },
-     "1.75": {
-      "over": 2.28,
-      "under": 1.58
-     },
-     "2.25": {
-      "over": 3.38,
-      "under": 1.3
-     },
-     "2.75": {
-      "over": 5.13,
-      "under": 1.14
-     }
-    }
-   }
-  },
-  "s9-99.784035712": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Jordan Cup U20",
-   "home": "Al Ahli Amman U20",
-   "away": "Shabab Al Ordon Al Quadisiya U20",
-   "markets": {
-    "1x2": {
-     "1": 2.61,
-     "X": 3.0,
-     "2": 2.74
-    },
-    "doubleChance": {
-     "1X": 1.41,
-     "12": 1.34,
-     "X2": 1.44
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.15,
-      "under": 4.95
-     },
-     "1.5": {
-      "over": 1.67,
-      "under": 2.13
-     },
-     "2.5": {
-      "over": 2.74,
-      "under": 1.42
-     },
-     "3.5": {
-      "over": 4.79,
-      "under": 1.16
-     },
-     "1.75": {
-      "over": 1.88,
-      "under": 1.86
-     }
-    }
-   }
-  },
-  "s9-99.784036392": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Jordan Cup U20",
-   "home": "Ittihad Al-Ramtha U20",
-   "away": "Al-Jazeera Amman U20",
-   "markets": {
-    "1x2": {
-     "1": 26.0,
-     "X": 16.8,
-     "2": 1.02
-    },
-    "totals": {
-     "3.5": {
-      "over": 1.08,
-      "under": 6.92
-     },
-     "4.5": {
-      "over": 1.42,
-      "under": 2.74
-     },
-     "5.0": {
-      "over": 1.74,
-      "under": 2.03
-     },
-     "5.5": {
-      "over": 2.31,
-      "under": 1.57
-     },
-     "6.5": {
-      "over": 4.15,
-      "under": 1.21
-     },
-     "7.5": {
-      "over": 7.77,
-      "under": 1.06
-     },
-     "0.5": {
-      "over": 1.64,
-      "under": 2.17
-     },
-     "1.5": {
-      "over": 3.28,
-      "under": 1.31
-     }
-    }
-   }
-  },
-  "s9-99.784035710": {
-   "time": "2027-01-01T12:00:00+00:00",
-   "league": "Jordan Cup U20",
-   "home": "Al-Wehdat U20",
-   "away": "Madaris Al Khader U20",
-   "markets": {
-    "1x2": {
-     "1": 6.82,
-     "X": 4.44,
-     "2": 1.41
-    },
-    "doubleChance": {
-     "1X": 2.71,
-     "12": 1.18,
-     "X2": 1.08
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.18,
-      "under": 4.48
-     },
-     "2.5": {
-      "over": 1.69,
-      "under": 2.1
-     },
-     "3.5": {
-      "over": 2.68,
-      "under": 1.44
-     },
-     "4.5": {
-      "over": 4.4,
-      "under": 1.19
-     },
-     "2.75": {
-      "over": 1.92,
-      "under": 1.82
-     },
-     "0.5": {
-      "over": 1.67,
-      "under": 2.13
-     }
-    }
-   }
-  },
-  "s9-99.784036054": {
-   "time": "2027-01-01T12:05:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Omran FC",
-   "away": "Al Asyah",
-   "markets": {
-    "1x2": {
-     "1": 4.25,
-     "X": 3.45,
-     "2": 1.86
-    },
-    "doubleChance": {
-     "1X": 1.9,
-     "12": 1.29,
-     "X2": 1.21
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.13,
-      "under": 5.33
-     },
-     "2.0": {
-      "over": 1.22,
-      "under": 3.98
-     },
-     "2.5": {
-      "over": 1.72,
-      "under": 2.12
-     },
-     "3.0": {
-      "over": 2.46,
-      "under": 1.55
-     },
-     "3.5": {
-      "over": 3.17,
-      "under": 1.33
-     },
-     "1.75": {
-      "over": 2.97,
-      "under": 1.4
-     },
-     "2.25": {
-      "over": 6.43,
-      "under": 1.09
-     },
-     "2.75": {
-      "over": 1.97,
-      "under": 1.84
-     },
-     "3.25": {
-      "over": 2.91,
-      "under": 1.41
-     },
-     "0.5": {
-      "over": 1.36,
-      "under": 3.15
-     },
-     "1.0": {
-      "over": 1.8,
-      "under": 2.02
-     },
-     "0.75": {
-      "over": 1.5,
-      "under": 2.58
-     },
-     "1.25": {
-      "over": 2.31,
-      "under": 1.62
-     }
-    }
-   }
-  },
-  "s9-99.784038124": {
-   "time": "2027-01-01T12:15:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al-Shoulla Al Kharj",
-   "away": "Al-Entesar",
-   "markets": {
-    "1x2": {
-     "1": 2.3,
-     "X": 2.85,
-     "2": 3.38
-    },
-    "doubleChance": {
-     "1X": 1.28,
-     "12": 1.38,
-     "X2": 1.56
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.15,
-      "under": 5.0
-     },
-     "1.0": {
-      "over": 1.25,
-      "under": 3.69
-     },
-     "1.5": {
-      "over": 1.69,
-      "under": 2.1
-     },
-     "2.0": {
-      "over": 2.3,
-      "under": 1.58
-     },
-     "2.5": {
-      "over": 2.82,
-      "under": 1.4
-     },
-     "3.5": {
-      "over": 5.9,
-      "under": 1.11
-     },
-     "4.5": {
-      "over": 10.1,
-      "under": 1.03
-     },
-     "0.75": {
-      "over": 2.6,
-      "under": 1.46
-     },
-     "1.25": {
-      "over": 1.47,
-      "under": 2.58
-     },
-     "1.75": {
-      "over": 1.87,
-      "under": 1.87
-     },
-     "2.25": {
-      "over": 2.58,
-      "under": 1.47
-     },
-     "2.75": {
-      "over": 4.16,
-      "under": 1.21
-     }
-    }
-   }
-  },
-  "s9-99.784038173": {
-   "time": "2027-01-01T12:15:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Selmeyah",
-   "away": "Al-Khaldi",
-   "markets": {
-    "1x2": {
-     "1": 1.54,
-     "X": 3.9,
-     "2": 4.88
-    },
-    "doubleChance": {
-     "1X": 1.1,
-     "12": 1.17,
-     "X2": 2.17
-    },
-    "totals": {
-     "2.5": {
-      "over": 1.36,
-      "under": 2.66
-     },
-     "3.0": {
-      "over": 1.7,
-      "under": 2.0
-     },
-     "3.5": {
-      "over": 2.28,
-      "under": 1.49
-     },
-     "4.0": {
-      "over": 3.47,
-      "under": 1.19
-     },
-     "4.5": {
-      "over": 4.27,
-      "under": 1.12
-     },
-     "1.75": {
-      "over": 1.99,
-      "under": 1.71
-     },
-     "2.25": {
-      "over": 3.49,
-      "under": 1.19
-     },
-     "2.75": {
-      "over": 1.48,
-      "under": 2.31
-     },
-     "3.25": {
-      "over": 2.02,
-      "under": 1.7
-     },
-     "3.75": {
-      "over": 2.74,
-      "under": 1.34
-     },
-     "4.25": {
-      "over": 3.87,
-      "under": 1.15
-     },
-     "1.5": {
-      "over": 1.65,
-      "under": 2.09
-     },
-     "2.0": {
-      "over": 2.9,
-      "under": 1.3
-     },
-     "0.5": {
-      "over": 1.26,
-      "under": 3.14
-     },
-     "1.0": {
-      "over": 1.66,
-      "under": 2.06
-     },
-     "0.75": {
-      "over": 1.38,
-      "under": 2.58
-     },
-     "1.25": {
-      "over": 2.13,
-      "under": 1.62
-     }
-    }
-   }
-  },
-  "s9-99.784039507": {
-   "time": "2027-01-01T12:25:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al-Qwarah",
-   "away": "Mudhar",
-   "markets": {
-    "1x2": {
-     "1": 1.88,
-     "X": 3.59,
-     "2": 3.69
-    },
-    "doubleChance": {
-     "1X": 1.24,
-     "12": 1.26,
-     "X2": 1.83
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.05,
-      "under": 8.5
-     },
-     "1.0": {
-      "over": 1.06,
-      "under": 8.12
-     },
-     "1.5": {
-      "over": 1.27,
-      "under": 3.5
-     },
-     "2.0": {
-      "over": 1.5,
-      "under": 2.48
-     },
-     "2.5": {
-      "over": 1.94,
-      "under": 1.8
-     },
-     "3.0": {
-      "over": 2.63,
-      "under": 1.45
-     },
-     "3.5": {
-      "over": 3.13,
-      "under": 1.34
-     },
-     "4.5": {
-      "over": 5.9,
-      "under": 1.11
-     },
-     "5.5": {
-      "over": 9.26,
-      "under": 1.04
-     },
-     "0.75": {
-      "over": 1.7,
-      "under": 2.07
-     },
-     "1.25": {
-      "over": 2.81,
-      "under": 1.4
-     },
-     "1.75": {
-      "over": 1.44,
-      "under": 2.69
-     },
-     "2.25": {
-      "over": 1.73,
-      "under": 2.04
-     },
-     "2.75": {
-      "over": 2.17,
-      "under": 1.64
-     },
-     "3.75": {
-      "over": 4.5,
-      "under": 1.18
-     },
-     "3.25": {
-      "over": 10.5,
-      "under": 1.05
-     }
-    }
-   }
-  },
-  "s9-99.784038834": {
-   "time": "2027-01-01T12:30:00+00:00",
-   "league": "England. Championship",
-   "home": "Millwall",
-   "away": "Wolverhampton Wanderers",
-   "markets": {
-    "1x2": {
-     "1": 3.68,
-     "X": 3.37,
-     "2": 2.11
-    },
-    "doubleChance": {
-     "1X": 1.72,
-     "12": 1.32,
-     "X2": 1.28
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.06,
-      "under": 9.57
-     },
-     "1.0": {
-      "over": 1.08,
-      "under": 8.12
-     },
-     "1.5": {
-      "over": 1.32,
-      "under": 3.41
-     },
-     "2.0": {
-      "over": 1.53,
-      "under": 2.5
-     },
-     "2.5": {
-      "over": 2.06,
-      "under": 1.82
-     },
-     "3.0": {
-      "over": 2.87,
-      "under": 1.42
-     },
-     "3.5": {
-      "over": 3.43,
-      "under": 1.31
-     },
-     "4.0": {
-      "over": 6.82,
-      "under": 1.1
-     },
-     "4.5": {
-      "over": 7.3,
-      "under": 1.09
-     },
-     "5.5": {
-      "over": 12.2,
-      "under": 1.03
-     },
-     "0.75": {
-      "over": 1.65,
-      "under": 2.25
-     },
-     "1.25": {
-      "over": 2.6,
-      "under": 1.5
-     },
-     "1.75": {
-      "over": 4.37,
-      "under": 1.22
-     },
-     "2.25": {
-      "over": 1.76,
-      "under": 2.14
-     },
-     "2.75": {
-      "over": 2.27,
-      "under": 1.63
-     },
-     "3.25": {
-      "over": 3.22,
-      "under": 1.35
-     },
-     "3.75": {
-      "over": 4.56,
-      "under": 1.2
-     },
-     "4.25": {
-      "over": 7.3,
-      "under": 1.09
-     }
-    }
-   }
-  },
-  "s9-99.784040246": {
-   "time": "2027-01-01T12:30:00+00:00",
-   "league": "Ethiopia. Premier League",
-   "home": "Defence Force Addis Ababa",
-   "away": "Adama City",
-   "markets": {
-    "1x2": {
-     "1": 1.4,
-     "X": 4.31,
-     "2": 8.09
-    },
-    "doubleChance": {
-     "1X": 1.06,
-     "12": 1.2,
-     "X2": 2.83
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.2,
-      "under": 4.25
-     },
-     "2.0": {
-      "over": 1.38,
-      "under": 2.9
-     },
-     "2.5": {
-      "over": 1.99,
-      "under": 1.82
-     },
-     "3.0": {
-      "over": 3.0,
-      "under": 1.36
-     },
-     "3.5": {
-      "over": 3.5,
-      "under": 1.27
-     },
-     "4.5": {
-      "over": 7.38,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 11.6,
-      "under": 1.02
-     },
-     "1.75": {
-      "over": 2.3,
-      "under": 1.58
-     },
-     "2.25": {
-      "over": 1.69,
-      "under": 2.17
-     },
-     "2.75": {
-      "over": 2.24,
-      "under": 1.61
-     },
-     "3.75": {
-      "over": 6.17,
-      "under": 1.12
-     },
-     "0.5": {
-      "over": 1.78,
-      "under": 2.0
-     },
-     "1.0": {
-      "over": 3.51,
-      "under": 1.3
-     },
-     "0.75": {
-      "over": 2.19,
-      "under": 1.68
-     },
-     "1.25": {
-      "over": 4.37,
-      "under": 1.22
-     }
-    }
-   }
-  },
-  "s9-99.784040244": {
-   "time": "2027-01-01T12:30:00+00:00",
-   "league": "Ethiopia. Higher League",
-   "home": "Dessie Ketema",
-   "away": "Semien Shewa Debre Birhan",
-   "markets": {
-    "1x2": {
-     "1": 1.8,
-     "X": 3.16,
-     "2": 4.82
-    },
-    "doubleChance": {
-     "1X": 1.15,
-     "12": 1.32,
-     "X2": 1.92
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.5,
-      "under": 2.5
-     },
-     "2.0": {
-      "over": 1.89,
-      "under": 1.85
-     },
-     "0.75": {
-      "over": 1.92,
-      "under": 1.83
-     },
-     "0.5": {
-      "over": 1.61,
-      "under": 2.23
-     }
-    }
-   }
-  },
-  "s9-99.784040245": {
-   "time": "2027-01-01T12:30:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al-Rayyan Ar Rawdah",
-   "away": "Al Ain Al-Atawlah",
-   "markets": {
-    "1x2": {
-     "1": 4.08,
-     "X": 3.51,
-     "2": 1.82
-    },
-    "doubleChance": {
-     "1X": 1.9,
-     "12": 1.26,
-     "X2": 1.21
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.05,
-      "under": 9.0
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 8.76
-     },
-     "1.5": {
-      "over": 1.25,
-      "under": 3.75
-     },
-     "2.0": {
-      "over": 1.48,
-      "under": 2.55
-     },
-     "2.5": {
-      "over": 1.91,
-      "under": 1.83
-     },
-     "3.0": {
-      "over": 2.55,
-      "under": 1.48
-     },
-     "3.5": {
-      "over": 2.97,
-      "under": 1.37
-     },
-     "4.5": {
-      "over": 5.54,
-      "under": 1.13
-     },
-     "5.5": {
-      "over": 9.26,
-      "under": 1.04
-     },
-     "0.75": {
-      "over": 1.6,
-      "under": 2.26
-     },
-     "1.25": {
-      "over": 2.43,
-      "under": 1.52
-     },
-     "1.75": {
-      "over": 3.98,
-      "under": 1.22
-     },
-     "2.25": {
-      "over": 1.7,
-      "under": 2.08
-     },
-     "2.75": {
-      "over": 2.13,
-      "under": 1.67
-     },
-     "3.75": {
-      "over": 4.22,
-      "under": 1.2
-     },
-     "3.25": {
-      "over": 9.33,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.784040248": {
-   "time": "2027-01-01T12:30:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al Qotah",
-   "away": "Al-Nairyah",
-   "markets": {
-    "1x2": {
-     "1": 2.81,
-     "X": 3.34,
-     "2": 2.35
-    },
-    "doubleChance": {
-     "1X": 1.54,
-     "12": 1.29,
-     "X2": 1.39
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.05,
-      "under": 8.5
-     },
-     "1.5": {
-      "over": 1.27,
-      "under": 3.5
-     },
-     "2.0": {
-      "over": 1.5,
-      "under": 2.48
-     },
-     "2.5": {
-      "over": 1.94,
-      "under": 1.8
-     },
-     "3.0": {
-      "over": 2.63,
-      "under": 1.45
-     },
-     "3.5": {
-      "over": 3.13,
-      "under": 1.34
-     },
-     "4.0": {
-      "over": 5.08,
-      "under": 1.14
-     },
-     "4.5": {
-      "over": 5.9,
-      "under": 1.11
-     },
-     "5.5": {
-      "over": 9.26,
-      "under": 1.04
-     },
-     "0.75": {
-      "over": 1.62,
-      "under": 2.21
-     },
-     "1.25": {
-      "over": 2.51,
-      "under": 1.49
-     },
-     "1.75": {
-      "over": 4.35,
-      "under": 1.19
-     },
-     "2.25": {
-      "over": 1.73,
-      "under": 2.04
-     },
-     "2.75": {
-      "over": 2.17,
-      "under": 1.64
-     },
-     "3.25": {
-      "over": 2.83,
-      "under": 1.4
-     },
-     "3.75": {
-      "over": 3.89,
-      "under": 1.23
-     },
-     "4.25": {
-      "over": 5.9,
-      "under": 1.11
-     },
-     "4.75": {
-      "over": 8.58,
-      "under": 1.05
-     },
-     "1.0": {
-      "over": 2.0,
-      "under": 1.76
-     }
-    }
-   }
-  },
-  "s9-99.784040247": {
-   "time": "2027-01-01T12:30:00+00:00",
-   "league": "Ethiopia. Higher League",
-   "home": "Sululta Ketema",
-   "away": "Mekelle 70 Enderta",
-   "markets": {
-    "1x2": {
-     "1": 3.62,
-     "X": 3.1,
-     "2": 2.07
-    },
-    "doubleChance": {
-     "1X": 1.69,
-     "12": 1.33,
-     "X2": 1.25
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.54,
-      "under": 2.38
-     },
-     "1.75": {
-      "over": 1.74,
-      "under": 2.03
-     },
-     "0.5": {
-      "over": 1.76,
-      "under": 2.0
-     }
-    }
-   }
-  },
-  "s9-99.784040996": {
-   "time": "2027-01-01T12:35:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al-Qalah",
-   "away": "Baish Club",
-   "markets": {
-    "1x2": {
-     "1": 2.16,
-     "X": 3.19,
-     "2": 3.29
-    },
-    "doubleChance": {
-     "1X": 1.3,
-     "12": 1.31,
-     "X2": 1.63
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.06,
-      "under": 8.0
-     },
-     "1.0": {
-      "over": 1.08,
-      "under": 7.18
-     },
-     "1.5": {
       "over": 1.29,
       "under": 3.4
      },
-     "2.0": {
-      "over": 1.58,
-      "under": 2.3
-     },
-     "2.5": {
-      "over": 2.13,
-      "under": 1.67
-     },
-     "3.0": {
-      "over": 3.03,
-      "under": 1.35
-     },
-     "3.5": {
-      "over": 3.33,
-      "under": 1.3
-     },
-     "4.5": {
-      "over": 6.23,
-      "under": 1.1
-     },
-     "5.5": {
-      "over": 10.1,
-      "under": 1.03
-     },
-     "0.75": {
+     "1.0": {
       "over": 1.55,
-      "under": 2.37
-     },
-     "1.25": {
-      "over": 2.3,
-      "under": 1.58
-     },
-     "1.75": {
-      "over": 3.98,
-      "under": 1.22
-     },
-     "2.25": {
-      "over": 1.8,
-      "under": 1.95
-     },
-     "2.75": {
-      "over": 2.38,
-      "under": 1.54
-     },
-     "3.75": {
-      "over": 5.03,
-      "under": 1.15
-     },
-     "3.25": {
-      "over": 14.3,
-      "under": 1.02
-     }
-    }
-   }
-  },
-  "s9-99.782715854": {
-   "time": "2027-01-01T12:45:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Watan FC",
-   "away": "Muhayil",
-   "markets": {
-    "1x2": {
-     "1": 2.32,
-     "X": 3.18,
-     "2": 2.65
-    },
-    "doubleChance": {
-     "1X": 1.34,
-     "12": 1.24,
-     "X2": 1.44
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.33,
-      "under": 2.92
-     },
-     "2.0": {
-      "over": 1.59,
-      "under": 2.15
-     },
-     "2.5": {
-      "over": 2.17,
-      "under": 1.58
-     },
-     "3.0": {
-      "over": 3.41,
-      "under": 1.25
-     },
-     "0.5": {
-      "over": 1.34,
-      "under": 2.79
-     },
-     "1.0": {
-      "over": 1.87,
-      "under": 1.79
-     }
-    }
-   }
-  },
-  "s9-99.784042179": {
-   "time": "2027-01-01T12:50:00+00:00",
-   "league": "Saudi Arabia. Saudi Professional League",
-   "home": "Abha",
-   "away": "Al-Fateh Al-Ahsa",
-   "markets": {
-    "1x2": {
-     "1": 1.94,
-     "X": 3.71,
-     "2": 3.71
-    },
-    "doubleChance": {
-     "1X": 1.28,
-     "12": 1.28,
-     "X2": 1.85
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.05,
-      "under": 11.0
+      "under": 2.35
      },
      "1.5": {
-      "over": 1.28,
-      "under": 3.75
-     },
-     "2.0": {
-      "over": 1.42,
-      "under": 2.86
-     },
-     "2.5": {
-      "over": 1.83,
-      "under": 2.0
-     },
-     "3.0": {
-      "over": 2.42,
-      "under": 1.58
-     },
-     "3.5": {
-      "over": 3.18,
-      "under": 1.37
-     },
-     "4.0": {
-      "over": 4.94,
-      "under": 1.18
-     },
-     "4.5": {
-      "over": 5.81,
-      "under": 1.14
-     },
-     "5.5": {
-      "over": 10.6,
-      "under": 1.05
-     },
-     "0.75": {
-      "over": 1.45,
-      "under": 2.81
-     },
-     "1.25": {
-      "over": 2.06,
-      "under": 1.78
-     },
-     "1.75": {
-      "over": 1.34,
-      "under": 3.27
-     },
-     "2.25": {
-      "over": 1.6,
-      "under": 2.38
-     },
-     "2.75": {
-      "over": 2.02,
-      "under": 1.82
-     },
-     "3.25": {
-      "over": 2.64,
-      "under": 1.5
-     },
-     "3.75": {
-      "over": 3.61,
-      "under": 1.29
-     },
-     "4.25": {
-      "over": 5.36,
-      "under": 1.16
-     },
-     "4.75": {
-      "over": 7.7,
-      "under": 1.09
-     },
-     "1.0": {
-      "over": 1.69,
-      "under": 2.21
-     }
-    }
-   }
-  },
-  "s9-99.782427144": {
-   "time": "2027-01-01T12:50:00+00:00",
-   "league": "Saudi Arabia. Saudi Professional League",
-   "home": "Abha",
-   "away": "Al-Fateh Al-Ahsa",
-   "markets": {
-    "1x2": {
-     "1": 1.93,
-     "X": 3.61,
-     "2": 3.64
-    },
-    "doubleChance": {
-     "1X": 1.25,
-     "12": 1.25,
-     "X2": 1.79
-    },
-    "totals": {
-     "1.0": {
-      "over": 1.02,
-      "under": 7.55
-     },
-     "1.5": {
-      "over": 1.2,
-      "under": 3.7
-     },
-     "2.0": {
-      "over": 1.34,
-      "under": 2.91
-     },
-     "2.5": {
-      "over": 1.76,
-      "under": 1.99
-     },
-     "3.0": {
-      "over": 2.28,
-      "under": 1.55
-     },
-     "3.5": {
-      "over": 2.84,
-      "under": 1.35
-     },
-     "4.0": {
-      "over": 4.56,
-      "under": 1.13
-     },
-     "4.5": {
-      "over": 5.24,
-      "under": 1.09
-     },
-     "5.0": {
-      "over": 6.58,
-      "under": 1.04
-     },
-     "5.5": {
-      "over": 6.6,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 7.45,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.4,
-      "under": 2.62
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.66
-     },
-     "1.75": {
-      "over": 2.98,
-      "under": 1.3
-     },
-     "2.25": {
-      "over": 4.9,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.94,
-      "under": 1.78
-     },
-     "3.25": {
-      "over": 2.55,
-      "under": 1.43
-     },
-     "3.75": {
-      "over": 3.36,
-      "under": 1.25
-     },
-     "4.25": {
-      "over": 4.89,
-      "under": 1.11
-     },
-     "4.75": {
-      "over": 6.58,
-      "under": 1.05
-     },
-     "0.5": {
-      "over": 1.28,
-      "under": 3.13
-     }
-    }
-   }
-  },
-  "s9-99.782715856": {
-   "time": "2027-01-01T12:50:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Ghazwa",
-   "away": "Al-Ansar Medina",
-   "markets": {
-    "1x2": {
-     "1": 5.09,
-     "X": 3.47,
-     "2": 1.6
-    },
-    "doubleChance": {
-     "1X": 2.04,
-     "12": 1.2,
-     "X2": 1.09
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.37,
-      "under": 2.75
-     },
-     "2.0": {
-      "over": 1.67,
-      "under": 2.02
-     },
-     "2.5": {
-      "over": 2.28,
-      "under": 1.53
-     },
-     "3.0": {
-      "over": 3.66,
-      "under": 1.22
-     },
-     "0.5": {
-      "over": 1.37,
-      "under": 2.66
-     },
-     "1.0": {
-      "over": 1.97,
-      "under": 1.71
-     }
-    }
-   }
-  },
-  "s9-99.783597165": {
-   "time": "2027-01-01T12:50:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Weg Taif",
-   "away": "Hetten",
-   "markets": {
-    "1x2": {
-     "1": 1.63,
-     "X": 3.42,
-     "2": 4.93
-    },
-    "doubleChance": {
-     "1X": 1.1,
-     "12": 1.21,
-     "X2": 2.0
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.05,
-      "under": 7.85
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.55
-     },
-     "1.5": {
-      "over": 1.31,
-      "under": 2.92
-     },
-     "2.0": {
-      "over": 1.51,
-      "under": 2.26
-     },
-     "2.5": {
-      "over": 2.01,
-      "under": 1.69
-     },
-     "3.0": {
-      "over": 2.78,
-      "under": 1.34
-     },
-     "3.5": {
-      "over": 3.42,
-      "under": 1.23
-     },
-     "4.0": {
-      "over": 5.9,
-      "under": 1.07
-     },
-     "4.5": {
-      "over": 6.5,
-      "under": 1.1
-     },
-     "5.5": {
-      "over": 12.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.55,
-      "under": 2.22
-     },
-     "1.25": {
-      "over": 2.33,
-      "under": 1.5
-     },
-     "1.75": {
-      "over": 1.38,
-      "under": 2.63
-     },
-     "2.25": {
-      "over": 1.75,
-      "under": 1.88
-     },
-     "2.75": {
-      "over": 2.26,
-      "under": 1.51
-     },
-     "3.25": {
-      "over": 3.08,
-      "under": 1.28
-     }
-    }
-   }
-  },
-  "s9-99.782715855": {
-   "time": "2027-01-01T12:50:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Munief",
-   "away": "Al-Sadd Al-Kharj",
-   "markets": {
-    "1x2": {
-     "1": 1.17,
-     "X": 5.39,
-     "2": 14.3
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.22,
-      "under": 3.62
-     },
-     "2.0": {
-      "over": 1.37,
-      "under": 2.74
-     },
-     "2.5": {
-      "over": 1.82,
-      "under": 1.84
-     },
-     "3.0": {
-      "over": 2.55,
-      "under": 1.43
-     },
-     "3.5": {
-      "over": 3.26,
-      "under": 1.27
-     },
-     "0.5": {
-      "over": 1.26,
-      "under": 3.21
-     },
-     "1.0": {
-      "over": 1.63,
-      "under": 2.09
-     }
-    }
-   }
-  },
-  "s9-99.782715857": {
-   "time": "2027-01-01T12:55:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Radwa Yanbu",
-   "away": "Al Majd Yanbu",
-   "markets": {
-    "1x2": {
-     "1": 1.39,
-     "X": 3.81,
-     "2": 7.75
-    },
-    "doubleChance": {
-     "1X": 1.01,
-     "12": 1.16,
-     "X2": 2.5
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.38,
-      "under": 2.73
-     },
-     "2.0": {
-      "over": 1.69,
-      "under": 2.0
-     },
-     "2.5": {
-      "over": 2.3,
-      "under": 1.52
-     },
-     "3.0": {
-      "over": 3.75,
-      "under": 1.21
-     },
-     "0.5": {
-      "over": 1.37,
-      "under": 2.66
-     },
-     "1.0": {
-      "over": 1.97,
-      "under": 1.71
-     }
-    }
-   }
-  },
-  "s9-99.783801840": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Jordan. Shield Cup U21",
-   "home": "Doqara U21",
-   "away": "Al Ramtha U21",
-   "markets": {
-    "1x2": {
-     "1": 3.74,
-     "X": 3.5,
-     "2": 1.8
-    },
-    "doubleChance": {
-     "1X": 1.79,
-     "12": 1.2,
-     "X2": 1.18
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 14.8
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 8.6
-     },
-     "1.5": {
-      "over": 1.21,
-      "under": 3.58
-     },
-     "2.0": {
-      "over": 1.33,
-      "under": 2.81
-     },
-     "2.5": {
-      "over": 1.75,
-      "under": 1.93
-     },
-     "3.0": {
-      "over": 2.24,
-      "under": 1.52
-     },
-     "3.5": {
-      "over": 2.81,
-      "under": 1.33
-     },
-     "4.0": {
-      "over": 4.5,
-      "under": 1.13
-     },
-     "4.5": {
-      "over": 5.5,
-      "under": 1.11
-     },
-     "5.5": {
-      "over": 11.0,
-      "under": 1.03
-     },
-     "0.75": {
-      "over": 1.42,
-      "under": 2.55
-     },
-     "1.25": {
-      "over": 2.05,
-      "under": 1.64
-     },
-     "1.75": {
-      "over": 1.26,
-      "under": 3.2
-     },
-     "2.25": {
-      "over": 1.53,
-      "under": 2.21
-     },
-     "2.75": {
-      "over": 1.91,
-      "under": 1.72
-     },
-     "3.25": {
-      "over": 2.52,
-      "under": 1.41
-     },
-     "3.75": {
-      "over": 3.34,
-      "under": 1.24
-     }
-    }
-   }
-  },
-  "s9-99.783770802": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Israel. Liga Leumit",
-   "home": "Hapoel Kfar Saba",
-   "away": "Maccabi Herzliya",
-   "markets": {
-    "1x2": {
-     "1": 2.08,
-     "X": 3.14,
-     "2": 3.23
-    },
-    "doubleChance": {
-     "1X": 1.25,
-     "12": 1.25,
-     "X2": 1.58
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 8.8
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 7.6
-     },
-     "1.5": {
-      "over": 1.25,
-      "under": 3.28
-     },
-     "2.0": {
-      "over": 1.41,
-      "under": 2.52
-     },
-     "2.5": {
-      "over": 1.86,
-      "under": 1.81
-     },
-     "3.0": {
-      "over": 2.49,
-      "under": 1.42
-     },
-     "3.5": {
-      "over": 3.08,
-      "under": 1.28
-     },
-     "4.0": {
-      "over": 5.2,
-      "under": 1.1
-     },
-     "4.5": {
-      "over": 5.9,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 10.0,
-      "under": 1.04
-     },
-     "0.75": {
-      "over": 1.5,
-      "under": 2.33
-     },
-     "1.25": {
       "over": 2.22,
-      "under": 1.55
-     },
-     "1.75": {
-      "over": 3.28,
-      "under": 1.25
-     },
-     "2.25": {
-      "over": 1.63,
-      "under": 2.03
-     },
-     "2.75": {
-      "over": 2.07,
-      "under": 1.61
-     },
-     "3.25": {
-      "over": 2.78,
-      "under": 1.34
-     },
-     "3.75": {
-      "over": 3.82,
-      "under": 1.19
-     },
-     "4.25": {
-      "over": 5.55,
-      "under": 1.08
-     }
-    }
-   }
-  },
-  "s9-99.782835288": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Al Akhdar",
-   "away": "Al Taawun Ajdabiya",
-   "markets": {
-    "1x2": {
-     "1": 2.23,
-     "X": 3.04,
-     "2": 3.0
-    },
-    "doubleChance": {
-     "1X": 1.28,
-     "12": 1.26,
-     "X2": 1.49
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.43,
-      "under": 2.55
-     },
-     "2.0": {
-      "over": 1.8,
-      "under": 1.86
-     },
-     "2.5": {
-      "over": 2.47,
-      "under": 1.45
-     },
-     "0.5": {
-      "over": 1.41,
-      "under": 2.54
-     },
-     "1.0": {
-      "over": 2.09,
-      "under": 1.63
-     }
-    }
-   }
-  },
-  "s9-99.783770805": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Israel. Liga Leumit",
-   "home": "Maccabi Ahi Nazareth",
-   "away": "Maccabi Yafo Kabilyo",
-   "markets": {
-    "1x2": {
-     "1": 2.18,
-     "X": 3.38,
-     "2": 2.82
-    },
-    "doubleChance": {
-     "1X": 1.32,
-     "12": 1.22,
-     "X2": 1.52
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.03,
-      "under": 10.9
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 8.2
-     },
-     "1.5": {
-      "over": 1.17,
-      "under": 4.0
-     },
-     "2.0": {
-      "over": 1.26,
-      "under": 3.2
-     },
-     "2.5": {
-      "over": 1.62,
-      "under": 2.11
-     },
-     "3.0": {
-      "over": 1.99,
-      "under": 1.66
-     },
-     "3.5": {
-      "over": 2.49,
-      "under": 1.42
-     },
-     "4.0": {
-      "over": 3.78,
-      "under": 1.19
-     },
-     "4.5": {
-      "over": 4.4,
-      "under": 1.14
-     },
-     "5.0": {
-      "over": 7.4,
-      "under": 1.03
-     },
-     "5.5": {
-      "over": 8.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.37,
-      "under": 2.73
-     },
-     "1.25": {
-      "over": 1.93,
-      "under": 1.73
-     },
-     "1.75": {
-      "over": 2.79,
-      "under": 1.34
-     },
-     "2.25": {
-      "over": 1.43,
-      "under": 2.46
-     },
-     "2.75": {
-      "over": 1.76,
-      "under": 1.86
-     },
-     "3.25": {
-      "over": 2.26,
-      "under": 1.51
-     },
-     "3.75": {
-      "over": 2.92,
-      "under": 1.31
-     },
-     "4.25": {
-      "over": 4.1,
-      "under": 1.16
-     },
-     "4.75": {
-      "over": 5.45,
-      "under": 1.09
-     }
-    }
-   }
-  },
-  "s9-99.783739148": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Tanzania. Premier League",
-   "home": "Coastal Union",
-   "away": "Mbeya City",
-   "markets": {
-    "1x2": {
-     "1": 2.16,
-     "X": 2.79,
-     "2": 3.48
-    },
-    "doubleChance": {
-     "1X": 1.22,
-     "12": 1.32,
-     "X2": 1.53
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.06,
-      "under": 6.15
-     },
-     "1.0": {
-      "over": 1.1,
-      "under": 5.1
-     },
-     "1.5": {
-      "over": 1.4,
-      "under": 2.65
-     },
-     "2.0": {
-      "over": 1.66,
-      "under": 1.99
-     },
-     "2.5": {
-      "over": 2.19,
-      "under": 1.54
-     },
-     "3.0": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "3.5": {
-      "over": 3.9,
-      "under": 1.18
-     },
-     "4.0": {
-      "over": 6.7,
-      "under": 1.06
-     },
-     "4.5": {
-      "over": 7.5,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 13.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.69,
-      "under": 1.98
-     },
-     "1.25": {
-      "over": 2.55,
-      "under": 1.42
-     },
-     "1.75": {
-      "over": 1.49,
-      "under": 2.3
-     },
-     "2.25": {
-      "over": 1.94,
-      "under": 1.7
-     },
-     "2.75": {
-      "over": 2.56,
-      "under": 1.4
-     }
-    }
-   }
-  },
-  "s9-99.783394471": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Israel. Liga Leumit",
-   "home": "Bnei Yehuda Tel Aviv",
-   "away": "Hapoel Ironi Acre",
-   "markets": {
-    "1x2": {
-     "1": 1.08,
-     "X": 7.7,
-     "2": 16.0
-    },
-    "doubleChance": {
-     "1X": 1.02,
-     "12": 1.01,
-     "X2": 5.25
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 20.0
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 14.0
-     },
-     "1.5": {
-      "over": 1.03,
-      "under": 7.6
-     },
-     "2.0": {
-      "over": 1.05,
-      "under": 6.55
-     },
-     "2.5": {
-      "over": 1.24,
-      "under": 3.34
-     },
-     "3.0": {
-      "over": 1.35,
-      "under": 2.74
-     },
-     "3.5": {
-      "over": 1.69,
-      "under": 2.01
-     },
-     "4.0": {
-      "over": 2.06,
       "under": 1.62
      },
-     "4.5": {
-      "over": 2.52,
-      "under": 1.41
-     },
-     "5.0": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "5.5": {
-      "over": 4.25,
-      "under": 1.15
-     },
-     "6.0": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 6.9,
-      "under": 1.07
-     },
-     "1.25": {
-      "over": 1.52,
-      "under": 2.28
-     },
-     "1.75": {
-      "over": 2.05,
-      "under": 1.64
-     },
-     "2.25": {
-      "over": 2.98,
-      "under": 1.3
-     },
-     "2.75": {
-      "over": 1.29,
-      "under": 3.05
-     },
-     "3.25": {
-      "over": 1.51,
-      "under": 2.26
-     },
-     "3.75": {
-      "over": 1.82,
-      "under": 1.8
-     },
-     "4.25": {
-      "over": 2.28,
-      "under": 1.5
-     },
-     "4.75": {
-      "over": 2.92,
-      "under": 1.31
-     },
-     "5.25": {
-      "over": 3.95,
-      "under": 1.17
-     },
-     "0.75": {
-      "over": 2.15,
-      "under": 1.6
-     }
-    }
-   }
-  },
-  "s9-99.783766962": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Ethiopia. Premier League. Women",
-   "home": "Mechal (Women)",
-   "away": "Sheger Ketema (Women)",
-   "markets": {
-    "1x2": {
-     "1": 1.48,
-     "X": 3.78,
-     "2": 5.94
-    },
-    "doubleChance": {
-     "1X": 1.06,
-     "12": 1.17,
-     "X2": 2.27
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 8.75
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 7.7
-     },
-     "1.5": {
-      "over": 1.27,
-      "under": 3.14
-     },
      "2.0": {
-      "over": 1.44,
-      "under": 2.42
-     },
-     "2.5": {
-      "over": 1.93,
-      "under": 1.75
-     },
-     "3.0": {
-      "over": 2.66,
-      "under": 1.37
-     },
-     "3.5": {
-      "over": 3.28,
-      "under": 1.25
-     },
-     "4.0": {
-      "over": 5.75,
-      "under": 1.07
-     },
-     "4.5": {
-      "over": 6.0,
-      "under": 1.11
-     },
-     "5.5": {
-      "over": 10.0,
-      "under": 1.04
-     },
-     "0.75": {
-      "over": 1.5,
-      "under": 2.33
-     },
-     "1.25": {
-      "over": 2.26,
-      "under": 1.53
-     },
-     "1.75": {
-      "over": 1.34,
-      "under": 2.78
-     },
-     "2.25": {
-      "over": 1.68,
-      "under": 1.96
-     },
-     "2.75": {
-      "over": 2.17,
-      "under": 1.55
-     },
-     "3.25": {
-      "over": 2.97,
-      "under": 1.3
-     },
-     "3.75": {
-      "over": 4.15,
-      "under": 1.16
-     }
-    }
-   }
-  },
-  "s9-99.783773437": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Israel. Liga Leumit",
-   "home": "Maccabi Kiryat Gat",
-   "away": "Ironi Modiin",
-   "markets": {
-    "1x2": {
-     "1": 1.75,
-     "X": 3.5,
-     "2": 3.98
-    },
-    "doubleChance": {
-     "1X": 1.16,
-     "12": 1.2,
-     "X2": 1.85
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.19,
-      "under": 3.8
-     },
-     "2.0": {
-      "over": 1.3,
-      "under": 2.97
-     },
-     "2.5": {
-      "over": 1.7,
-      "under": 1.99
-     },
-     "3.0": {
-      "over": 2.15,
-      "under": 1.56
-     },
-     "3.5": {
-      "over": 2.7,
-      "under": 1.36
-     },
-     "4.0": {
-      "over": 4.3,
-      "under": 1.15
-     },
-     "4.5": {
-      "over": 4.95,
-      "under": 1.11
-     },
-     "5.0": {
-      "over": 8.8,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 8.0,
-      "under": 1.06
-     },
-     "0.75": {
-      "over": 1.41,
-      "under": 2.59
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.66
-     },
-     "1.75": {
-      "over": 2.98,
-      "under": 1.3
-     },
-     "2.25": {
-      "over": 1.49,
-      "under": 2.3
-     },
-     "2.75": {
-      "over": 1.85,
-      "under": 1.77
-     },
-     "3.25": {
-      "over": 2.43,
-      "under": 1.44
-     },
-     "3.75": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "4.25": {
-      "over": 4.65,
-      "under": 1.12
-     },
-     "4.75": {
-      "over": 6.25,
-      "under": 1.06
-     },
-     "0.5": {
-      "over": 1.29,
-      "under": 3.08
-     },
-     "1.0": {
-      "over": 1.66,
-      "under": 2.05
-     }
-    }
-   }
-  },
-  "s9-99.783771636": {
-   "time": "2027-01-01T13:00:00+00:00",
-   "league": "Israel. Liga Leumit",
-   "home": "Hapoel Ra'anana",
-   "away": "Hapoel Afula",
-   "markets": {
-    "1x2": {
-     "1": 2.06,
-     "X": 3.25,
-     "2": 3.16
-    },
-    "doubleChance": {
-     "1X": 1.26,
-     "12": 1.23,
-     "X2": 1.59
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.03,
-      "under": 10.9
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 8.3
-     },
-     "1.5": {
-      "over": 1.18,
-      "under": 3.9
-     },
-     "2.0": {
-      "over": 1.29,
-      "under": 3.04
-     },
-     "2.5": {
-      "over": 1.69,
-      "under": 2.01
-     },
-     "3.0": {
-      "over": 2.14,
-      "under": 1.57
-     },
-     "3.5": {
-      "over": 2.7,
-      "under": 1.36
-     },
-     "4.0": {
-      "over": 4.3,
-      "under": 1.15
-     },
-     "4.5": {
-      "over": 5.05,
-      "under": 1.1
-     },
-     "5.5": {
-      "over": 8.0,
-      "under": 1.06
-     },
-     "0.75": {
-      "over": 1.41,
-      "under": 2.59
-     },
-     "1.25": {
-      "over": 2.04,
-      "under": 1.65
-     },
-     "1.75": {
-      "over": 2.98,
-      "under": 1.3
-     },
-     "2.25": {
-      "over": 1.48,
-      "under": 2.33
-     },
-     "2.75": {
-      "over": 1.84,
-      "under": 1.78
-     },
-     "3.25": {
-      "over": 2.42,
-      "under": 1.44
-     },
-     "3.75": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "4.25": {
-      "over": 4.7,
-      "under": 1.12
-     },
-     "4.75": {
-      "over": 6.4,
-      "under": 1.05
-     }
-    }
-   }
-  },
-  "s9-99.783797118": {
-   "time": "2027-01-01T13:15:00+00:00",
-   "league": "Qatar Emir Cup",
-   "home": "Muaither",
-   "away": "Al-Mesaimeer",
-   "markets": {
-    "1x2": {
-     "1": 1.82,
-     "X": 3.7,
-     "2": 3.46
-    },
-    "doubleChance": {
-     "1X": 1.22,
-     "12": 1.18,
-     "X2": 1.77
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 13.0
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 8.5
-     },
-     "1.5": {
-      "over": 1.13,
-      "under": 4.5
-     },
-     "2.0": {
-      "over": 1.21,
-      "under": 3.58
-     },
-     "2.5": {
-      "over": 1.53,
-      "under": 2.29
-     },
-     "3.0": {
-      "over": 1.83,
-      "under": 1.79
-     },
-     "3.5": {
-      "over": 2.22,
-      "under": 1.56
-     },
-     "4.0": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.5": {
-      "over": 3.96,
-      "under": 1.17
-     },
-     "5.0": {
-      "over": 6.55,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 7.2,
-      "under": 1.03
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 2.98
-     },
-     "1.25": {
-      "over": 1.82,
-      "under": 1.83
-     },
-     "1.75": {
-      "over": 2.62,
-      "under": 1.4
-     },
-     "2.25": {
-      "over": 4.05,
-      "under": 1.17
-     },
-     "2.75": {
-      "over": 1.64,
-      "under": 2.02
-     },
-     "3.25": {
-      "over": 1.98,
-      "under": 1.67
-     },
-     "3.75": {
-      "over": 2.69,
-      "under": 1.36
-     },
-     "4.25": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "4.75": {
-      "over": 4.9,
-      "under": 1.11
-     }
-    }
-   }
-  },
-  "s9-99.783828726": {
-   "time": "2027-01-01T13:30:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "MC Alger U20",
-   "away": "Azazga U20",
-   "markets": {
-    "1x2": {
-     "1": 1.34,
-     "X": 4.3,
-     "2": 7.7
-    },
-    "doubleChance": {
-     "1X": 1.02,
-     "12": 1.13,
-     "X2": 2.71
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 20.0
-     },
-     "1.5": {
-      "over": 1.16,
-      "under": 4.4
-     },
-     "2.0": {
-      "over": 1.24,
-      "under": 3.34
-     },
-     "2.5": {
-      "over": 1.57,
-      "under": 2.14
-     },
-     "3.0": {
-      "over": 1.91,
-      "under": 1.72
-     },
-     "3.5": {
-      "over": 2.44,
-      "under": 1.47
-     },
-     "4.0": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.5": {
-      "over": 4.2,
-      "under": 1.15
-     },
-     "5.0": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "5.5": {
-      "over": 8.5,
-      "under": 1.05
-     },
-     "0.75": {
-      "over": 1.37,
-      "under": 2.73
-     },
-     "1.25": {
-      "over": 1.92,
-      "under": 1.74
-     },
-     "2.25": {
-      "over": 1.4,
-      "under": 2.56
-     },
-     "2.75": {
-      "over": 1.71,
-      "under": 1.92
-     },
-     "3.25": {
-      "over": 2.15,
-      "under": 1.56
-     },
-     "3.75": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "4.25": {
-      "over": 3.9,
-      "under": 1.18
-     },
-     "1.75": {
-      "over": 2.02,
-      "under": 1.66
-     },
-     "1.0": {
-      "over": 1.58,
-      "under": 2.19
-     }
-    }
-   }
-  },
-  "s9-99.782839501": {
-   "time": "2027-01-01T13:30:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Al-Ittihad Tripoli",
-   "away": "Al-Watan",
-   "markets": {
-    "1x2": {
-     "1": 1.22,
-     "X": 5.0,
-     "2": 11.1
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.21,
-      "under": 3.75
-     },
-     "2.0": {
-      "over": 1.35,
-      "under": 2.84
-     },
-     "2.5": {
-      "over": 1.79,
-      "under": 1.88
-     },
-     "3.0": {
-      "over": 2.46,
-      "under": 1.46
-     },
-     "3.5": {
-      "over": 3.16,
-      "under": 1.29
-     },
-     "0.5": {
-      "over": 1.25,
-      "under": 3.28
-     },
-     "1.0": {
-      "over": 1.59,
-      "under": 2.15
-     }
-    }
-   }
-  },
-  "s9-99.783339443": {
-   "time": "2027-01-01T13:30:00+00:00",
-   "league": "Iraq. Stars League",
-   "home": "Ghaz Al-Shamal",
-   "away": "Diyala",
-   "markets": {
-    "1x2": {
-     "1": 2.16,
-     "X": 2.54,
-     "2": 3.96
-    },
-    "doubleChance": {
-     "1X": 1.16,
-     "12": 1.38,
-     "X2": 1.53
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.1,
-      "under": 5.6
-     },
-     "1.0": {
-      "over": 1.18,
-      "under": 3.86
-     },
-     "1.5": {
-      "over": 1.52,
-      "under": 2.24
-     },
-     "2.0": {
-      "over": 1.96,
-      "under": 1.68
-     },
-     "2.5": {
-      "over": 2.65,
-      "under": 1.4
-     },
-     "3.0": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "3.5": {
-      "over": 4.85,
-      "under": 1.11
-     },
-     "4.0": {
-      "over": 8.9,
-      "under": 1.01
-     },
-     "4.5": {
-      "over": 10.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.91,
-      "under": 1.75
-     },
-     "1.25": {
-      "over": 2.98,
-      "under": 1.3
-     },
-     "1.75": {
-      "over": 1.69,
-      "under": 1.95
-     },
-     "2.25": {
-      "over": 2.28,
-      "under": 1.5
-     },
-     "2.75": {
-      "over": 3.08,
-      "under": 1.28
-     },
-     "3.25": {
-      "over": 4.5,
-      "under": 1.13
-     }
-    }
-   }
-  },
-  "s9-99.783582781": {
-   "time": "2027-01-01T13:30:00+00:00",
-   "league": "Northern Ireland. Championship",
-   "home": "Harland & Wolff Welders",
-   "away": "Glenavon",
-   "markets": {
-    "1x2": {
-     "1": 4.76,
-     "X": 3.95,
-     "2": 1.55
-    },
-    "doubleChance": {
-     "1X": 2.14,
-     "12": 1.15,
-     "X2": 1.1
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 13.0
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 10.0
-     },
-     "1.5": {
-      "over": 1.13,
-      "under": 4.9
-     },
-     "2.0": {
-      "over": 1.15,
-      "under": 4.2
-     },
-     "2.5": {
-      "over": 1.42,
-      "under": 2.49
-     },
-     "3.0": {
-      "over": 1.66,
-      "under": 1.99
-     },
-     "3.5": {
-      "over": 2.08,
-      "under": 1.64
-     },
-     "4.0": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "4.5": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "5.0": {
-      "over": 5.3,
-      "under": 1.09
-     },
-     "5.5": {
-      "over": 6.0,
-      "under": 1.11
-     },
-     "6.5": {
-      "over": 10.0,
-      "under": 1.03
-     },
-     "7.5": {
-      "over": 15.0,
-      "under": 1.01
-     },
-     "1.25": {
-      "over": 1.75,
-      "under": 1.91
-     },
-     "1.75": {
-      "over": 2.4,
-      "under": 1.47
-     },
-     "2.25": {
-      "over": 1.29,
-      "under": 3.04
-     },
-     "2.75": {
-      "over": 1.52,
-      "under": 2.24
-     },
-     "3.25": {
-      "over": 1.85,
-      "under": 1.77
-     },
-     "3.75": {
-      "over": 2.33,
-      "under": 1.48
-     },
-     "4.25": {
-      "over": 3.08,
-      "under": 1.28
-     }
-    }
-   }
-  },
-  "s9-99.783963599": {
-   "time": "2027-01-01T13:30:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Morpeth Town",
-   "away": "Blyth Spartans",
-   "markets": {
-    "1x2": {
-     "1": 1.94,
-     "X": 3.6,
-     "2": 3.34
-    },
-    "doubleChance": {
-     "1X": 1.29,
-     "12": 1.24,
-     "X2": 1.78
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.2,
-      "under": 3.9
-     },
-     "2.0": {
-      "over": 1.32,
-      "under": 3.0
-     },
-     "2.5": {
-      "over": 1.7,
-      "under": 2.03
-     },
-     "3.0": {
-      "over": 2.18,
-      "under": 1.61
-     },
-     "3.5": {
-      "over": 2.75,
-      "under": 1.39
-     },
-     "4.0": {
-      "over": 4.0,
-      "under": 1.19
-     },
-     "4.5": {
-      "over": 5.0,
-      "under": 1.12
-     },
-     "0.5": {
-      "over": 1.31,
-      "under": 3.1
-     },
-     "1.0": {
-      "over": 1.64,
-      "under": 2.13
-     }
-    }
-   }
-  },
-  "s9-99.783980314": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "AB Barika",
-   "away": "CA Bordj Bou Arreridj",
-   "markets": {
-    "1x2": {
-     "1": 2.92,
-     "X": 3.2,
-     "2": 2.2
-    },
-    "doubleChance": {
-     "1X": 1.5,
-     "12": 1.23,
-     "X2": 1.3
-    },
-    "totals": {
-     "2.0": {
-      "over": 1.59,
-      "under": 2.15
-     },
-     "2.5": {
-      "over": 2.17,
-      "under": 1.58
-     },
-     "1.0": {
-      "over": 1.73,
-      "under": 1.94
-     },
-     "1.5": {
-      "over": 2.71,
-      "under": 1.38
-     }
-    }
-   }
-  },
-  "s9-99.783981079": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Amal El Eulma",
-   "away": "Amal Bou Saada",
-   "markets": {
-    "1x2": {
-     "1": 2.29,
-     "X": 3.08,
-     "2": 2.87
-    },
-    "doubleChance": {
-     "1X": 1.31,
-     "12": 1.25,
-     "X2": 1.46
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.4,
-      "under": 2.64
-     },
-     "2.0": {
-      "over": 1.74,
-      "under": 1.93
-     },
-     "2.5": {
-      "over": 2.38,
-      "under": 1.49
-     },
-     "0.5": {
-      "over": 1.34,
-      "under": 2.78
-     },
-     "1.0": {
-      "over": 1.87,
-      "under": 1.79
-     }
-    }
-   }
-  },
-  "s9-99.783982035": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "US Berhoum",
-   "away": "RC Bougaa",
-   "markets": {
-    "1x2": {
-     "1": 12.0,
-     "X": 4.72,
-     "2": 1.23
-    },
-    "doubleChance": {
-     "1X": 3.32,
-     "12": 10.0,
-     "X2": 10.0
-    },
-    "totals": {
-     "2.0": {
-      "over": 1.51,
-      "under": 2.33
-     },
-     "2.5": {
-      "over": 2.03,
-      "under": 1.66
-     },
-     "1.0": {
-      "over": 1.65,
-      "under": 2.05
-     },
-     "1.5": {
-      "over": 2.57,
-      "under": 1.42
-     },
-     "0.5": {
-      "over": 2.32,
-      "under": 1.49
-     }
-    }
-   }
-  },
-  "s9-99.783980535": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "JSM Bejaia",
-   "away": "MC El Eulma",
-   "markets": {
-    "1x2": {
-     "1": 1.76,
-     "X": 3.39,
-     "2": 4.07
-    },
-    "doubleChance": {
-     "1X": 1.15,
-     "12": 1.21,
-     "X2": 1.83
-    },
-    "totals": {
-     "2.0": {
-      "over": 1.58,
-      "under": 2.18
-     },
-     "2.5": {
-      "over": 2.14,
-      "under": 1.6
-     },
-     "1.0": {
-      "over": 1.73,
-      "under": 1.94
-     },
-     "1.5": {
-      "over": 2.71,
-      "under": 1.38
-     },
-     "0.5": {
-      "over": 1.53,
-      "under": 2.22
-     }
-    }
-   }
-  },
-  "s9-99.783979535": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Soummam Sport Sidi Aich",
-   "away": "MB Barika",
-   "markets": {
-    "1x2": {
-     "1": 2.5,
-     "X": 3.1,
-     "2": 2.5
-    },
-    "doubleChance": {
-     "1X": 1.38,
-     "12": 1.25,
-     "X2": 1.38
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.38,
-      "under": 2.73
-     },
-     "2.0": {
-      "over": 1.69,
-      "under": 2.0
-     },
-     "2.5": {
-      "over": 2.3,
-      "under": 1.52
-     },
-     "1.0": {
-      "over": 1.82,
-      "under": 1.84
-     }
-    }
-   }
-  },
-  "s9-99.783981322": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "JS Bordj Menaiel",
-   "away": "Bordj Ghedir",
-   "markets": {
-    "1x2": {
-     "1": 2.48,
-     "X": 2.95,
-     "2": 2.63
-    },
-    "doubleChance": {
-     "1X": 1.35,
-     "12": 1.27,
-     "X2": 1.39
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.48,
-      "under": 2.39
-     },
-     "2.0": {
-      "over": 1.93,
-      "under": 1.74
-     },
-     "2.5": {
-      "over": 2.65,
-      "under": 1.4
-     },
-     "0.5": {
-      "over": 1.39,
-      "under": 2.58
-     },
-     "1.0": {
-      "over": 2.05,
-      "under": 1.65
-     }
-    }
-   }
-  },
-  "s9-99.783981736": {
-   "time": "2027-01-01T13:45:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Chelghoum Laid",
-   "away": "JS Boumerdes",
-   "markets": {
-    "1x2": {
-     "1": 10.7,
-     "X": 2.55,
-     "2": 1.6
-    },
-    "totals": {
-     "2.0": {
-      "over": 1.44,
-      "under": 2.52
-     },
-     "2.5": {
-      "over": 1.93,
-      "under": 1.74
-     },
-     "1.0": {
-      "over": 1.58,
-      "under": 2.17
-     },
-     "1.5": {
-      "over": 2.45,
-      "under": 1.46
-     },
-     "0.5": {
-      "over": 2.32,
-      "under": 1.49
-     }
-    }
-   }
-  },
-  "s9-99.782894760": {
-   "time": "2027-01-01T14:00:00+00:00",
-   "league": "Djibouti. Division 1",
-   "home": "Djibouti Telecom",
-   "away": "Arta",
-   "markets": {
-    "1x2": {
-     "1": 3.1,
-     "X": 3.82,
-     "2": 1.9
-    },
-    "doubleChance": {
-     "1X": 1.69,
-     "12": 1.16,
-     "X2": 1.26
-    },
-    "totals": {
-     "2.5": {
-      "over": 1.49,
-      "under": 2.37
-     },
-     "3.0": {
-      "over": 1.83,
-      "under": 1.83
-     },
-     "3.5": {
-      "over": 2.36,
-      "under": 1.49
-     },
-     "4.0": {
-      "over": 3.6,
-      "under": 1.23
-     },
-     "1.0": {
-      "over": 1.31,
-      "under": 3.06
-     },
-     "1.5": {
-      "over": 1.93,
-      "under": 1.74
-     },
-     "2.0": {
-      "over": 3.12,
-      "under": 1.29
-     }
-    }
-   }
-  },
-  "s9-99.782437336": {
-   "time": "2027-01-01T14:00:00+00:00",
-   "league": "Saudi Arabia. Saudi Professional League",
-   "home": "Neom SC",
-   "away": "Al-Ahli Jeddah",
-   "markets": {
-    "1x2": {
-     "1": 2.99,
-     "X": 3.55,
-     "2": 2.21
-    },
-    "doubleChance": {
-     "1X": 1.61,
-     "12": 1.26,
-     "X2": 1.35
-    },
-    "totals": {
-     "1.0": {
-      "over": 1.02,
-      "under": 7.55
-     },
-     "1.5": {
-      "over": 1.19,
-      "under": 3.8
-     },
-     "2.0": {
-      "over": 1.32,
-      "under": 3.01
-     },
-     "2.5": {
-      "over": 1.71,
-      "under": 2.06
-     },
-     "3.0": {
-      "over": 2.16,
-      "under": 1.61
-     },
-     "3.5": {
-      "over": 2.69,
-      "under": 1.38
-     },
-     "4.0": {
-      "over": 4.16,
-      "under": 1.16
-     },
-     "4.5": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "5.0": {
-      "over": 5.95,
-      "under": 1.06
-     },
-     "5.5": {
-      "over": 6.6,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 7.45,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.38,
-      "under": 2.69
-     },
-     "1.25": {
-      "over": 1.97,
-      "under": 1.7
-     },
-     "1.75": {
-      "over": 2.84,
-      "under": 1.33
-     },
-     "2.25": {
-      "over": 4.55,
-      "under": 1.13
-     },
-     "2.75": {
-      "over": 1.88,
-      "under": 1.84
-     },
-     "3.25": {
-      "over": 2.41,
-      "under": 1.48
-     },
-     "3.75": {
-      "over": 3.16,
-      "under": 1.28
-     },
-     "4.25": {
-      "over": 4.45,
-      "under": 1.14
-     },
-     "4.75": {
-      "over": 5.93,
-      "under": 1.06
-     },
-     "0.5": {
-      "over": 1.26,
-      "under": 3.24
-     }
-    }
-   }
-  },
-  "s9-99.783394983": {
-   "time": "2027-01-01T14:30:00+00:00",
-   "league": "Wales. Premier League",
-   "home": "Briton Ferry",
-   "away": "Haverfordwest County",
-   "markets": {
-    "1x2": {
-     "1": 2.14,
-     "X": 3.2,
-     "2": 3.07
-    },
-    "doubleChance": {
-     "1X": 1.28,
-     "12": 1.25,
-     "X2": 1.55
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 10.2
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 8.3
-     },
-     "1.5": {
-      "over": 1.22,
-      "under": 3.5
-     },
-     "2.0": {
-      "over": 1.36,
-      "under": 2.7
-     },
-     "2.5": {
-      "over": 1.79,
-      "under": 1.88
-     },
-     "3.0": {
-      "over": 2.33,
-      "under": 1.48
-     },
-     "3.5": {
-      "over": 2.92,
-      "under": 1.31
-     },
-     "4.0": {
-      "over": 4.8,
-      "under": 1.12
-     },
-     "4.5": {
-      "over": 5.5,
-      "under": 1.08
-     },
-     "5.0": {
-      "over": 7.7,
-      "under": 1.04
-     },
-     "5.5": {
-      "over": 9.5,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 15.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.44,
-      "under": 2.49
-     },
-     "1.25": {
-      "over": 2.1,
-      "under": 1.61
-     },
-     "1.75": {
-      "over": 3.1,
-      "under": 1.28
-     },
-     "2.25": {
-      "over": 5.1,
-      "under": 1.1
-     },
-     "2.75": {
-      "over": 1.98,
-      "under": 1.67
-     },
-     "3.25": {
-      "over": 2.63,
-      "under": 1.38
-     },
-     "3.75": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.25": {
-      "over": 5.15,
-      "under": 1.1
-     }
-    }
-   }
-  },
-  "s9-99.783740574": {
-   "time": "2027-01-01T14:30:00+00:00",
-   "league": "UAE. Division 2",
-   "home": "Nova Star",
-   "away": "United II",
-   "markets": {
-    "1x2": {
-     "1": 1.29,
-     "X": 5.15,
-     "2": 7.15
-    },
-    "doubleChance": {
-     "1X": 1.03,
-     "12": 1.08,
-     "X2": 2.94
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.06,
-      "under": 8.0
-     },
-     "2.0": {
-      "over": 1.05,
-      "under": 6.75
-     },
-     "2.5": {
-      "over": 1.22,
-      "under": 3.48
-     },
-     "3.0": {
-      "over": 1.32,
-      "under": 2.88
-     },
-     "3.5": {
-      "over": 1.64,
-      "under": 2.08
-     },
-     "4.0": {
-      "over": 1.96,
-      "under": 1.68
-     },
-     "4.5": {
-      "over": 2.41,
-      "under": 1.45
-     },
-     "5.0": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "5.5": {
-      "over": 4.2,
-      "under": 1.17
-     },
-     "1.25": {
-      "over": 1.49,
-      "under": 2.35
-     },
-     "1.75": {
-      "over": 1.98,
-      "under": 1.69
-     },
-     "2.75": {
-      "over": 1.27,
-      "under": 3.14
-     },
-     "3.25": {
-      "over": 1.47,
-      "under": 2.35
-     },
-     "3.75": {
-      "over": 1.76,
-      "under": 1.86
-     },
-     "4.25": {
-      "over": 2.17,
-      "under": 1.55
-     },
-     "4.75": {
-      "over": 2.74,
-      "under": 1.35
-     },
-     "2.25": {
-      "over": 2.0,
-      "under": 1.68
-     },
-     "0.5": {
-      "over": 1.15,
-      "under": 4.7
-     },
-     "1.0": {
-      "over": 1.24,
-      "under": 3.38
-     }
-    }
-   }
-  },
-  "s9-99.783395520": {
-   "time": "2027-01-01T14:30:00+00:00",
-   "league": "Wales. Premier League",
-   "home": "Pen-y-Bont",
-   "away": "Cambrian United",
-   "markets": {
-    "1x2": {
-     "1": 1.24,
-     "X": 5.25,
-     "2": 9.15
-    },
-    "doubleChance": {
-     "1X": 1.04,
-     "12": 1.08,
-     "X2": 3.3
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 15.0
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 11.0
-     },
-     "1.5": {
-      "over": 1.12,
-      "under": 4.75
-     },
-     "2.0": {
-      "over": 1.18,
-      "under": 3.92
-     },
-     "2.5": {
-      "over": 1.46,
-      "under": 2.38
-     },
-     "3.0": {
-      "over": 1.73,
-      "under": 1.9
-     },
-     "3.5": {
-      "over": 2.2,
-      "under": 1.57
-     },
-     "4.0": {
-      "over": 3.04,
-      "under": 1.29
-     },
-     "4.5": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "5.0": {
-      "over": 5.8,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 6.4,
-      "under": 1.05
-     },
-     "6.5": {
-      "over": 10.0,
-      "under": 1.03
-     },
-     "7.5": {
-      "over": 15.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.28,
-      "under": 3.1
-     },
-     "1.25": {
-      "over": 1.77,
-      "under": 1.88
-     },
-     "1.75": {
-      "over": 2.48,
-      "under": 1.44
-     },
-     "2.25": {
-      "over": 3.78,
-      "under": 1.19
-     },
-     "2.75": {
-      "over": 1.57,
-      "under": 2.14
-     },
-     "3.25": {
-      "over": 1.95,
-      "under": 1.69
-     },
-     "3.75": {
-      "over": 2.49,
-      "under": 1.42
-     },
-     "4.25": {
-      "over": 3.28,
-      "under": 1.25
-     },
-     "4.75": {
-      "over": 4.4,
-      "under": 1.14
-     },
-     "5.25": {
-      "over": 6.1,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.784026378": {
-   "time": "2027-01-01T14:30:00+00:00",
-   "league": "Qatar. Division 3",
-   "home": "Al Shaqab",
-   "away": "Al-Arabi Doha II",
-   "markets": {
-    "1x2": {
-     "1": 2.72,
-     "X": 3.62,
-     "2": 2.15
-    },
-    "doubleChance": {
-     "1X": 1.54,
-     "12": 1.18,
-     "X2": 1.35
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 12.0
-     },
-     "1.5": {
-      "over": 1.14,
-      "under": 4.7
-     },
-     "2.0": {
-      "over": 1.16,
-      "under": 4.15
-     },
-     "2.5": {
-      "over": 1.44,
-      "under": 2.43
-     },
-     "3.0": {
-      "over": 1.7,
-      "under": 1.94
-     },
-     "3.5": {
-      "over": 2.17,
-      "under": 1.59
-     },
-     "4.0": {
-      "over": 2.97,
-      "under": 1.3
-     },
-     "4.5": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "5.0": {
-      "over": 5.95,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 6.5,
-      "under": 1.1
-     },
-     "1.25": {
-      "over": 1.77,
-      "under": 1.88
-     },
-     "1.75": {
-      "over": 2.48,
-      "under": 1.44
-     },
-     "2.25": {
-      "over": 1.3,
-      "under": 2.97
-     },
-     "2.75": {
-      "over": 1.54,
-      "under": 2.19
-     },
-     "3.25": {
-      "over": 1.92,
-      "under": 1.71
-     },
-     "3.75": {
-      "over": 2.46,
-      "under": 1.43
-     },
-     "4.25": {
-      "over": 3.28,
-      "under": 1.25
-     },
-     "1.0": {
-      "over": 1.41,
-      "under": 2.55
-     }
-    }
-   }
-  },
-  "s9-99.784041236": {
-   "time": "2027-01-01T14:30:00+00:00",
-   "league": "Qatar. Division 3",
-   "home": "Al Ahli Doha II",
-   "away": "Qatar II",
-   "markets": {
-    "1x2": {
-     "1": 4.12,
-     "X": 4.1,
-     "2": 1.66
-    },
-    "doubleChance": {
-     "1X": 2.12,
-     "12": 1.19,
-     "X2": 1.19
-    },
-    "totals": {
-     "3.5": {
-      "over": 2.2,
-      "under": 1.59
-     }
-    }
-   }
-  },
-  "s9-99.783395523": {
-   "time": "2027-01-01T14:30:00+00:00",
-   "league": "Wales. Premier League",
-   "home": "Flint Town United",
-   "away": "Llandudno",
-   "markets": {
-    "1x2": {
-     "1": 1.79,
-     "X": 3.58,
-     "2": 3.73
-    },
-    "doubleChance": {
-     "1X": 1.19,
-     "12": 1.19,
-     "X2": 1.81
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 13.7
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 10.0
-     },
-     "1.5": {
-      "over": 1.15,
-      "under": 4.25
-     },
-     "2.0": {
-      "over": 1.23,
-      "under": 3.42
-     },
-     "2.5": {
-      "over": 1.58,
-      "under": 2.18
-     },
-     "3.0": {
-      "over": 1.9,
-      "under": 1.73
-     },
-     "3.5": {
-      "over": 2.38,
-      "under": 1.46
-     },
-     "4.0": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.5": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "5.0": {
-      "over": 6.85,
-      "under": 1.04
-     },
-     "5.5": {
-      "over": 7.4,
-      "under": 1.03
-     },
-     "6.5": {
-      "over": 12.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.35,
-      "under": 2.82
-     },
-     "1.25": {
-      "over": 1.86,
-      "under": 1.79
-     },
-     "1.75": {
-      "over": 2.63,
-      "under": 1.38
-     },
-     "2.25": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "2.75": {
-      "over": 1.7,
-      "under": 1.94
-     },
-     "3.25": {
-      "over": 2.15,
-      "under": 1.56
-     },
-     "3.75": {
-      "over": 2.78,
-      "under": 1.34
-     },
-     "4.25": {
-      "over": 3.84,
-      "under": 1.18
-     },
-     "4.75": {
-      "over": 5.1,
-      "under": 1.1
-     }
-    }
-   }
-  },
-  "s9-99.783761413": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "Ethiopia. Higher League",
-   "home": "Yeka",
-   "away": "Arba Minch",
-   "markets": {
-    "1x2": {
-     "1": 2.61,
-     "X": 2.7,
-     "2": 2.71
-    },
-    "doubleChance": {
-     "1X": 1.33,
-     "12": 1.33,
-     "X2": 1.36
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.07,
-      "under": 5.9
-     },
-     "1.0": {
-      "over": 1.13,
-      "under": 4.5
-     },
-     "1.5": {
-      "over": 1.54,
-      "under": 2.27
-     },
-     "2.0": {
-      "over": 1.99,
-      "under": 1.66
-     },
-     "2.5": {
-      "over": 2.69,
-      "under": 1.36
-     },
-     "3.0": {
-      "over": 4.65,
-      "under": 1.12
-     },
-     "3.5": {
-      "over": 5.55,
-      "under": 1.08
-     },
-     "4.5": {
-      "over": 10.0,
-      "under": 1.04
-     },
-     "0.75": {
-      "over": 1.83,
-      "under": 1.82
-     },
-     "1.25": {
-      "over": 3.04,
-      "under": 1.29
-     },
-     "1.75": {
-      "over": 1.69,
-      "under": 1.95
-     },
-     "2.25": {
-      "over": 2.33,
-      "under": 1.48
-     },
-     "2.75": {
-      "over": 3.28,
-      "under": 1.25
-     }
-    }
-   }
-  },
-  "s9-99.783941146": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "Ghana. Division 1",
-   "home": "Nsuopun Fidelity",
-   "away": "Pac Academy",
-   "markets": {
-    "1x2": {
-     "1": 1.34,
-     "X": 4.3,
-     "2": 7.55
-    },
-    "doubleChance": {
-     "1X": 10.0,
-     "12": 1.12,
-     "X2": 2.68
-    },
-    "totals": {
-     "2.0": {
-      "over": 1.4,
-      "under": 2.64
-     },
-     "2.5": {
-      "over": 1.87,
-      "under": 1.8
-     },
-     "3.0": {
-      "over": 2.64,
-      "under": 1.4
-     },
-     "1.0": {
-      "over": 1.55,
-      "under": 2.23
-     },
-     "1.5": {
-      "over": 2.4,
-      "under": 1.48
-     },
-     "0.5": {
-      "over": 1.8,
-      "under": 1.82
-     }
-    }
-   }
-  },
-  "s9-99.782708125": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Watford",
-   "away": "Queens Park Rangers",
-   "markets": {
-    "1x2": {
-     "1": 2.87,
-     "X": 3.48,
-     "2": 2.3
-    },
-    "doubleChance": {
-     "1X": 1.58,
-     "12": 1.28,
-     "X2": 1.38
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 10.7
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 9.0
-     },
-     "1.5": {
-      "over": 1.19,
-      "under": 3.78
-     },
-     "2.0": {
-      "over": 1.3,
-      "under": 3.02
-     },
-     "2.5": {
-      "over": 1.72,
-      "under": 2.05
-     },
-     "3.0": {
-      "over": 2.12,
-      "under": 1.59
-     },
-     "3.5": {
-      "over": 2.66,
-      "under": 1.37
-     },
-     "4.0": {
-      "over": 4.1,
-      "under": 1.16
-     },
-     "4.5": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "5.0": {
-      "over": 8.1,
-      "under": 1.02
-     },
-     "5.5": {
-      "over": 8.7,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 21.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.41,
-      "under": 2.68
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.7
-     },
-     "1.75": {
-      "over": 2.92,
-      "under": 1.33
-     },
-     "2.25": {
-      "over": 4.65,
-      "under": 1.12
-     },
-     "2.75": {
-      "over": 1.85,
-      "under": 1.81
-     },
-     "3.25": {
-      "over": 2.38,
-      "under": 1.46
-     },
-     "3.75": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "4.25": {
-      "over": 4.45,
-      "under": 1.14
-     },
-     "4.75": {
-      "over": 5.9,
-      "under": 1.07
-     }
-    }
-   }
-  },
-  "s9-99.782708128": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "West Bromwich Albion",
-   "away": "Stoke City",
-   "markets": {
-    "1x2": {
-     "1": 2.18,
-     "X": 3.22,
-     "2": 3.33
-    },
-    "doubleChance": {
-     "1X": 1.3,
-     "12": 1.31,
-     "X2": 1.64
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 7.8
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.45
-     },
-     "1.5": {
-      "over": 1.33,
-      "under": 2.83
-     },
-     "2.0": {
-      "over": 1.56,
-      "under": 2.18
-     },
-     "2.5": {
-      "over": 2.13,
-      "under": 1.67
-     },
-     "3.0": {
-      "over": 3.02,
-      "under": 1.3
-     },
-     "3.5": {
-      "over": 3.72,
-      "under": 1.2
-     },
-     "4.0": {
-      "over": 6.65,
-      "under": 1.05
-     },
-     "4.5": {
-      "over": 7.4,
-      "under": 1.03
-     },
-     "5.0": {
-      "over": 10.0,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 13.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.61,
-      "under": 2.17
-     },
-     "1.25": {
-      "over": 2.46,
-      "under": 1.48
-     },
-     "1.75": {
-      "over": 3.74,
-      "under": 1.21
-     },
-     "2.25": {
-      "over": 6.4,
-      "under": 1.06
-     },
-     "2.75": {
-      "over": 2.42,
-      "under": 1.47
-     },
-     "3.25": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "3.75": {
-      "over": 4.7,
-      "under": 1.12
-     },
-     "4.25": {
-      "over": 7.1,
-      "under": 1.04
-     }
-    }
-   }
-  },
-  "s9-99.782707497": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Bristol City",
-   "away": "West Ham United",
-   "markets": {
-    "1x2": {
-     "1": 4.94,
-     "X": 3.88,
-     "2": 1.64
-    },
-    "doubleChance": {
-     "1X": 2.19,
-     "12": 1.23,
-     "X2": 1.14
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 10.0
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 7.4
-     },
-     "1.5": {
-      "over": 1.2,
-      "under": 3.7
-     },
-     "2.0": {
-      "over": 1.33,
-      "under": 2.88
-     },
-     "2.5": {
-      "over": 1.78,
-      "under": 1.97
-     },
-     "3.0": {
-      "over": 2.29,
-      "under": 1.51
-     },
-     "3.5": {
-      "over": 2.88,
-      "under": 1.32
-     },
-     "4.0": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "4.5": {
-      "over": 5.5,
-      "under": 1.08
-     },
-     "5.0": {
-      "over": 8.5,
-      "under": 1.03
-     },
-     "5.5": {
-      "over": 10.5,
-      "under": 1.05
-     },
-     "6.5": {
-      "over": 26.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.44,
-      "under": 2.58
-     },
-     "1.25": {
-      "over": 2.11,
-      "under": 1.64
-     },
-     "1.75": {
-      "over": 3.14,
-      "under": 1.29
-     },
-     "2.25": {
-      "over": 5.25,
-      "under": 1.09
-     },
-     "2.75": {
-      "over": 1.94,
-      "under": 1.73
-     },
-     "3.25": {
-      "over": 2.59,
-      "under": 1.39
-     },
-     "3.75": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.25": {
-      "over": 5.15,
-      "under": 1.1
-     },
-     "4.75": {
-      "over": 7.1,
-      "under": 1.04
-     }
-    }
-   }
-  },
-  "s9-99.782713799": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Sheffield Wednesday",
-   "away": "Huddersfield Town",
-   "markets": {
-    "1x2": {
-     "1": 3.17,
-     "X": 3.54,
-     "2": 2.12
-    },
-    "doubleChance": {
-     "1X": 1.68,
-     "12": 1.27,
-     "X2": 1.32
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 13.2
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 9.4
-     },
-     "1.5": {
-      "over": 1.18,
-      "under": 3.9
-     },
-     "2.0": {
-      "over": 1.29,
-      "under": 3.08
-     },
-     "2.5": {
-      "over": 1.71,
-      "under": 2.06
-     },
-     "3.0": {
-      "over": 2.12,
-      "under": 1.59
-     },
-     "3.5": {
-      "over": 2.66,
-      "under": 1.37
-     },
-     "4.0": {
-      "over": 4.2,
-      "under": 1.16
-     },
-     "4.5": {
-      "over": 4.85,
-      "under": 1.11
-     },
-     "5.0": {
-      "over": 8.6,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 21.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.4,
-      "under": 2.72
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.7
-     },
-     "1.75": {
-      "over": 2.97,
-      "under": 1.32
-     },
-     "2.25": {
-      "over": 4.8,
-      "under": 1.12
-     },
-     "2.75": {
-      "over": 1.84,
-      "under": 1.82
-     },
-     "3.25": {
-      "over": 2.38,
-      "under": 1.46
-     },
-     "3.75": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "4.25": {
-      "over": 4.55,
-      "under": 1.13
-     },
-     "4.75": {
-      "over": 6.1,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782708131": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Wrexham",
-   "away": "Bolton Wanderers",
-   "markets": {
-    "1x2": {
-     "1": 2.05,
-     "X": 3.25,
-     "2": 3.65
-    },
-    "doubleChance": {
-     "1X": 1.26,
-     "12": 1.31,
-     "X2": 1.72
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 8.2
-     },
-     "1.0": {
-      "over": 1.04,
-      "under": 6.95
-     },
-     "1.5": {
-      "over": 1.28,
-      "under": 3.08
-     },
-     "2.0": {
-      "over": 1.48,
-      "under": 2.36
-     },
-     "2.5": {
-      "over": 1.99,
-      "under": 1.76
-     },
-     "3.0": {
-      "over": 2.7,
-      "under": 1.37
-     },
-     "3.5": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.0": {
-      "over": 5.75,
-      "under": 1.07
-     },
-     "4.5": {
-      "over": 6.55,
-      "under": 1.05
-     },
-     "5.0": {
-      "over": 9.6,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 12.0,
-      "under": 1.03
-     },
-     "6.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.57,
-      "under": 2.24
-     },
-     "1.25": {
-      "over": 2.33,
-      "under": 1.53
-     },
-     "1.75": {
-      "over": 3.48,
-      "under": 1.24
-     },
-     "2.25": {
-      "over": 5.9,
-      "under": 1.07
-     },
-     "2.75": {
-      "over": 2.23,
-      "under": 1.55
-     },
-     "3.25": {
-      "over": 3.04,
-      "under": 1.29
-     },
-     "3.75": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "4.25": {
-      "over": 6.15,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.783946817": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "Ghana. Division 1",
-   "home": "7th Wave",
-   "away": "Attram De Visser",
-   "markets": {
-    "1x2": {
-     "1": 2.76,
-     "X": 3.29,
-     "2": 2.25
-    },
-    "doubleChance": {
-     "1X": 1.48,
-     "12": 1.22,
-     "X2": 1.33
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.28,
-      "under": 3.23
-     },
-     "2.0": {
-      "over": 1.48,
-      "under": 2.41
-     },
-     "2.5": {
-      "over": 1.99,
-      "under": 1.69
-     },
-     "3.0": {
-      "over": 2.96,
-      "under": 1.32
-     },
-     "3.5": {
-      "over": 3.78,
-      "under": 1.21
-     },
-     "0.5": {
-      "over": 1.26,
-      "under": 3.22
-     },
-     "1.0": {
-      "over": 1.62,
-      "under": 2.11
-     }
-    }
-   }
-  },
-  "s9-99.782707482": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Norwich City",
-   "away": "Lincoln City",
-   "markets": {
-    "1x2": {
-     "1": 1.66,
-     "X": 3.94,
-     "2": 4.7
-    },
-    "doubleChance": {
-     "1X": 1.16,
-     "12": 1.22,
-     "X2": 2.16
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 10.7
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 9.0
-     },
-     "1.5": {
-      "over": 1.2,
-      "under": 3.72
-     },
-     "2.0": {
-      "over": 1.31,
-      "under": 2.97
-     },
-     "2.5": {
-      "over": 1.73,
-      "under": 2.03
-     },
-     "3.0": {
-      "over": 2.16,
-      "under": 1.57
-     },
-     "3.5": {
-      "over": 2.7,
-      "under": 1.36
-     },
-     "4.0": {
-      "over": 4.25,
-      "under": 1.15
-     },
-     "4.5": {
-      "over": 4.9,
-      "under": 1.11
-     },
-     "5.0": {
-      "over": 8.4,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 8.9,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 21.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.41,
-      "under": 2.68
-     },
-     "1.25": {
-      "over": 2.05,
-      "under": 1.68
-     },
-     "1.75": {
-      "over": 2.97,
-      "under": 1.32
-     },
-     "2.25": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "2.75": {
-      "over": 1.88,
-      "under": 1.78
-     },
-     "3.25": {
-      "over": 2.43,
-      "under": 1.44
-     },
-     "3.75": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "4.25": {
-      "over": 4.6,
-      "under": 1.13
-     },
-     "4.75": {
-      "over": 6.1,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.783947278": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "Ghana. Division 1",
-   "home": "Steadfast",
-   "away": "Northern City Tamale",
-   "markets": {
-    "1x2": {
-     "1": 1.76,
-     "X": 3.32,
-     "2": 4.18
-    },
-    "doubleChance": {
-     "1X": 1.14,
-     "12": 1.22,
-     "X2": 1.82
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.37,
-      "under": 2.75
-     },
-     "2.0": {
-      "over": 1.67,
-      "under": 2.02
-     },
-     "2.5": {
-      "over": 2.28,
-      "under": 1.53
-     },
-     "3.0": {
-      "over": 3.66,
-      "under": 1.22
-     },
-     "0.5": {
-      "over": 1.33,
-      "under": 2.85
-     },
-     "1.0": {
-      "over": 1.82,
-      "under": 1.84
-     }
-    }
-   }
-  },
-  "s9-99.782691057": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Colchester United",
-   "away": "Rotherham United",
-   "markets": {
-    "1x2": {
-     "1": 2.55,
-     "X": 3.1,
-     "2": 2.7
-    },
-    "doubleChance": {
-     "1X": 1.4,
-     "12": 1.32,
-     "X2": 1.44
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 7.8
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.75
-     },
-     "1.5": {
-      "over": 1.28,
-      "under": 3.08
-     },
-     "2.0": {
-      "over": 1.45,
-      "under": 2.42
-     },
-     "2.5": {
-      "over": 1.94,
-      "under": 1.79
-     },
-     "3.0": {
-      "over": 2.57,
-      "under": 1.4
-     },
-     "3.5": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "4.0": {
-      "over": 5.3,
-      "under": 1.09
-     },
-     "4.5": {
-      "over": 5.95,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 10.0,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.54,
-      "under": 2.31
-     },
-     "1.25": {
-      "over": 2.26,
-      "under": 1.56
-     },
-     "1.75": {
-      "over": 3.32,
-      "under": 1.26
-     },
-     "2.25": {
-      "over": 5.4,
-      "under": 1.09
-     },
-     "2.75": {
-      "over": 2.15,
-      "under": 1.58
-     },
-     "3.25": {
-      "over": 2.88,
-      "under": 1.32
-     },
-     "3.75": {
-      "over": 3.9,
-      "under": 1.18
-     },
-     "4.25": {
-      "over": 5.65,
-      "under": 1.08
-     }
-    }
-   }
-  },
-  "s9-99.782713189": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Wimbledon",
-   "away": "Peterborough United",
-   "markets": {
-    "1x2": {
-     "1": 2.89,
-     "X": 3.56,
-     "2": 2.26
-    },
-    "doubleChance": {
-     "1X": 1.6,
-     "12": 1.26,
-     "X2": 1.38
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.18,
-      "under": 3.86
-     },
-     "2.0": {
-      "over": 1.29,
-      "under": 3.08
-     },
-     "2.5": {
-      "over": 1.69,
-      "under": 2.09
-     },
-     "3.0": {
-      "over": 2.09,
-      "under": 1.61
-     },
-     "3.5": {
-      "over": 2.59,
-      "under": 1.39
-     },
-     "4.0": {
-      "over": 4.0,
-      "under": 1.17
-     },
-     "4.5": {
-      "over": 4.7,
-      "under": 1.12
-     },
-     "5.0": {
-      "over": 7.9,
-      "under": 1.02
-     },
-     "5.5": {
-      "over": 8.5,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 21.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.4,
-      "under": 2.72
-     },
-     "1.25": {
-      "over": 2.01,
-      "under": 1.71
-     },
-     "1.75": {
-      "over": 2.92,
-      "under": 1.33
-     },
-     "2.25": {
-      "over": 4.6,
-      "under": 1.13
-     },
-     "2.75": {
-      "over": 1.83,
-      "under": 1.83
-     },
-     "3.25": {
-      "over": 2.35,
-      "under": 1.47
-     },
-     "3.75": {
-      "over": 3.08,
-      "under": 1.28
-     },
-     "4.25": {
-      "over": 4.35,
-      "under": 1.14
-     },
-     "4.75": {
-      "over": 5.8,
-      "under": 1.07
-     },
-     "0.5": {
-      "over": 1.29,
-      "under": 3.22
-     },
-     "1.0": {
-      "over": 1.63,
-      "under": 2.16
-     }
-    }
-   }
-  },
-  "s9-99.782713180": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Leyton Orient",
-   "away": "Oxford United",
-   "markets": {
-    "1x2": {
-     "1": 2.56,
-     "X": 3.54,
-     "2": 2.49
-    },
-    "doubleChance": {
-     "1X": 1.49,
-     "12": 1.27,
-     "X2": 1.47
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 15.0
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 10.5
-     },
-     "1.5": {
-      "over": 1.14,
-      "under": 4.33
-     },
-     "2.0": {
-      "over": 1.23,
-      "under": 3.48
-     },
-     "2.5": {
-      "over": 1.61,
-      "under": 2.23
-     },
-     "3.0": {
-      "over": 1.92,
-      "under": 1.73
-     },
-     "3.5": {
-      "over": 2.41,
-      "under": 1.45
-     },
-     "4.0": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "4.5": {
-      "over": 4.25,
-      "under": 1.15
-     },
-     "5.0": {
-      "over": 7.3,
-      "under": 1.03
-     },
-     "5.5": {
-      "over": 7.9,
-      "under": 1.02
-     },
-     "6.5": {
-      "over": 19.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.36,
-      "under": 2.86
-     },
-     "1.25": {
-      "over": 1.92,
-      "under": 1.78
-     },
-     "1.75": {
-      "over": 2.77,
-      "under": 1.36
-     },
-     "2.25": {
-      "over": 4.4,
-      "under": 1.14
-     },
-     "2.75": {
-      "over": 1.72,
-      "under": 1.95
-     },
-     "3.25": {
-      "over": 2.15,
-      "under": 1.56
-     },
-     "3.75": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "4.25": {
       "over": 3.94,
-      "under": 1.17
-     },
-     "4.75": {
-      "over": 5.3,
-      "under": 1.09
-     }
-    }
-   }
-  },
-  "s9-99.782692742": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Walsall",
-   "away": "Cheltenham Town",
-   "markets": {
-    "1x2": {
-     "1": 1.53,
-     "X": 4.33,
-     "2": 5.14
-    },
-    "doubleChance": {
-     "1X": 1.12,
-     "12": 1.17,
-     "X2": 2.38
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 12.9
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 9.3
-     },
-     "1.5": {
-      "over": 1.13,
-      "under": 4.5
-     },
-     "2.0": {
-      "over": 1.2,
-      "under": 3.7
-     },
-     "2.5": {
-      "over": 1.54,
-      "under": 2.36
-     },
-     "3.0": {
-      "over": 1.82,
-      "under": 1.81
-     },
-     "3.5": {
-      "over": 2.28,
-      "under": 1.5
-     },
-     "4.0": {
-      "over": 3.28,
-      "under": 1.25
-     },
-     "4.5": {
-      "over": 3.9,
-      "under": 1.18
-     },
-     "5.0": {
-      "over": 6.4,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 7.0,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 17.0,
-      "under": 1.02
-     },
-     "7.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 3.08
-     },
-     "1.25": {
-      "over": 1.82,
-      "under": 1.88
-     },
-     "1.75": {
-      "over": 2.61,
-      "under": 1.43
-     },
-     "2.25": {
-      "over": 4.0,
-      "under": 1.18
-     },
-     "2.75": {
-      "over": 1.64,
-      "under": 2.05
-     },
-     "3.25": {
-      "over": 2.05,
-      "under": 1.62
-     },
-     "3.75": {
-      "over": 2.63,
-      "under": 1.38
-     },
-     "4.25": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "4.75": {
-      "over": 4.8,
-      "under": 1.12
-     }
-    }
-   }
-  },
-  "s9-99.782713802": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Reading",
-   "away": "Milton Keynes Dons",
-   "markets": {
-    "1x2": {
-     "1": 1.9,
-     "X": 3.55,
-     "2": 3.82
-    },
-    "doubleChance": {
-     "1X": 1.24,
-     "12": 1.27,
-     "X2": 1.85
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 11.7
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 8.7
-     },
-     "1.5": {
-      "over": 1.19,
-      "under": 3.82
-     },
-     "2.0": {
-      "over": 1.31,
-      "under": 2.97
-     },
-     "2.5": {
-      "over": 1.75,
-      "under": 2.01
-     },
-     "3.0": {
-      "over": 2.2,
-      "under": 1.55
-     },
-     "3.5": {
-      "over": 2.74,
-      "under": 1.35
-     },
-     "4.0": {
-      "over": 4.5,
-      "under": 1.13
-     },
-     "4.5": {
-      "over": 5.25,
-      "under": 1.09
-     },
-     "5.0": {
-      "over": 8.4,
-      "under": 1.03
-     },
-     "5.5": {
-      "over": 10.5,
-      "under": 1.06
-     },
-     "6.5": {
-      "over": 23.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.44,
-      "under": 2.58
-     },
-     "1.25": {
-      "over": 2.1,
-      "under": 1.65
-     },
-     "1.75": {
-      "over": 3.08,
-      "under": 1.3
-     },
-     "2.25": {
-      "over": 5.15,
-      "under": 1.1
-     },
-     "2.75": {
-      "over": 1.89,
-      "under": 1.77
-     },
-     "3.25": {
-      "over": 2.46,
-      "under": 1.43
-     },
-     "3.75": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.25": {
-      "over": 4.85,
-      "under": 1.11
-     },
-     "4.75": {
-      "over": 6.7,
-      "under": 1.05
-     }
-    }
-   }
-  },
-  "s9-99.782713796": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Wigan Athletic",
-   "away": "Bradford City",
-   "markets": {
-    "1x2": {
-     "1": 3.07,
-     "X": 3.14,
-     "2": 2.35
-    },
-    "doubleChance": {
-     "1X": 1.55,
-     "12": 1.33,
-     "X2": 1.34
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 8.0
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.5
-     },
-     "1.5": {
-      "over": 1.34,
-      "under": 2.78
-     },
-     "2.0": {
-      "over": 1.6,
-      "under": 2.11
-     },
-     "2.5": {
-      "over": 2.19,
-      "under": 1.63
-     },
-     "3.0": {
-      "over": 3.2,
-      "under": 1.27
-     },
-     "3.5": {
-      "over": 3.95,
-      "under": 1.17
-     },
-     "4.0": {
-      "over": 7.4,
-      "under": 1.03
-     },
-     "4.5": {
-      "over": 8.3,
-      "under": 1.02
-     },
-     "5.5": {
-      "over": 15.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.63,
-      "under": 2.13
-     },
-     "1.25": {
-      "over": 2.56,
-      "under": 1.44
-     },
-     "1.75": {
-      "over": 4.0,
-      "under": 1.19
-     },
-     "2.25": {
-      "over": 6.9,
-      "under": 1.04
-     },
-     "2.75": {
-      "over": 2.5,
-      "under": 1.44
-     },
-     "3.25": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "3.75": {
-      "over": 5.05,
-      "under": 1.1
-     },
-     "4.25": {
-      "over": 7.9,
-      "under": 1.02
-     }
-    }
-   }
-  },
-  "s9-99.782713186": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Bromley",
-   "away": "Stevenage",
-   "markets": {
-    "1x2": {
-     "1": 3.25,
-     "X": 3.18,
-     "2": 2.23
-    },
-    "doubleChance": {
-     "1X": 1.61,
-     "12": 1.32,
-     "X2": 1.31
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 7.9
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.4
-     },
-     "1.5": {
-      "over": 1.35,
-      "under": 2.74
-     },
-     "2.0": {
-      "over": 1.63,
-      "under": 2.06
-     },
-     "2.5": {
-      "over": 2.23,
-      "under": 1.61
-     },
-     "3.0": {
-      "over": 3.26,
-      "under": 1.26
-     },
-     "3.5": {
-      "over": 4.1,
-      "under": 1.16
-     },
-     "4.0": {
-      "over": 7.8,
-      "under": 1.02
-     },
-     "4.5": {
-      "over": 8.6,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 16.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.64,
-      "under": 2.11
-     },
-     "1.25": {
-      "over": 2.61,
-      "under": 1.43
-     },
-     "1.75": {
-      "over": 4.05,
-      "under": 1.18
-     },
-     "2.25": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "2.75": {
-      "over": 2.57,
-      "under": 1.42
-     },
-     "3.25": {
-      "over": 3.7,
-      "under": 1.2
-     },
-     "3.75": {
-      "over": 5.25,
-      "under": 1.09
-     },
-     "4.25": {
-      "over": 8.2,
-      "under": 1.02
-     }
-    }
-   }
-  },
-  "s9-99.782692739": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "York City",
-   "away": "Salford City",
-   "markets": {
-    "1x2": {
-     "1": 2.15,
-     "X": 3.66,
-     "2": 2.93
-    },
-    "doubleChance": {
-     "1X": 1.35,
-     "12": 1.24,
-     "X2": 1.63
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 12.9
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 9.4
-     },
-     "1.5": {
-      "over": 1.14,
-      "under": 4.45
-     },
-     "2.0": {
-      "over": 1.21,
-      "under": 3.6
-     },
-     "2.5": {
-      "over": 1.56,
-      "under": 2.31
-     },
-     "3.0": {
-      "over": 1.83,
-      "under": 1.79
-     },
-     "3.5": {
-      "over": 2.3,
-      "under": 1.49
-     },
-     "4.0": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.5": {
-      "over": 3.94,
-      "under": 1.17
-     },
-     "5.0": {
-      "over": 6.5,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 17.0,
-      "under": 1.02
-     },
-     "7.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.31,
-      "under": 3.02
-     },
-     "1.25": {
-      "over": 1.83,
-      "under": 1.86
-     },
-     "1.75": {
-      "over": 2.64,
-      "under": 1.42
-     },
-     "2.25": {
-      "over": 4.05,
-      "under": 1.18
-     },
-     "2.75": {
-      "over": 1.65,
-      "under": 2.04
-     },
-     "3.25": {
-      "over": 2.07,
-      "under": 1.61
-     },
-     "3.75": {
-      "over": 2.66,
-      "under": 1.37
-     },
-     "4.25": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "4.75": {
-      "over": 4.85,
-      "under": 1.11
-     }
-    }
-   }
-  },
-  "s9-99.782707488": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Southampton",
-   "away": "Cardiff City",
-   "markets": {
-    "1x2": {
-     "1": 1.93,
-     "X": 4.05,
-     "2": 3.28
-    },
-    "doubleChance": {
-     "1X": 1.3,
-     "12": 1.21,
-     "X2": 1.82
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 20.0
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 14.5
-     },
-     "1.5": {
-      "over": 1.05,
-      "under": 6.75
-     },
-     "2.0": {
-      "over": 1.07,
-      "under": 5.9
-     },
-     "2.5": {
-      "over": 1.27,
-      "under": 3.14
-     },
-     "3.0": {
-      "over": 1.39,
-      "under": 2.63
-     },
-     "3.5": {
-      "over": 1.76,
-      "under": 1.99
-     },
-     "4.0": {
-      "over": 2.12,
-      "under": 1.59
-     },
-     "4.5": {
-      "over": 2.56,
-      "under": 1.4
-     },
-     "5.0": {
-      "over": 3.68,
-      "under": 1.2
-     },
-     "5.5": {
-      "over": 4.2,
-      "under": 1.15
-     },
-     "6.0": {
-      "over": 6.7,
-      "under": 1.05
-     },
-     "6.5": {
-      "over": 9.0,
-      "under": 1.07
-     },
-     "7.5": {
-      "over": 17.0,
-      "under": 1.02
-     },
-     "8.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.19,
-      "under": 3.9
-     },
-     "1.25": {
-      "over": 1.56,
-      "under": 2.26
-     },
-     "1.75": {
-      "over": 2.1,
-      "under": 1.65
-     },
-     "2.25": {
-      "over": 2.97,
-      "under": 1.32
-     },
-     "2.75": {
-      "over": 1.32,
-      "under": 2.88
-     },
-     "3.25": {
-      "over": 1.56,
-      "under": 2.21
-     },
-     "3.75": {
-      "over": 1.88,
-      "under": 1.78
-     },
-     "4.25": {
-      "over": 2.33,
-      "under": 1.48
-     },
-     "4.75": {
-      "over": 2.97,
-      "under": 1.3
-     },
-     "5.25": {
-      "over": 3.95,
-      "under": 1.17
-     }
-    }
-   }
-  },
-  "s9-99.782713177": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Barnsley",
-   "away": "Notts County",
-   "markets": {
-    "1x2": {
-     "1": 2.72,
-     "X": 3.48,
-     "2": 2.38
-    },
-    "doubleChance": {
-     "1X": 1.53,
-     "12": 1.28,
-     "X2": 1.42
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 13.2
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 9.4
-     },
-     "1.5": {
-      "over": 1.17,
-      "under": 4.05
-     },
-     "2.0": {
-      "over": 1.27,
-      "under": 3.2
-     },
-     "2.5": {
-      "over": 1.69,
-      "under": 2.09
-     },
-     "3.0": {
-      "over": 2.09,
-      "under": 1.61
-     },
-     "3.5": {
-      "over": 2.63,
-      "under": 1.38
-     },
-     "4.0": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "4.5": {
-      "over": 4.9,
-      "under": 1.11
-     },
-     "5.0": {
-      "over": 8.9,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 9.5,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 21.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.4,
-      "under": 2.72
-     },
-     "1.25": {
-      "over": 2.01,
-      "under": 1.71
-     },
-     "1.75": {
-      "over": 2.97,
-      "under": 1.32
-     },
-     "2.25": {
-      "over": 4.85,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.83,
-      "under": 1.83
-     },
-     "3.25": {
-      "over": 2.35,
-      "under": 1.47
-     },
-     "3.75": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "4.25": {
-      "over": 4.55,
-      "under": 1.13
-     },
-     "4.75": {
-      "over": 6.2,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.783357577": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "Egypt Cup",
-   "home": "Al Ahly Cairo",
-   "away": "Petrojet",
-   "markets": {
-    "1x2": {
-     "1": 1.3,
-     "X": 4.4,
-     "2": 8.85
-    },
-    "doubleChance": {
-     "1X": 1.04,
-     "12": 1.12,
-     "X2": 2.89
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.03,
-      "under": 10.5
-     },
-     "1.0": {
-      "over": 1.04,
-      "under": 7.7
-     },
-     "1.5": {
-      "over": 1.18,
-      "under": 3.9
-     },
-     "2.0": {
-      "over": 1.29,
-      "under": 3.05
-     },
-     "2.5": {
-      "over": 1.68,
-      "under": 2.02
-     },
-     "3.0": {
-      "over": 2.12,
-      "under": 1.58
-     },
-     "3.5": {
-      "over": 2.66,
-      "under": 1.37
-     },
-     "4.0": {
-      "over": 4.2,
-      "under": 1.15
-     },
-     "4.5": {
-      "over": 4.95,
-      "under": 1.11
-     },
-     "5.0": {
-      "over": 9.0,
-      "under": 1.01
-     },
-     "5.5": {
-      "over": 8.0,
-      "under": 1.06
-     },
-     "0.75": {
-      "over": 1.41,
-      "under": 2.59
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.66
-     },
-     "1.75": {
-      "over": 2.98,
-      "under": 1.3
-     },
-     "2.25": {
-      "over": 4.95,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.83,
-      "under": 1.79
-     },
-     "3.25": {
-      "over": 2.38,
-      "under": 1.46
-     },
-     "3.75": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "4.25": {
-      "over": 4.6,
-      "under": 1.13
-     },
-     "4.75": {
-      "over": 6.25,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782692127": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Port Vale",
-   "away": "Fleetwood Town",
-   "markets": {
-    "1x2": {
-     "1": 2.05,
-     "X": 3.3,
-     "2": 3.47
-    },
-    "doubleChance": {
-     "1X": 1.26,
-     "12": 1.28,
-     "X2": 1.69
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 8.3
-     },
-     "1.0": {
-      "over": 1.04,
-      "under": 6.9
-     },
-     "1.5": {
-      "over": 1.31,
-      "under": 2.92
-     },
-     "2.0": {
-      "over": 1.52,
-      "under": 2.24
-     },
-     "2.5": {
-      "over": 2.06,
-      "under": 1.7
-     },
-     "3.0": {
-      "over": 2.89,
-      "under": 1.32
-     },
-     "3.5": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.0": {
-      "over": 6.3,
-      "under": 1.06
-     },
-     "4.5": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "5.5": {
-      "over": 11.0,
-      "under": 1.03
-     },
-     "0.75": {
-      "over": 1.56,
-      "under": 2.26
-     },
-     "1.25": {
-      "over": 2.35,
-      "under": 1.52
-     },
-     "1.75": {
-      "over": 3.62,
-      "under": 1.22
-     },
-     "2.25": {
-      "over": 6.05,
-      "under": 1.07
-     },
-     "2.75": {
-      "over": 2.32,
-      "under": 1.5
-     },
-     "3.25": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "3.75": {
-      "over": 4.5,
-      "under": 1.13
-     },
-     "4.25": {
-      "over": 6.7,
-      "under": 1.05
-     }
-    }
-   }
-  },
-  "s9-99.782692130": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Rochdale",
-   "away": "Chesterfield",
-   "markets": {
-    "1x2": {
-     "1": 4.43,
-     "X": 3.98,
-     "2": 1.66
-    },
-    "doubleChance": {
-     "1X": 2.11,
-     "12": 1.2,
-     "X2": 1.16
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 11.9
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 8.8
-     },
-     "1.5": {
-      "over": 1.14,
-      "under": 4.33
-     },
-     "2.0": {
-      "over": 1.23,
-      "under": 3.44
-     },
-     "2.5": {
-      "over": 1.6,
-      "under": 2.23
-     },
-     "3.0": {
-      "over": 1.92,
-      "under": 1.72
-     },
-     "3.5": {
-      "over": 2.42,
-      "under": 1.44
-     },
-     "4.0": {
-      "over": 3.58,
-      "under": 1.21
-     },
-     "4.5": {
-      "over": 4.3,
-      "under": 1.15
-     },
-     "5.0": {
-      "over": 7.4,
-      "under": 1.03
-     },
-     "5.5": {
-      "over": 8.1,
-      "under": 1.02
-     },
-     "6.5": {
-      "over": 19.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.33,
-      "under": 3.0
-     },
-     "1.25": {
-      "over": 1.89,
-      "under": 1.81
-     },
-     "1.75": {
-      "over": 2.71,
-      "under": 1.38
-     },
-     "2.25": {
-      "over": 4.25,
-      "under": 1.15
-     },
-     "2.75": {
-      "over": 1.71,
-      "under": 1.95
-     },
-     "3.25": {
-      "over": 2.17,
-      "under": 1.55
-     },
-     "3.75": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "4.25": {
-      "over": 3.96,
-      "under": 1.17
-     },
-     "4.75": {
-      "over": 5.35,
-      "under": 1.09
-     }
-    }
-   }
-  },
-  "s9-99.782713183": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Blackpool",
-   "away": "Doncaster Rovers",
-   "markets": {
-    "1x2": {
-     "1": 3.13,
-     "X": 3.5,
-     "2": 2.15
-    },
-    "doubleChance": {
-     "1X": 1.66,
-     "12": 1.27,
-     "X2": 1.33
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 13.7
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 9.8
-     },
-     "1.5": {
-      "over": 1.17,
-      "under": 4.0
-     },
-     "2.0": {
-      "over": 1.28,
-      "under": 3.14
-     },
-     "2.5": {
-      "over": 1.7,
-      "under": 2.08
-     },
-     "3.0": {
-      "over": 2.11,
-      "under": 1.6
-     },
-     "3.5": {
-      "over": 2.63,
-      "under": 1.38
-     },
-     "4.0": {
-      "over": 4.2,
-      "under": 1.15
-     },
-     "4.5": {
-      "over": 4.95,
-      "under": 1.11
-     },
-     "5.5": {
-      "over": 9.3,
-      "under": 1.02
-     },
-     "6.5": {
-      "over": 21.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.4,
-      "under": 2.72
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.7
-     },
-     "1.75": {
-      "over": 2.97,
-      "under": 1.32
-     },
-     "2.25": {
-      "over": 4.9,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.83,
-      "under": 1.83
-     },
-     "3.25": {
-      "over": 2.38,
-      "under": 1.46
-     },
-     "3.75": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "4.25": {
-      "over": 4.6,
-      "under": 1.13
-     },
-     "4.75": {
-      "over": 6.3,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782690589": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Accrington Stanley",
-   "away": "Shrewsbury Town",
-   "markets": {
-    "1x2": {
-     "1": 2.03,
-     "X": 3.35,
-     "2": 3.46
-    },
-    "doubleChance": {
-     "1X": 1.26,
-     "12": 1.28,
-     "X2": 1.71
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 8.8
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 7.5
-     },
-     "1.5": {
-      "over": 1.28,
-      "under": 3.08
-     },
-     "2.0": {
-      "over": 1.46,
-      "under": 2.39
-     },
-     "2.5": {
-      "over": 1.97,
-      "under": 1.77
-     },
-     "3.0": {
-      "over": 2.68,
-      "under": 1.37
-     },
-     "3.5": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.0": {
-      "over": 5.75,
-      "under": 1.07
-     },
-     "4.5": {
-      "over": 6.5,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 10.0,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.52,
-      "under": 2.35
-     },
-     "1.25": {
-      "over": 2.26,
-      "under": 1.56
-     },
-     "1.75": {
-      "over": 3.4,
-      "under": 1.25
-     },
-     "2.25": {
-      "over": 5.7,
-      "under": 1.08
-     },
-     "2.75": {
-      "over": 2.19,
-      "under": 1.56
-     },
-     "3.25": {
-      "over": 2.97,
-      "under": 1.3
-     },
-     "3.75": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "4.25": {
-      "over": 6.15,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782714410": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Wycombe Wanderers",
-   "away": "Leicester City",
-   "markets": {
-    "1x2": {
-     "1": 2.53,
-     "X": 3.62,
-     "2": 2.48
-    },
-    "doubleChance": {
-     "1X": 1.49,
-     "12": 1.26,
-     "X2": 1.48
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 18.0
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 12.5
-     },
-     "1.5": {
-      "over": 1.1,
-      "under": 5.05
-     },
-     "2.0": {
-      "over": 1.16,
-      "under": 4.15
-     },
-     "2.5": {
-      "over": 1.44,
-      "under": 2.43
-     },
-     "3.0": {
-      "over": 1.7,
-      "under": 1.95
-     },
-     "3.5": {
-      "over": 2.19,
-      "under": 1.63
-     },
-     "4.0": {
-      "over": 2.97,
-      "under": 1.31
-     },
-     "4.5": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "5.0": {
-      "over": 5.75,
-      "under": 1.07
-     },
-     "5.5": {
-      "over": 6.4,
-      "under": 1.05
-     },
-     "6.5": {
-      "over": 15.0,
-      "under": 1.03
-     },
-     "7.5": {
-      "over": 26.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 3.08
-     },
-     "1.25": {
-      "over": 1.8,
-      "under": 1.9
-     },
-     "1.75": {
-      "over": 2.52,
-      "under": 1.46
-     },
-     "2.25": {
-      "over": 3.92,
-      "under": 1.19
-     },
-     "2.75": {
-      "over": 1.54,
-      "under": 2.19
-     },
-     "3.25": {
-      "over": 1.92,
-      "under": 1.75
-     },
-     "3.75": {
-      "over": 2.45,
-      "under": 1.46
-     },
-     "4.25": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "4.75": {
-      "over": 4.33,
-      "under": 1.14
-     },
-     "5.25": {
-      "over": 6.05,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782691648": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Grimsby Town",
-   "away": "Tranmere Rovers",
-   "markets": {
-    "1x2": {
-     "1": 1.71,
-     "X": 3.95,
-     "2": 4.14
-    },
-    "doubleChance": {
-     "1X": 1.18,
-     "12": 1.21,
-     "X2": 2.03
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 13.7
-     },
-     "1.0": {
-      "over": 1.01,
-      "under": 10.0
-     },
-     "1.5": {
-      "over": 1.12,
-      "under": 4.75
-     },
-     "2.0": {
-      "over": 1.18,
-      "under": 3.88
-     },
-     "2.5": {
-      "over": 1.48,
-      "under": 2.33
-     },
-     "3.0": {
-      "over": 1.78,
-      "under": 1.85
-     },
-     "3.5": {
-      "over": 2.29,
-      "under": 1.57
-     },
-     "4.0": {
-      "over": 3.16,
-      "under": 1.27
-     },
-     "4.5": {
-      "over": 3.82,
-      "under": 1.19
-     },
-     "5.0": {
-      "over": 6.4,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 17.0,
-      "under": 1.02
-     },
-     "7.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 3.08
-     },
-     "1.25": {
-      "over": 1.81,
-      "under": 1.89
-     },
-     "1.75": {
-      "over": 2.58,
-      "under": 1.44
-     },
-     "2.25": {
-      "over": 4.0,
-      "under": 1.18
-     },
-     "2.75": {
-      "over": 1.6,
-      "under": 2.08
-     },
-     "3.25": {
-      "over": 2.02,
-      "under": 1.66
-     },
-     "3.75": {
-      "over": 2.61,
-      "under": 1.4
-     },
-     "4.25": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.75": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "5.25": {
-      "over": 6.75,
-      "under": 1.05
-     }
-    }
-   }
-  },
-  "s9-99.782707500": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Derby County",
-   "away": "Blackburn Rovers",
-   "markets": {
-    "1x2": {
-     "1": 2.34,
-     "X": 3.32,
-     "2": 2.93
-    },
-    "doubleChance": {
-     "1X": 1.37,
-     "12": 1.3,
-     "X2": 1.56
-    },
-    "totals": {
-     "1.0": {
-      "over": 1.02,
-      "under": 7.7
-     },
-     "1.5": {
-      "over": 1.26,
-      "under": 3.2
-     },
-     "2.0": {
-      "over": 1.44,
-      "under": 2.47
-     },
-     "2.5": {
-      "over": 1.93,
-      "under": 1.81
-     },
-     "3.0": {
-      "over": 2.59,
-      "under": 1.4
-     },
-     "3.5": {
-      "over": 3.2,
-      "under": 1.26
-     },
-     "4.0": {
-      "over": 5.55,
-      "under": 1.08
-     },
-     "4.5": {
-      "over": 6.25,
-      "under": 1.06
-     },
-     "5.0": {
-      "over": 9.1,
-      "under": 1.02
-     },
-     "5.5": {
-      "over": 11.5,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.52,
-      "under": 2.35
-     },
-     "1.25": {
-      "over": 2.26,
-      "under": 1.56
-     },
-     "1.75": {
-      "over": 3.4,
-      "under": 1.25
-     },
-     "2.25": {
-      "over": 5.7,
-      "under": 1.08
-     },
-     "2.75": {
-      "over": 2.15,
-      "under": 1.59
-     },
-     "3.25": {
-      "over": 2.92,
-      "under": 1.31
-     },
-     "3.75": {
-      "over": 4.0,
-      "under": 1.17
-     },
-     "4.25": {
-      "over": 5.9,
-      "under": 1.07
-     },
-     "0.5": {
-      "over": 1.36,
-      "under": 2.83
-     }
-    }
-   }
-  },
-  "s9-99.782707494": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Middlesbrough",
-   "away": "Preston North End",
-   "markets": {
-    "1x2": {
-     "1": 1.33,
-     "X": 5.1,
-     "2": 8.15
-    },
-    "doubleChance": {
-     "1X": 1.05,
-     "12": 1.14,
-     "X2": 3.16
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 14.4
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 10.5
-     },
-     "1.5": {
-      "over": 1.12,
-      "under": 4.75
-     },
-     "2.0": {
-      "over": 1.18,
-      "under": 3.86
-     },
-     "2.5": {
-      "over": 1.48,
-      "under": 2.33
-     },
-     "3.0": {
-      "over": 1.79,
-      "under": 1.85
-     },
-     "3.5": {
-      "over": 2.31,
-      "under": 1.57
-     },
-     "4.0": {
-      "over": 3.2,
-      "under": 1.27
-     },
-     "4.5": {
-      "over": 3.84,
-      "under": 1.18
-     },
-     "5.0": {
-      "over": 6.4,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 7.1,
-      "under": 1.04
-     },
-     "6.5": {
-      "over": 15.0,
-      "under": 1.03
-     },
-     "7.5": {
-      "over": 26.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.31,
-      "under": 3.02
-     },
-     "1.25": {
-      "over": 1.83,
-      "under": 1.86
-     },
-     "1.75": {
-      "over": 2.64,
-      "under": 1.42
-     },
-     "2.25": {
-      "over": 4.1,
-      "under": 1.17
-     },
-     "2.75": {
-      "over": 1.6,
-      "under": 2.08
-     },
-     "3.25": {
-      "over": 2.03,
-      "under": 1.67
-     },
-     "3.75": {
-      "over": 2.6,
-      "under": 1.41
-     },
-     "4.25": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.75": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "5.25": {
-      "over": 6.75,
-      "under": 1.05
-     }
-    }
-   }
-  },
-  "s9-99.782691054": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Crewe Alexandra",
-   "away": "Oldham Athletic",
-   "markets": {
-    "1x2": {
-     "1": 2.33,
-     "X": 3.36,
-     "2": 2.84
-    },
-    "doubleChance": {
-     "1X": 1.38,
-     "12": 1.27,
-     "X2": 1.53
-    },
-    "totals": {
-     "1.0": {
-      "over": 1.01,
-      "under": 8.9
-     },
-     "1.5": {
-      "over": 1.21,
-      "under": 3.58
-     },
-     "2.0": {
-      "over": 1.33,
-      "under": 2.84
-     },
-     "2.5": {
-      "over": 1.78,
-      "under": 1.95
-     },
-     "3.0": {
-      "over": 2.24,
-      "under": 1.52
-     },
-     "3.5": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "4.0": {
-      "over": 4.6,
-      "under": 1.13
-     },
-     "4.5": {
-      "over": 5.3,
-      "under": 1.09
-     },
-     "5.5": {
-      "over": 9.0,
-      "under": 1.05
-     },
-     "6.5": {
-      "over": 26.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.43,
-      "under": 2.61
-     },
-     "1.25": {
-      "over": 2.08,
-      "under": 1.66
-     },
-     "1.75": {
-      "over": 3.02,
-      "under": 1.31
-     },
-     "2.25": {
-      "over": 4.95,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.93,
-      "under": 1.73
-     },
-     "3.25": {
-      "over": 2.52,
-      "under": 1.41
-     },
-     "3.75": {
-      "over": 3.42,
       "under": 1.23
      },
-     "4.25": {
-      "over": 4.95,
-      "under": 1.11
-     },
-     "4.75": {
-      "over": 6.7,
-      "under": 1.05
-     },
-     "0.5": {
-      "over": 1.31,
-      "under": 3.08
-     }
-    }
-   }
-  },
-  "s9-99.782692736": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Swindon Town",
-   "away": "Crawley Town",
-   "markets": {
-    "1x2": {
-     "1": 1.93,
-     "X": 3.52,
-     "2": 3.62
-    },
-    "doubleChance": {
-     "1X": 1.24,
-     "12": 1.25,
-     "X2": 1.79
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.2,
-      "under": 3.72
-     },
-     "2.0": {
-      "over": 1.32,
-      "under": 2.89
-     },
      "2.5": {
-      "over": 1.75,
-      "under": 1.99
-     },
-     "3.0": {
-      "over": 2.2,
-      "under": 1.54
+      "over": 4.7,
+      "under": 1.17
      },
      "3.5": {
-      "over": 2.74,
-      "under": 1.35
-     },
-     "4.0": {
-      "over": 4.45,
-      "under": 1.14
-     },
-     "4.5": {
-      "over": 5.1,
-      "under": 1.1
-     },
-     "5.5": {
-      "over": 8.0,
-      "under": 1.06
-     },
-     "6.5": {
-      "over": 23.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.42,
-      "under": 2.64
-     },
-     "1.25": {
-      "over": 2.05,
-      "under": 1.68
-     },
-     "1.75": {
-      "over": 3.02,
-      "under": 1.31
-     },
-     "2.25": {
-      "over": 4.85,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.9,
-      "under": 1.75
-     },
-     "3.25": {
-      "over": 2.49,
-      "under": 1.42
-     },
-     "3.75": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.25": {
-      "over": 4.8,
-      "under": 1.12
-     },
-     "4.75": {
-      "over": 6.5,
-      "under": 1.05
-     },
-     "0.5": {
-      "over": 1.3,
-      "under": 3.14
-     },
-     "1.0": {
-      "over": 1.67,
-      "under": 2.1
-     }
-    }
-   }
-  },
-  "s9-99.782708134": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Swansea City",
-   "away": "Charlton Athletic",
-   "markets": {
-    "1x2": {
-     "1": 1.56,
-     "X": 4.1,
-     "2": 5.4
-    },
-    "doubleChance": {
-     "1X": 1.12,
-     "12": 1.21,
-     "X2": 2.36
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.03,
-      "under": 11.4
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 8.3
-     },
-     "1.5": {
-      "over": 1.18,
-      "under": 3.9
-     },
-     "2.0": {
-      "over": 1.29,
-      "under": 3.13
-     },
-     "2.5": {
-      "over": 1.7,
-      "under": 2.08
-     },
-     "3.0": {
-      "over": 2.11,
-      "under": 1.6
-     },
-     "3.5": {
-      "over": 2.63,
-      "under": 1.38
-     },
-     "4.0": {
-      "over": 4.15,
-      "under": 1.16
-     },
-     "4.5": {
-      "over": 4.8,
-      "under": 1.11
-     },
-     "5.0": {
-      "over": 8.5,
-      "under": 1.01
-     },
-     "6.5": {
-      "over": 19.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.4,
-      "under": 2.72
-     },
-     "1.25": {
-      "over": 2.02,
-      "under": 1.7
-     },
-     "1.75": {
-      "over": 2.97,
-      "under": 1.32
-     },
-     "2.25": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "2.75": {
-      "over": 1.83,
-      "under": 1.83
-     },
-     "3.25": {
-      "over": 2.38,
-      "under": 1.46
-     },
-     "3.75": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "4.25": {
-      "over": 4.5,
-      "under": 1.13
-     },
-     "4.75": {
-      "over": 6.05,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.783583290": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "Northern Ireland. Championship",
-   "home": "Newington",
-   "away": "Armagh City",
-   "markets": {
-    "1x2": {
-     "1": 1.15,
-     "X": 6.35,
-     "2": 11.0
-    },
-    "doubleChance": {
-     "1X": 1.04,
-     "12": 1.04,
-     "X2": 4.05
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 29.0
-     },
-     "1.5": {
-      "over": 1.04,
-      "under": 10.0
-     },
-     "2.0": {
-      "over": 1.04,
-      "under": 6.95
-     },
-     "2.5": {
-      "over": 1.2,
-      "under": 3.7
-     },
-     "3.0": {
-      "over": 1.28,
-      "under": 3.08
-     },
-     "3.5": {
-      "over": 1.57,
-      "under": 2.2
-     },
-     "4.0": {
-      "over": 1.82,
-      "under": 1.8
-     },
-     "4.5": {
-      "over": 2.21,
-      "under": 1.53
-     },
-     "5.0": {
-      "over": 2.92,
-      "under": 1.31
-     },
-     "5.5": {
-      "over": 3.5,
-      "under": 1.25
-     },
-     "6.0": {
-      "over": 5.1,
-      "under": 1.11
-     },
-     "6.5": {
-      "over": 7.5,
-      "under": 1.07
-     },
-     "7.5": {
-      "over": 10.5,
-      "under": 1.02
-     },
-     "1.25": {
-      "over": 1.46,
-      "under": 2.43
-     },
-     "1.75": {
-      "over": 1.91,
-      "under": 1.75
-     },
-     "2.75": {
-      "over": 1.24,
-      "under": 3.34
-     },
-     "3.25": {
-      "over": 1.42,
-      "under": 2.49
-     },
-     "3.75": {
-      "over": 1.66,
-      "under": 1.99
-     },
-     "4.25": {
-      "over": 2.0,
-      "under": 1.65
-     },
-     "4.75": {
-      "over": 2.49,
-      "under": 1.42
-     },
-     "5.25": {
-      "over": 3.3,
-      "under": 1.29
-     },
-     "2.25": {
-      "over": 1.87,
-      "under": 1.78
-     },
-     "1.0": {
-      "over": 1.23,
-      "under": 3.46
-     }
-    }
-   }
-  },
-  "s9-99.782691645": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Newport County",
-   "away": "Barnet",
-   "markets": {
-    "1x2": {
-     "1": 2.78,
-     "X": 3.38,
-     "2": 2.36
-    },
-    "doubleChance": {
-     "1X": 1.52,
-     "12": 1.27,
-     "X2": 1.39
-    },
-    "totals": {
-     "1.0": {
-      "over": 1.02,
-      "under": 8.1
-     },
-     "1.5": {
-      "over": 1.23,
-      "under": 3.42
-     },
-     "2.0": {
-      "over": 1.37,
-      "under": 2.68
-     },
-     "2.5": {
-      "over": 1.83,
-      "under": 1.9
-     },
-     "3.0": {
-      "over": 2.36,
-      "under": 1.47
-     },
-     "3.5": {
-      "over": 2.92,
-      "under": 1.31
-     },
-     "4.0": {
-      "over": 4.75,
-      "under": 1.12
-     },
-     "4.5": {
-      "over": 5.4,
-      "under": 1.09
-     },
-     "5.5": {
-      "over": 9.0,
-      "under": 1.05
-     },
-     "6.5": {
-      "over": 26.0,
-      "under": 1.01
-     },
-     "0.75": {
-      "over": 1.45,
-      "under": 2.55
-     },
-     "1.25": {
-      "over": 2.11,
-      "under": 1.64
-     },
-     "1.75": {
-      "over": 3.08,
-      "under": 1.3
-     },
-     "2.25": {
-      "over": 5.0,
-      "under": 1.11
-     },
-     "2.75": {
-      "over": 1.99,
-      "under": 1.68
-     },
-     "3.25": {
-      "over": 2.66,
-      "under": 1.37
-     },
-     "3.75": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.25": {
-      "over": 5.1,
-      "under": 1.1
-     },
-     "0.5": {
-      "over": 1.32,
-      "under": 3.02
-     }
-    }
-   }
-  },
-  "s9-99.782707503": {
-   "time": "2027-01-01T15:00:00+00:00",
-   "league": "England. Championship",
-   "home": "Birmingham City",
-   "away": "Portsmouth",
-   "markets": {
-    "1x2": {
-     "1": 1.7,
-     "X": 3.66,
-     "2": 4.81
-    },
-    "doubleChance": {
-     "1X": 1.15,
-     "12": 1.25,
-     "X2": 2.09
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.01,
-      "under": 9.5
-     },
-     "1.0": {
-      "over": 1.02,
-      "under": 8.1
-     },
-     "1.5": {
-      "over": 1.26,
-      "under": 3.2
-     },
-     "2.0": {
-      "over": 1.44,
-      "under": 2.45
-     },
-     "2.5": {
-      "over": 1.95,
-      "under": 1.79
-     },
-     "3.0": {
-      "over": 2.66,
-      "under": 1.38
-     },
-     "3.5": {
-      "over": 3.34,
-      "under": 1.24
-     },
-     "4.0": {
-      "over": 5.9,
-      "under": 1.07
-     },
-     "4.5": {
-      "over": 6.75,
-      "under": 1.05
-     },
-     "5.0": {
-      "over": 9.1,
-      "under": 1.02
-     },
-     "5.5": {
-      "over": 11.5,
+      "over": 9.26,
       "under": 1.04
      },
-     "6.5": {
-      "over": 29.0,
-      "under": 1.01
-     },
      "0.75": {
-      "over": 1.52,
-      "under": 2.35
-     },
-     "1.25": {
-      "over": 2.32,
-      "under": 1.53
-     },
-     "1.75": {
-      "over": 3.48,
+      "over": 3.8,
       "under": 1.24
      },
-     "2.25": {
-      "over": 6.05,
-      "under": 1.07
-     },
-     "2.75": {
-      "over": 2.19,
-      "under": 1.57
-     },
-     "3.25": {
-      "over": 2.97,
-      "under": 1.3
-     },
-     "3.75": {
-      "over": 4.2,
-      "under": 1.15
-     },
-     "4.25": {
-      "over": 6.3,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782840012": {
-   "time": "2027-01-01T16:00:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Al-Nasr Benghazi",
-   "away": "Darnes SC",
-   "markets": {
-    "1x2": {
-     "1": 2.03,
-     "X": 3.46,
-     "2": 3.05
-    },
-    "doubleChance": {
-     "1X": 1.27,
-     "12": 1.2,
-     "X2": 1.6
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.22,
-      "under": 3.63
-     },
-     "2.0": {
-      "over": 1.37,
-      "under": 2.74
-     },
-     "2.5": {
-      "over": 1.82,
-      "under": 1.84
-     },
-     "3.0": {
-      "over": 2.54,
-      "under": 1.43
-     },
-     "3.5": {
-      "over": 3.26,
-      "under": 1.27
-     },
-     "0.5": {
-      "over": 1.26,
-      "under": 3.21
-     },
-     "1.0": {
-      "over": 1.63,
-      "under": 2.09
-     }
-    }
-   }
-  },
-  "s9-99.783982204": {
-   "time": "2027-01-01T16:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "USM Setif",
-   "away": "SA Setif",
-   "markets": {
-    "1x2": {
-     "1": 2.68,
-     "X": 3.11,
-     "2": 2.34
-    },
-    "doubleChance": {
-     "1X": 1.44,
-     "12": 1.25,
-     "X2": 1.33
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.38,
-      "under": 2.73
-     },
-     "2.0": {
-      "over": 1.69,
-      "under": 2.0
-     },
-     "2.5": {
-      "over": 2.3,
-      "under": 1.52
-     },
-     "1.0": {
-      "over": 1.82,
-      "under": 1.84
-     }
-    }
-   }
-  },
-  "s9-99.783797610": {
-   "time": "2027-01-01T16:00:00+00:00",
-   "league": "Qatar Emir Cup",
-   "home": "Al Kharaitiyat",
-   "away": "Al Waab",
-   "markets": {
-    "1x2": {
-     "1": 2.18,
-     "X": 3.14,
-     "2": 3.01
-    },
-    "doubleChance": {
-     "1X": 1.29,
-     "12": 1.25,
-     "X2": 1.52
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 7.9
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.75
-     },
-     "1.5": {
-      "over": 1.31,
-      "under": 2.92
-     },
-     "2.0": {
-      "over": 1.51,
-      "under": 2.26
-     },
-     "2.5": {
-      "over": 2.01,
-      "under": 1.69
-     },
-     "3.0": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "3.5": {
-      "over": 3.5,
-      "under": 1.22
-     },
-     "4.0": {
-      "over": 6.0,
-      "under": 1.07
-     },
-     "4.5": {
-      "over": 6.7,
-      "under": 1.05
-     },
-     "5.5": {
-      "over": 11.0,
-      "under": 1.03
-     },
-     "0.75": {
-      "over": 1.54,
-      "under": 2.24
-     },
      "1.25": {
-      "over": 2.33,
-      "under": 1.5
+      "over": 1.92,
+      "under": 1.82
      },
      "1.75": {
-      "over": 3.52,
-      "under": 1.22
-     },
-     "2.25": {
-      "over": 5.85,
-      "under": 1.07
-     },
-     "2.75": {
-      "over": 2.28,
-      "under": 1.5
-     },
-     "3.25": {
-      "over": 3.14,
-      "under": 1.27
-     },
-     "3.75": {
-      "over": 4.35,
-      "under": 1.14
-     },
-     "4.25": {
-      "over": 6.35,
-      "under": 1.06
-     }
-    }
-   }
-  },
-  "s9-99.782894761": {
-   "time": "2027-01-01T16:00:00+00:00",
-   "league": "Djibouti. Division 1",
-   "home": "AS Port",
-   "away": "Guelleh Batal",
-   "markets": {
-    "1x2": {
-     "1": 1.53,
-     "X": 3.98,
-     "2": 4.92
-    },
-    "doubleChance": {
-     "1X": 10.0,
-     "12": 1.15,
-     "X2": 2.18
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.19,
-      "under": 3.99
-     },
-     "2.0": {
-      "over": 1.31,
-      "under": 3.05
-     },
-     "2.5": {
-      "over": 1.71,
-      "under": 1.96
-     },
-     "3.0": {
-      "over": 2.3,
-      "under": 1.52
-     },
-     "3.5": {
-      "over": 2.95,
-      "under": 1.33
-     },
-     "0.5": {
-      "over": 1.2,
-      "under": 3.7
-     },
-     "1.0": {
-      "over": 1.45,
-      "under": 2.47
-     }
-    }
-   }
-  },
-  "s9-99.783396483": {
-   "time": "2027-01-01T16:00:00+00:00",
-   "league": "Northern Ireland. Championship",
-   "home": "Newry City AFC",
-   "away": "Rathfriland Rangers",
-   "markets": {
-    "1x2": {
-     "1": 1.56,
-     "X": 3.78,
-     "2": 4.92
-    },
-    "doubleChance": {
-     "1X": 1.1,
-     "12": 1.17,
-     "X2": 2.12
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.02,
-      "under": 12.0
-     },
-     "1.0": {
-      "over": 1.03,
-      "under": 9.0
-     },
-     "1.5": {
-      "over": 1.15,
-      "under": 4.6
-     },
-     "2.0": {
-      "over": 1.22,
-      "under": 3.5
-     },
-     "2.5": {
-      "over": 1.54,
-      "under": 2.19
-     },
-     "3.0": {
-      "over": 1.86,
-      "under": 1.76
-     },
-     "3.5": {
-      "over": 2.38,
-      "under": 1.49
-     },
-     "4.0": {
-      "over": 3.42,
-      "under": 1.23
-     },
-     "4.5": {
-      "over": 4.1,
-      "under": 1.16
-     },
-     "5.0": {
-      "over": 6.9,
-      "under": 1.04
-     },
-     "5.5": {
-      "over": 7.5,
-      "under": 1.07
-     },
-     "6.5": {
-      "over": 10.5,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.36,
-      "under": 2.77
-     },
-     "1.25": {
-      "over": 1.88,
-      "under": 1.77
-     },
-     "1.75": {
-      "over": 1.19,
-      "under": 4.2
-     },
-     "2.25": {
-      "over": 1.38,
-      "under": 2.63
-     },
-     "2.75": {
-      "over": 1.67,
-      "under": 1.98
-     },
-     "3.25": {
-      "over": 2.1,
-      "under": 1.59
-     },
-     "3.75": {
-      "over": 2.74,
-      "under": 1.35
-     },
-     "4.25": {
-      "over": 3.78,
-      "under": 1.19
-     }
-    }
-   }
-  },
-  "s9-99.783605744": {
-   "time": "2027-01-01T16:00:00+00:00",
-   "league": "Mauritania. Championnat D1",
-   "home": "Pompier",
-   "away": "Kaedi",
-   "markets": {
-    "1x2": {
-     "1": 1.5,
-     "X": 3.48,
-     "2": 6.44
-    },
-    "doubleChance": {
-     "1X": 1.05,
-     "12": 1.2,
-     "X2": 2.23
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.03,
-      "under": 12.0
-     },
-     "1.0": {
-      "over": 1.05,
-      "under": 6.5
-     },
-     "1.5": {
-      "over": 1.31,
-      "under": 2.92
-     },
-     "2.0": {
-      "over": 1.51,
-      "under": 2.26
-     },
-     "2.5": {
-      "over": 2.02,
-      "under": 1.68
-     },
-     "3.0": {
-      "over": 2.83,
-      "under": 1.33
-     },
-     "3.5": {
-      "over": 3.48,
-      "under": 1.22
-     },
-     "4.0": {
-      "over": 6.05,
-      "under": 1.06
-     },
-     "4.5": {
-      "over": 6.5,
-      "under": 1.08
-     },
-     "5.5": {
-      "over": 15.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.58,
-      "under": 2.16
-     },
-     "1.25": {
-      "over": 2.38,
-      "under": 1.48
-     },
-     "1.75": {
-      "over": 1.39,
-      "under": 2.59
-     },
-     "2.25": {
-      "over": 1.76,
-      "under": 1.86
-     },
-     "2.75": {
-      "over": 2.28,
-      "under": 1.5
-     },
-     "3.25": {
-      "over": 3.14,
-      "under": 1.27
-     }
-    }
-   }
-  },
-  "s9-99.783593760": {
-   "time": "2027-01-01T16:15:00+00:00",
-   "league": "Sierra Leone. Premier League",
-   "home": "Mighty Blackpool",
-   "away": "Diamond Stars",
-   "markets": {
-    "1x2": {
-     "1": 2.66,
-     "X": 2.58,
-     "2": 2.79
-    },
-    "doubleChance": {
-     "1X": 1.32,
-     "12": 1.36,
-     "X2": 1.35
-    },
-    "totals": {
-     "0.5": {
-      "over": 1.11,
-      "under": 4.8
-     },
-     "1.0": {
-      "over": 1.21,
-      "under": 3.58
-     },
-     "1.5": {
-      "over": 1.69,
-      "under": 2.01
-     },
-     "2.0": {
-      "over": 2.33,
-      "under": 1.48
-     },
-     "2.5": {
-      "over": 3.08,
-      "under": 1.28
-     },
-     "3.0": {
-      "over": 5.7,
-      "under": 1.08
-     },
-     "3.5": {
-      "over": 6.55,
-      "under": 1.05
-     },
-     "4.5": {
-      "over": 12.0,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.98,
-      "under": 1.69
-     },
-     "1.25": {
-      "over": 3.35,
-      "under": 1.24
-     },
-     "1.75": {
-      "over": 1.9,
-      "under": 1.73
-     },
-     "2.25": {
-      "over": 2.7,
-      "under": 1.36
-     },
-     "2.75": {
-      "over": 3.92,
-      "under": 1.18
-     }
-    }
-   }
-  },
-  "s9-99.782840415": {
-   "time": "2027-01-01T16:30:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Libyan Stadium",
-   "away": "Al Bashaer Club",
-   "markets": {
-    "1x2": {
-     "1": 2.1,
-     "X": 3.07,
-     "2": 3.25
-    },
-    "doubleChance": {
-     "1X": 1.24,
-     "12": 1.25,
-     "X2": 1.56
-    },
-    "totals": {
-     "1.5": {
-      "over": 1.43,
-      "under": 2.55
-     },
-     "2.0": {
-      "over": 1.8,
-      "under": 1.86
-     },
-     "2.5": {
-      "over": 2.47,
+      "over": 2.66,
       "under": 1.45
      },
-     "0.5": {
-      "over": 1.41,
-      "under": 2.54
-     },
-     "1.0": {
-      "over": 2.09,
-      "under": 1.63
+     "2.75": {
+      "over": 7.62,
+      "under": 1.06
      }
     }
    }
   },
-  "s9-99.783626609": {
+  "s9-99.784075716": {
    "time": "2027-01-01T16:30:00+00:00",
    "league": "Saudi Arabia. Saudi Professional League",
    "home": "Al Nassr",
    "away": "Al-Hilal Riyadh",
    "markets": {
     "1x2": {
-     "1": 4.06,
-     "X": 4.07,
-     "2": 1.73
+     "1": 3.65,
+     "X": 4.16,
+     "2": 1.86
     },
     "doubleChance": {
-     "1X": 2.01,
-     "12": 1.21,
-     "X2": 1.21
+     "1X": 1.93,
+     "12": 1.23,
+     "X2": 1.29
     },
     "totals": {
-     "1.0": {
-      "over": 1.02,
-      "under": 7.48
-     },
      "1.5": {
-      "over": 1.08,
-      "under": 5.32
+      "over": 1.13,
+      "under": 6.38
      },
      "2.0": {
-      "over": 1.13,
-      "under": 4.47
+      "over": 1.2,
+      "under": 4.58
      },
      "2.5": {
-      "over": 1.41,
-      "under": 2.58
+      "over": 1.45,
+      "under": 2.79
      },
      "3.0": {
-      "over": 1.63,
-      "under": 2.11
+      "over": 1.7,
+      "under": 2.18
      },
      "3.5": {
-      "over": 2.07,
-      "under": 1.71
+      "over": 2.21,
+      "under": 1.69
      },
      "4.0": {
-      "over": 2.78,
-      "under": 1.38
+      "over": 2.92,
+      "under": 1.41
      },
      "4.5": {
-      "over": 3.31,
-      "under": 1.26
-     },
-     "5.0": {
-      "over": 5.17,
-      "under": 1.1
-     },
-     "5.5": {
-      "over": 5.73,
-      "under": 1.07
-     },
-     "6.5": {
-      "over": 6.63,
-      "under": 1.04
-     },
-     "7.5": {
-      "over": 7.47,
-      "under": 1.02
-     },
-     "0.75": {
-      "over": 1.3,
-      "under": 3.17
-     },
-     "1.25": {
-      "over": 1.81,
-      "under": 2.01
-     },
-     "1.75": {
-      "over": 2.47,
-      "under": 1.5
-     },
-     "2.25": {
-      "over": 3.78,
-      "under": 1.22
-     },
-     "2.75": {
-      "over": 1.5,
-      "under": 2.33
-     },
-     "3.25": {
-      "over": 1.85,
-      "under": 1.85
-     },
-     "3.75": {
-      "over": 2.34,
-      "under": 1.54
-     },
-     "4.25": {
-      "over": 3.06,
+      "over": 3.5,
       "under": 1.31
      },
-     "4.75": {
-      "over": 4.01,
-      "under": 1.17
+     "5.0": {
+      "over": 6.08,
+      "under": 1.13
      },
-     "5.25": {
-      "over": 5.44,
-      "under": 1.08
+     "5.5": {
+      "over": 6.42,
+      "under": 1.12
+     },
+     "6.5": {
+      "over": 11.0,
+      "under": 1.05
+     },
+     "0.75": {
+      "over": 1.38,
+      "under": 3.12
+     },
+     "1.25": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "1.75": {
+      "over": 2.84,
+      "under": 1.44
+     },
+     "2.25": {
+      "over": 4.54,
+      "under": 1.2
+     },
+     "2.75": {
+      "over": 7.28,
+      "under": 1.1
+     },
+     "3.25": {
+      "over": 1.9,
+      "under": 1.92
+     },
+     "3.75": {
+      "over": 2.4,
+      "under": 1.58
+     },
+     "4.25": {
+      "over": 3.21,
+      "under": 1.35
+     },
+     "4.75": {
+      "over": 4.35,
+      "under": 1.22
+     },
+     "5.75": {
+      "over": 9.2,
+      "under": 1.06
      },
      "0.5": {
-      "over": 1.24,
-      "under": 3.75
+      "over": 1.25,
+      "under": 4.03
+     },
+     "1.0": {
+      "over": 1.56,
+      "under": 2.48
+     }
+    }
+   }
+  },
+  "s9-99.784078855": {
+   "time": "2027-01-01T16:30:00+00:00",
+   "league": "Libya. Premier League",
+   "home": "Libyan Stadium",
+   "away": "Al Bashaer Club",
+   "markets": {
+    "1x2": {
+     "1": 2.29,
+     "X": 3.21,
+     "2": 2.95
+    },
+    "doubleChance": {
+     "1X": 1.34,
+     "12": 1.29,
+     "X2": 1.54
+    },
+    "totals": {
+     "1.5": {
+      "over": 1.41,
+      "under": 2.68
+     },
+     "2.0": {
+      "over": 1.78,
+      "under": 2.0
+     },
+     "2.5": {
+      "over": 2.38,
+      "under": 1.51
+     },
+     "3.0": {
+      "over": 3.66,
+      "under": 1.25
+     },
+     "0.75": {
+      "over": 1.79,
+      "under": 1.98
+     },
+     "1.25": {
+      "over": 3.09,
+      "under": 1.33
+     },
+     "1.75": {
+      "over": 1.54,
+      "under": 2.33
+     },
+     "2.25": {
+      "over": 2.1,
+      "under": 1.7
+     },
+     "2.75": {
+      "over": 2.9,
+      "under": 1.37
+     },
+     "0.5": {
+      "over": 1.51,
+      "under": 2.39
+     },
+     "1.0": {
+      "over": 2.42,
+      "under": 1.54
      }
     }
    }
@@ -8166,59 +1936,59 @@
    "away": "Caernarfon Town",
    "markets": {
     "1x2": {
-     "1": 2.41,
-     "X": 3.24,
-     "2": 2.54
+     "1": 2.27,
+     "X": 3.25,
+     "2": 2.8
     },
     "doubleChance": {
-     "1X": 1.39,
+     "1X": 1.33,
      "12": 1.24,
-     "X2": 1.43
+     "X2": 1.49
     },
     "totals": {
      "0.5": {
       "over": 1.01,
-      "under": 10.2
+      "under": 10.0
      },
      "1.0": {
       "over": 1.01,
-      "under": 8.4
+      "under": 8.5
      },
      "1.5": {
       "over": 1.23,
       "under": 3.42
      },
      "2.0": {
-      "over": 1.38,
-      "under": 2.63
+      "over": 1.36,
+      "under": 2.69
      },
      "2.5": {
-      "over": 1.82,
-      "under": 1.85
+      "over": 1.81,
+      "under": 1.86
      },
      "3.0": {
-      "over": 2.41,
-      "under": 1.45
+      "over": 2.38,
+      "under": 1.46
      },
      "3.5": {
-      "over": 3.04,
-      "under": 1.29
+      "over": 2.97,
+      "under": 1.3
      },
      "4.0": {
-      "over": 5.05,
-      "under": 1.1
+      "over": 4.95,
+      "under": 1.11
      },
      "4.5": {
-      "over": 5.75,
-      "under": 1.07
+      "over": 5.65,
+      "under": 1.08
      },
      "5.0": {
-      "over": 7.8,
-      "under": 1.04
+      "over": 8.4,
+      "under": 1.03
      },
      "5.5": {
-      "over": 9.6,
-      "under": 1.01
+      "over": 10.5,
+      "under": 1.05
      },
      "6.5": {
       "over": 15.0,
@@ -8229,31 +1999,31 @@
       "under": 2.49
      },
      "1.25": {
-      "over": 2.12,
-      "under": 1.6
+      "over": 2.1,
+      "under": 1.61
      },
      "1.75": {
-      "over": 3.15,
-      "under": 1.27
+      "over": 3.1,
+      "under": 1.28
      },
      "2.25": {
       "over": 5.2,
       "under": 1.1
      },
      "2.75": {
-      "over": 2.02,
-      "under": 1.64
+      "over": 1.99,
+      "under": 1.66
      },
      "3.25": {
-      "over": 2.7,
+      "over": 2.69,
       "under": 1.36
      },
      "3.75": {
-      "over": 3.7,
-      "under": 1.2
+      "over": 3.58,
+      "under": 1.21
      },
      "4.25": {
-      "over": 5.4,
+      "over": 5.3,
       "under": 1.09
      }
     }
@@ -8350,14 +2120,14 @@
    "away": "Sheffield United",
    "markets": {
     "1x2": {
-     "1": 3.19,
-     "X": 3.3,
-     "2": 2.21
+     "1": 3.06,
+     "X": 3.24,
+     "2": 2.3
     },
     "doubleChance": {
-     "1X": 1.62,
-     "12": 1.3,
-     "X2": 1.32
+     "1X": 1.58,
+     "12": 1.31,
+     "X2": 1.34
     },
     "totals": {
      "1.0": {
@@ -8366,34 +2136,34 @@
      },
      "1.5": {
       "over": 1.22,
-      "under": 3.48
+      "under": 3.5
      },
      "2.0": {
       "over": 1.36,
-      "under": 2.73
+      "under": 2.74
      },
      "2.5": {
-      "over": 1.83,
-      "under": 1.91
+      "over": 1.82,
+      "under": 1.92
      },
      "3.0": {
-      "over": 2.36,
-      "under": 1.48
+      "over": 2.33,
+      "under": 1.49
      },
      "3.5": {
-      "over": 2.92,
-      "under": 1.31
+      "over": 2.88,
+      "under": 1.32
      },
      "4.0": {
-      "over": 4.8,
+      "over": 4.7,
       "under": 1.12
      },
      "4.5": {
-      "over": 5.5,
-      "under": 1.08
+      "over": 5.4,
+      "under": 1.09
      },
      "5.0": {
-      "over": 8.2,
+      "over": 8.1,
       "under": 1.03
      },
      "5.5": {
@@ -8401,7 +2171,7 @@
       "under": 1.01
      },
      "6.5": {
-      "over": 26.0,
+      "over": 23.0,
       "under": 1.01
      },
      "0.75": {
@@ -8417,23 +2187,23 @@
       "under": 1.28
      },
      "2.25": {
-      "over": 5.3,
-      "under": 1.09
+      "over": 5.2,
+      "under": 1.1
      },
      "2.75": {
-      "over": 2.01,
-      "under": 1.68
+      "over": 1.99,
+      "under": 1.69
      },
      "3.25": {
-      "over": 2.63,
-      "under": 1.38
+      "over": 2.59,
+      "under": 1.39
      },
      "3.75": {
       "over": 3.5,
       "under": 1.22
      },
      "4.25": {
-      "over": 5.15,
+      "over": 5.05,
       "under": 1.1
      },
      "0.5": {
@@ -8450,87 +2220,83 @@
    "away": "Queen's University Belfast A.F.C.",
    "markets": {
     "1x2": {
-     "1": 1.87,
-     "X": 3.58,
-     "2": 3.39
+     "1": 1.83,
+     "X": 3.62,
+     "2": 3.49
     },
     "doubleChance": {
-     "1X": 1.22,
-     "12": 1.19,
-     "X2": 1.73
+     "1X": 1.21,
+     "12": 1.18,
+     "X2": 1.76
     },
     "totals": {
      "0.5": {
       "over": 1.02,
-      "under": 12.0
+      "under": 11.9
      },
      "1.0": {
-      "over": 1.03,
+      "over": 1.02,
       "under": 9.0
      },
      "1.5": {
-      "over": 1.14,
-      "under": 4.4
+      "over": 1.12,
+      "under": 4.75
      },
      "2.0": {
-      "over": 1.22,
-      "under": 3.5
+      "over": 1.19,
+      "under": 3.82
      },
      "2.5": {
-      "over": 1.58,
-      "under": 2.18
+      "over": 1.52,
+      "under": 2.31
      },
      "3.0": {
-      "over": 1.94,
-      "under": 1.7
+      "over": 1.81,
+      "under": 1.81
      },
      "3.5": {
-      "over": 2.46,
-      "under": 1.43
+      "over": 2.3,
+      "under": 1.49
      },
      "4.0": {
-      "over": 3.75,
-      "under": 1.19
+      "over": 3.34,
+      "under": 1.24
      },
      "4.5": {
-      "over": 4.45,
-      "under": 1.14
+      "over": 4.05,
+      "under": 1.16
      },
      "5.5": {
       "over": 7.0,
       "under": 1.08
      },
      "6.5": {
-      "over": 11.0,
+      "over": 10.5,
       "under": 1.02
      },
-     "0.75": {
-      "over": 1.33,
-      "under": 2.89
-     },
      "1.25": {
-      "over": 1.89,
-      "under": 1.76
+      "over": 1.83,
+      "under": 1.82
      },
      "1.75": {
-      "over": 1.17,
-      "under": 3.96
+      "over": 2.66,
+      "under": 1.39
      },
      "2.25": {
-      "over": 1.39,
-      "under": 2.59
+      "over": 1.35,
+      "under": 2.74
      },
      "2.75": {
-      "over": 1.71,
-      "under": 1.92
+      "over": 1.63,
+      "under": 2.03
      },
      "3.25": {
-      "over": 2.19,
-      "under": 1.54
+      "over": 2.06,
+      "under": 1.62
      },
      "3.75": {
-      "over": 2.88,
-      "under": 1.32
+      "over": 2.69,
+      "under": 1.36
      },
      "4.25": {
       "over": 3.9,
