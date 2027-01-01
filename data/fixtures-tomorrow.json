@@ -1,2883 +1,993 @@
 {
- "date": "2027-01-02",
- "generatedAt": "2027-01-01T19:47:53.608769+00:00",
+ "date": "2027-01-03",
+ "generatedAt": "2027-01-01T23:37:14.613920+00:00",
  "fixtures": [
   {
-   "eventId": "s9-99.781199898",
-   "time": "2027-01-02T04:00:00+00:00",
-   "league": "Australia. A League",
-   "home": "Wellington Phoenix",
-   "away": "Newcastle Jets"
+   "eventId": "s9-99.784074286",
+   "time": "2027-01-02T21:00:00+00:00",
+   "league": "Trinidad & Tobago Pro League. Premier League",
+   "home": "QPCC",
+   "away": "Morvant Caledonia"
   },
   {
-   "eventId": "s9-99.783545824",
-   "time": "2027-01-02T05:50:00+00:00",
-   "league": "Australia. A League. Women",
-   "home": "Sydney (Women)",
-   "away": "Brisbane Roar (Women)"
-  },
-  {
-   "eventId": "s9-99.783072354",
-   "time": "2027-01-02T06:00:00+00:00",
-   "league": "Australia. A League. Women",
-   "home": "Canberra United (Women)",
-   "away": "Melbourne Victory (Women)"
-  },
-  {
-   "eventId": "s9-99.783887344",
-   "time": "2027-01-02T06:00:00+00:00",
-   "league": "Vietnam Championship U19",
-   "home": "TT TT Ninh Binh II U19",
-   "away": "Ha Noi U19"
-  },
-  {
-   "eventId": "s9-99.783970838",
-   "time": "2027-01-02T06:30:00+00:00",
-   "league": "Vietnam Championship U19",
-   "home": "Tay Ninh U19",
-   "away": "Dak Lak U19"
-  },
-  {
-   "eventId": "s9-99.783072752",
-   "time": "2027-01-02T07:00:00+00:00",
-   "league": "Australia. A League. Women",
-   "home": "Western Sydney Wanderers (Women)",
-   "away": "Adelaide United (Women)"
-  },
-  {
-   "eventId": "s9-99.783551694",
-   "time": "2027-01-02T07:00:00+00:00",
-   "league": "Hong Kong. Premier League",
-   "home": "Eastern District",
-   "away": "Lee Man"
-  },
-  {
-   "eventId": "s9-99.784047878",
-   "time": "2027-01-02T07:30:00+00:00",
-   "league": "Chinese Taipei. Football League. Women",
-   "home": "Taichung Blue Whale (Women)",
-   "away": "Taipei Bravo (Women)"
-  },
-  {
-   "eventId": "s9-99.783887682",
-   "time": "2027-01-02T07:30:00+00:00",
-   "league": "Vietnam Championship U19",
-   "home": "PVF Vietnam U19",
-   "away": "Tre Phu Dong U19"
-  },
-  {
-   "eventId": "s9-99.784029281",
-   "time": "2027-01-02T08:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "ES Mostaganem U20",
-   "away": "CR Temouchent U20"
-  },
-  {
-   "eventId": "s9-99.784038938",
-   "time": "2027-01-02T08:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "MC Ouled Yaich U20",
-   "away": "USM Blida U20"
-  },
-  {
-   "eventId": "s9-99.784096609",
-   "time": "2027-01-02T08:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "Sidi Benali U20",
-   "away": "RCG Oran U20"
-  },
-  {
-   "eventId": "s9-99.783938561",
-   "time": "2027-01-02T08:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "USM Annaba U20",
-   "away": "US Boukhadra U20"
-  },
-  {
-   "eventId": "s9-99.783859548",
-   "time": "2027-01-02T08:30:00+00:00",
-   "league": "Bangladesh. Premier League",
-   "home": "Abahani Limited Dhaka",
-   "away": "Fortis Limited"
-  },
-  {
-   "eventId": "s9-99.784095299",
-   "time": "2027-01-02T08:30:00+00:00",
-   "league": "Bangladesh. Premier League",
-   "home": "Dhaka Wanderers",
-   "away": "Rahmatganj MFS"
-  },
-  {
-   "eventId": "s9-99.783962260",
-   "time": "2027-01-02T08:30:00+00:00",
-   "league": "Cambodia Championship. League 2",
-   "home": "Kandal United",
-   "away": "Phnom Penh City"
-  },
-  {
-   "eventId": "s9-99.783861155",
-   "time": "2027-01-02T08:30:00+00:00",
-   "league": "Myanmar. Premier League",
-   "home": "Shan United",
-   "away": "Yangon City"
-  },
-  {
-   "eventId": "s9-99.783970835",
-   "time": "2027-01-02T08:30:00+00:00",
-   "league": "Vietnam Championship U19",
-   "home": "Dong Nai U19",
-   "away": "Khanh Hoa U19"
-  },
-  {
-   "eventId": "s9-99.781197294",
-   "time": "2027-01-02T08:40:00+00:00",
-   "league": "Australia. A League",
-   "home": "Sydney",
-   "away": "Brisbane Roar"
-  },
-  {
-   "eventId": "s9-99.784094630",
-   "time": "2027-01-02T08:45:00+00:00",
-   "league": "Malaysia. Liga A1",
-   "home": "Malaysia University",
-   "away": "Darul Takzim II"
-  },
-  {
-   "eventId": "s9-99.781925913",
-   "time": "2027-01-02T09:00:00+00:00",
-   "league": "Cyprus Championship U19",
-   "home": "Omonia 29th May U19",
-   "away": "Omonia U19"
-  },
-  {
-   "eventId": "s9-99.784037074",
-   "time": "2027-01-02T09:00:00+00:00",
-   "league": "Israel Cup U19",
-   "home": "Hapoel Raanana U19",
-   "away": "Hapoel Aliyah Kfar Saba U19"
-  },
-  {
-   "eventId": "s9-99.783859031",
-   "time": "2027-01-02T09:00:00+00:00",
-   "league": "Myanmar. Premier League",
-   "home": "Hantharwady United",
-   "away": "Dagon Star United"
-  },
-  {
-   "eventId": "s9-99.784029656",
-   "time": "2027-01-02T09:30:00+00:00",
-   "league": "Algerian Championship. Women",
-   "home": "CEA Setif (Women)",
-   "away": "ASEAC (Women)"
-  },
-  {
-   "eventId": "s9-99.783937535",
-   "time": "2027-01-02T09:30:00+00:00",
-   "league": "Algerian Championship. Women",
-   "home": "Constantine (Women)",
-   "away": "MC Alger (Women)"
-  },
-  {
-   "eventId": "s9-99.784020053",
-   "time": "2027-01-02T09:30:00+00:00",
-   "league": "Algerian Championship. Women",
-   "home": "MC Oran (Women)",
-   "away": "JS Saoura (Women)"
-  },
-  {
-   "eventId": "s9-99.782822424",
-   "time": "2027-01-02T10:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "Mekhadma U20",
-   "away": "Asnam U20"
-  },
-  {
-   "eventId": "s9-99.783550000",
-   "time": "2027-01-02T10:00:00+00:00",
-   "league": "Hong Kong. Premier League",
-   "home": "Kowloon City",
-   "away": "Shatin"
-  },
-  {
-   "eventId": "s9-99.783857249",
-   "time": "2027-01-02T10:00:00+00:00",
-   "league": "Italy. Campionato Nazionale Primavera",
-   "home": "Juventus U20",
-   "away": "Bologna 1909 U20"
-  },
-  {
-   "eventId": "s9-99.783859545",
-   "time": "2027-01-02T10:00:00+00:00",
-   "league": "Italy. Campionato Nazionale Primavera",
-   "home": "Lecce U20",
-   "away": "Empoli U20"
-  },
-  {
-   "eventId": "s9-99.782823101",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "Ghardaia U20",
-   "away": "Sidi Amrane U20"
-  },
-  {
-   "eventId": "s9-99.782823662",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "Nezla U20",
-   "away": "Aflou U20"
-  },
-  {
-   "eventId": "s9-99.783356593",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Cambodia. Metfone C-League",
-   "home": "Life",
-   "away": "Kompong Dewa"
-  },
-  {
-   "eventId": "s9-99.783388860",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Cambodia. Metfone C-League",
-   "home": "Naga World",
-   "away": "Royal Cambodian Armed Forces"
-  },
-  {
-   "eventId": "s9-99.783962931",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Iraq. Premier Division League",
-   "home": "Al Jaish Baghdad",
-   "away": "Al Hashd Al Shaabi"
-  },
-  {
-   "eventId": "s9-99.783962550",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Iraq. Premier Division League",
-   "home": "Amanat Baghdad",
-   "away": "Kadhimiya"
-  },
-  {
-   "eventId": "s9-99.783687723",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Syria. Premier League",
-   "home": "Al-Shorta Damascus",
-   "away": "Al-Ittihad Aleppo"
-  },
-  {
-   "eventId": "s9-99.783887685",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Vietnamese National Cup",
-   "home": "Bac Ninh",
-   "away": "Van Hien University"
-  },
-  {
-   "eventId": "s9-99.783891930",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Vietnamese National Cup",
-   "home": "Nam Dinh",
-   "away": "Xuan Thien Phu Tho"
-  },
-  {
-   "eventId": "s9-99.783892399",
-   "time": "2027-01-02T11:00:00+00:00",
-   "league": "Vietnamese National Cup",
-   "home": "Song Lam Nghe An",
-   "away": "Cong An Nhan Dan"
-  },
-  {
-   "eventId": "s9-99.783431434",
-   "time": "2027-01-02T11:15:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Sajer",
-   "away": "Al Noor"
-  },
-  {
-   "eventId": "s9-99.783974958",
-   "time": "2027-01-02T11:30:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Shafaram",
-   "away": "Hapoel Kaukab"
-  },
-  {
-   "eventId": "s9-99.779265351",
-   "time": "2027-01-02T11:30:00+00:00",
-   "league": "Italy. Serie A",
-   "home": "Cagliari Calcio",
-   "away": "Genoa"
-  },
-  {
-   "eventId": "s9-99.784049650",
-   "time": "2027-01-02T11:45:00+00:00",
+   "eventId": "s9-99.784049210",
+   "time": "2027-01-02T22:00:00+00:00",
    "league": "Brazil. Copa Sao Paulo de Futebol Youth",
-   "home": "America SP U20",
-   "away": "Athletic Club MG U20"
+   "home": "Atletico Mineiro U20",
+   "away": "Associacao Atletica Ponte Preta U20"
   },
   {
-   "eventId": "s9-99.783966743",
-   "time": "2027-01-02T12:00:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Bnei Maghar",
-   "away": "Hapoel Bney Jdaide"
+   "eventId": "s9-99.783864733",
+   "time": "2027-01-02T22:00:00+00:00",
+   "league": "Trinidad & Tobago Pro League. Premier League",
+   "home": "San Juan Jabloteh",
+   "away": "La Horquetta Rangers"
   },
   {
-   "eventId": "s9-99.783852796",
-   "time": "2027-01-02T12:00:00+00:00",
+   "eventId": "s9-99.784062638",
+   "time": "2027-01-02T23:00:00+00:00",
+   "league": "Trinidad & Tobago Pro League. Premier League",
+   "home": "Central TT",
+   "away": "Point Fortin Civic"
+  },
+  {
+   "eventId": "s9-99.784123755",
+   "time": "2027-01-03T00:00:00+00:00",
+   "league": "Trinidad & Tobago Pro League. Premier League",
+   "home": "Eagles Cunupia",
+   "away": "Police Saint James"
+  },
+  {
+   "eventId": "s9-99.784059703",
+   "time": "2027-01-03T00:15:00+00:00",
+   "league": "Brazil. Copa Sao Paulo de Futebol Youth",
+   "home": "AA Francana U20",
+   "away": "Uniao Atletico U20"
+  },
+  {
+   "eventId": "s9-99.784062642",
+   "time": "2027-01-03T02:00:00+00:00",
+   "league": "Japan. Universities Championship. Women",
+   "home": "Yamanashi Gakuin University (Women)",
+   "away": "Kokushikan University (Women)"
+  },
+  {
+   "eventId": "s9-99.784026065",
+   "time": "2027-01-03T04:30:00+00:00",
+   "league": "India. RFDL U21",
+   "home": "Adamas United U21",
+   "away": "Diamond Rock U21"
+  },
+  {
+   "eventId": "s9-99.784093626",
+   "time": "2027-01-03T04:30:00+00:00",
+   "league": "India. RFDL U21",
+   "home": "Sports Odisha U21",
+   "away": "Punjab FC U21"
+  },
+  {
+   "eventId": "s9-99.781200455",
+   "time": "2027-01-03T06:00:00+00:00",
+   "league": "Australia. A League",
+   "home": "Melbourne Victory",
+   "away": "Perth Glory"
+  },
+  {
+   "eventId": "s9-99.783576091",
+   "time": "2027-01-03T08:30:00+00:00",
+   "league": "Hong Kong. Premier League",
+   "home": "Hong Kong Football Club",
+   "away": "Southern District"
+  },
+  {
+   "eventId": "s9-99.783420849",
+   "time": "2027-01-03T10:00:00+00:00",
    "league": "Italy. Campionato Nazionale Primavera",
-   "home": "Milan U20",
-   "away": "Como U20"
+   "home": "Genoa C.F.C. U20",
+   "away": "Lazio U20"
   },
   {
-   "eventId": "s9-99.783394477",
-   "time": "2027-01-02T12:00:00+00:00",
-   "league": "Spain. Primera Division RFEF. Group 1",
-   "home": "Mirandes",
-   "away": "Cultural y Deportiva Leonesa"
+   "eventId": "s9-99.783420848",
+   "time": "2027-01-03T10:00:00+00:00",
+   "league": "Italy. Campionato Nazionale Primavera",
+   "home": "Roma U20",
+   "away": "Cagliari Calcio U20"
   },
   {
-   "eventId": "s9-99.783389439",
-   "time": "2027-01-02T12:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Guilsfield",
-   "away": "Newtown"
+   "eventId": "s9-99.783901106",
+   "time": "2027-01-03T10:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Cordoba II",
+   "away": "Egabrense"
   },
   {
-   "eventId": "s9-99.783597711",
-   "time": "2027-01-02T12:05:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al Najoom",
-   "away": "Al-Arabi Al Saudi"
+   "eventId": "s9-99.783652366",
+   "time": "2027-01-03T10:45:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 3",
+   "home": "CD Guarnizo",
+   "away": "CD Barquereno"
   },
   {
-   "eventId": "s9-99.783593082",
-   "time": "2027-01-02T12:05:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al-Rawdhah",
-   "away": "Jerash"
+   "eventId": "s9-99.783894790",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "Vitoria Guimaraes II",
+   "away": "Marco 09"
   },
   {
-   "eventId": "s9-99.783600409",
-   "time": "2027-01-02T12:15:00+00:00",
-   "league": "Malaysia. SuperLeague",
-   "home": "Melaka",
-   "away": "Terengganu Kuala Nerus"
+   "eventId": "s9-99.783416335",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 2",
+   "home": "Cartagena",
+   "away": "Huesca"
   },
   {
-   "eventId": "s9-99.783594438",
-   "time": "2027-01-02T12:15:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al Sharq",
-   "away": "Al-Lewaa"
+   "eventId": "s9-99.783416332",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 2",
+   "home": "Juventud Torremolinos",
+   "away": "UD Ibiza"
   },
   {
-   "eventId": "s9-99.783592208",
-   "time": "2027-01-02T12:15:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Al-Kawkab",
-   "away": "Al Qous"
+   "eventId": "s9-99.783901113",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Bollullos",
+   "away": "Atletico Onubense"
   },
   {
-   "eventId": "s9-99.783431894",
-   "time": "2027-01-02T12:20:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Eetemad",
-   "away": "Al-Alamin"
+   "eventId": "s9-99.783901110",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Cadiz II",
+   "away": "Tomares"
   },
   {
-   "eventId": "s9-99.783431895",
-   "time": "2027-01-02T12:20:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Qaisoma",
-   "away": "Al Salam SK"
+   "eventId": "s9-99.783902241",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Real Balompedica Linense",
+   "away": "Chiclana de la Frontera"
   },
   {
-   "eventId": "s9-99.783431896",
-   "time": "2027-01-02T12:25:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Helaliah",
-   "away": "Bisha"
+   "eventId": "s9-99.783901769",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Sevilla III",
+   "away": "Real Betis III"
   },
   {
-   "eventId": "s9-99.781880162",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus Championship U19",
-   "home": "AEK Larnaca U19",
-   "away": "Apollon Limassol U19"
+   "eventId": "s9-99.783903727",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Utrera",
+   "away": "Dos Hermanas"
   },
   {
-   "eventId": "s9-99.781880160",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus Championship U19",
-   "home": "APOEL U19",
-   "away": "Chalkanoras Idaliou U19"
+   "eventId": "s9-99.783902649",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 3",
+   "home": "Cayon",
+   "away": "Naval Reinosa"
   },
   {
-   "eventId": "s9-99.781880444",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus Championship U19",
-   "home": "Aris Limassol U19",
-   "away": "Ethnikos Assia U19"
+   "eventId": "s9-99.783906564",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 9",
+   "home": "Atletico Malagueno",
+   "away": "UD San Pedro"
   },
   {
-   "eventId": "s9-99.781880445",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus Championship U19",
-   "home": "Ethnikos Achna U19",
-   "away": "AEL Limassol U19"
+   "eventId": "s9-99.782897244",
+   "time": "2027-01-03T11:30:00+00:00",
+   "league": "India. Super League",
+   "home": "East Bengal",
+   "away": "Odisha"
   },
   {
-   "eventId": "s9-99.781880161",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus Championship U19",
-   "home": "Olympiakos Nicosia U19",
-   "away": "Pafos U19"
+   "eventId": "s9-99.779271966",
+   "time": "2027-01-03T11:30:00+00:00",
+   "league": "Italy. Serie A",
+   "home": "Internazionale Milano",
+   "away": "Sassuolo Calcio"
   },
   {
-   "eventId": "s9-99.783867506",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus. Second Division",
-   "home": "ASIL Lysi",
-   "away": "Apea Akrotiriou"
-  },
-  {
-   "eventId": "s9-99.783867509",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus. Second Division",
-   "home": "Chalkanoras Idaliou",
-   "away": "Akritas Chlorakas"
-  },
-  {
-   "eventId": "s9-99.783972463",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus. Second Division",
-   "home": "Doxa Katokopias",
-   "away": "PAEEK"
-  },
-  {
-   "eventId": "s9-99.783885069",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus. Second Division",
-   "home": "Iraklis Gerolakkou",
-   "away": "MEAP Nisou"
-  },
-  {
-   "eventId": "s9-99.783885523",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Cyprus. Second Division",
-   "home": "Spartakos Kitiou",
-   "away": "Ethnikos Achna"
-  },
-  {
-   "eventId": "s9-99.780594648",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "England. Premier League",
-   "home": "Brighton & Hove Albion",
-   "away": "Manchester United"
-  },
-  {
-   "eventId": "s9-99.784028263",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Charalampos Kostoulas",
-   "away": "Manchester United"
-  },
-  {
-   "eventId": "s9-99.784028265",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Georginio Rutter",
-   "away": "Manchester United"
-  },
-  {
-   "eventId": "s9-99.784028264",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Stefanos Tzimas",
-   "away": "Manchester United"
-  },
-  {
-   "eventId": "s9-99.783947072",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Ethiopia. Premier League",
-   "home": "CBE SA",
-   "away": "Shaggar City"
-  },
-  {
-   "eventId": "s9-99.783979965",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Republic of Malawi. Premier League. Women",
-   "home": "Silver Strikers (Women)",
-   "away": "Ascent Academy (Women)"
-  },
-  {
-   "eventId": "s9-99.783980337",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Republic of Malawi. Super League",
-   "home": "Blue Eagles",
-   "away": "Kamuzu Barracks"
-  },
-  {
-   "eventId": "s9-99.783982512",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Republic of Malawi. Super League",
-   "home": "Karonga United",
-   "away": "Silver Strikers"
-  },
-  {
-   "eventId": "s9-99.783984920",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Republic of Malawi. Super League",
-   "home": "Mighty Wanderers",
-   "away": "CIVO United"
-  },
-  {
-   "eventId": "s9-99.783432481",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al-Deraa",
-   "away": "Taweek"
-  },
-  {
-   "eventId": "s9-99.782699930",
-   "time": "2027-01-02T12:30:00+00:00",
-   "league": "Scotland. Premier League",
-   "home": "Dundee",
-   "away": "Dundee United"
-  },
-  {
-   "eventId": "s9-99.783592214",
-   "time": "2027-01-02T12:35:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Jubbah",
-   "away": "Al Hada"
-  },
-  {
-   "eventId": "s9-99.783432482",
-   "time": "2027-01-02T12:35:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Fao",
-   "away": "Al Oyoon"
-  },
-  {
-   "eventId": "s9-99.784066372",
-   "time": "2027-01-02T12:45:00+00:00",
-   "league": "Oman. Division 1",
-   "home": "Al Mudhaibi",
-   "away": "Bidiyah"
-  },
-  {
-   "eventId": "s9-99.784068616",
-   "time": "2027-01-02T12:45:00+00:00",
-   "league": "Oman. Division 1",
-   "home": "Al-Wehda Sur",
-   "away": "Nizwa"
-  },
-  {
-   "eventId": "s9-99.783592211",
-   "time": "2027-01-02T12:45:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Najran",
-   "away": "Al Jubail Club"
-  },
-  {
-   "eventId": "s9-99.783432483",
-   "time": "2027-01-02T12:45:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Dahab",
-   "away": "Al Bteen"
-  },
-  {
-   "eventId": "s9-99.783432805",
-   "time": "2027-01-02T12:45:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Maseef",
-   "away": "Alhowra"
-  },
-  {
-   "eventId": "s9-99.783432806",
-   "time": "2027-01-02T12:45:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al Yarmook",
-   "away": "Blue Star Club"
-  },
-  {
-   "eventId": "s9-99.784096919",
-   "time": "2027-01-02T12:50:00+00:00",
-   "league": "Saudi Arabia. Division 2",
-   "home": "Qilwah",
-   "away": "Al-Washm"
-  },
-  {
-   "eventId": "s9-99.783432807",
-   "time": "2027-01-02T12:50:00+00:00",
-   "league": "Saudi Arabia. Division 3",
-   "home": "Al-Watani Tabuk",
-   "away": "Al Taqdom"
-  },
-  {
-   "eventId": "s9-99.783882091",
-   "time": "2027-01-02T12:50:00+00:00",
-   "league": "UAE Championship U19",
-   "home": "Al Ain U19",
-   "away": "Al Ahli Dubai U19"
-  },
-  {
-   "eventId": "s9-99.783862629",
-   "time": "2027-01-02T12:50:00+00:00",
-   "league": "UAE. Division 1",
-   "home": "Al-Dhaid Sharjah",
-   "away": "Al Urooba"
-  },
-  {
-   "eventId": "s9-99.783862632",
-   "time": "2027-01-02T12:50:00+00:00",
-   "league": "UAE. Division 1",
-   "home": "Dibba Al-Fujairah",
-   "away": "City FC Dubai"
-  },
-  {
-   "eventId": "s9-99.783860820",
-   "time": "2027-01-02T12:50:00+00:00",
-   "league": "UAE. Division 1",
-   "home": "Emirates Cultural",
-   "away": "Forte Virtus"
-  },
-  {
-   "eventId": "s9-99.783905237",
-   "time": "2027-01-02T12:55:00+00:00",
-   "league": "UAE Championship U19",
-   "home": "Al Nasr U19",
-   "away": "Ras Al Khaimah U19"
-  },
-  {
-   "eventId": "s9-99.783932252",
-   "time": "2027-01-02T12:55:00+00:00",
-   "league": "UAE Championship U19",
-   "home": "Al Sharjah U19",
-   "away": "Al Jazira U19"
-  },
-  {
-   "eventId": "s9-99.784012950",
-   "time": "2027-01-02T12:55:00+00:00",
-   "league": "UAE Championship U19",
-   "home": "Al Wasl U19",
-   "away": "Gulf United U19"
-  },
-  {
-   "eventId": "s9-99.783860817",
-   "time": "2027-01-02T12:55:00+00:00",
-   "league": "UAE. Division 1",
-   "home": "Al Ittifaq Dubai",
-   "away": "Al Bataeh"
-  },
-  {
-   "eventId": "s9-99.783408029",
-   "time": "2027-01-02T12:55:00+00:00",
-   "league": "UAE. Pro League",
-   "home": "Al Dhafra",
-   "away": "Ajman Club"
-  },
-  {
-   "eventId": "s9-99.783408026",
-   "time": "2027-01-02T12:55:00+00:00",
-   "league": "UAE. Pro League",
-   "home": "United FC",
-   "away": "Al Ain"
-  },
-  {
-   "eventId": "s9-99.782824073",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "Belle Vue U20",
-   "away": "NRB Touggourt U20"
-  },
-  {
-   "eventId": "s9-99.782824571",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "EF40 Touggourt U20",
-   "away": "Beni Thour U20"
-  },
-  {
-   "eventId": "s9-99.782825468",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria Championship U20",
-   "home": "Zaouia El Abidia U20",
-   "away": "MB Rouissat U20"
-  },
-  {
-   "eventId": "s9-99.783985605",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "AS Aïn M'lila",
-   "away": "NASR El Fedjoudj"
-  },
-  {
-   "eventId": "s9-99.783988042",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Bir El Ater",
-   "away": "USF Constantine"
-  },
-  {
-   "eventId": "s9-99.783984551",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Boukhadra",
-   "away": "CR Kais"
-  },
-  {
-   "eventId": "s9-99.783986171",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "CRB Ain Yagout",
-   "away": "Sedrata"
-  },
-  {
-   "eventId": "s9-99.783987563",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "CRB Aïn Fakroun",
-   "away": "Chabab Baladiat Mila"
-  },
-  {
-   "eventId": "s9-99.783986852",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "CRB El Milia",
-   "away": "Souk Ahras"
-  },
-  {
-   "eventId": "s9-99.783987096",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Ferdjioua",
-   "away": "JB Ain Kercha"
-  },
-  {
-   "eventId": "s9-99.783985039",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Liga Interregional",
-   "home": "Guelma",
-   "away": "NRB Tazougharet"
-  },
-  {
-   "eventId": "s9-99.783258161",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Ligue 1",
-   "home": "Biskra",
-   "away": "Olympique Akbou"
-  },
-  {
-   "eventId": "s9-99.783258164",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algeria. Ligue 1",
-   "home": "MB Rouissat",
-   "away": "Oran"
-  },
-  {
-   "eventId": "s9-99.784029653",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Algerian Championship. Women",
-   "home": "CR Belouizdad (Women)",
-   "away": "Bejaia (Women)"
-  },
-  {
-   "eventId": "s9-99.782705772",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "England. National League",
-   "home": "Wealdstone",
-   "away": "Aldershot Town"
-  },
-  {
-   "eventId": "s9-99.783963677",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Ethiopia. Premier League",
-   "home": "Welwalo Adigrat",
-   "away": "Ethiopian Buna"
-  },
-  {
-   "eventId": "s9-99.783947075",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Ethiopia. Premier League",
-   "home": "Wolaitta Dicha",
-   "away": "Sidama Bunna"
-  },
-  {
-   "eventId": "s9-99.783863409",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "India. I-League",
-   "home": "Chanmari",
-   "away": "Real Kashmir"
-  },
-  {
-   "eventId": "s9-99.783433926",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Israel. Premier League",
-   "home": "Maccabi Haifa",
-   "away": "Hapoel Ironi Kiryat Shmona"
-  },
-  {
-   "eventId": "s9-99.783618981",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Malaysia. SuperLeague",
-   "home": "Selangor",
-   "away": "Kelantan Red Warrior"
-  },
-  {
-   "eventId": "s9-99.784100494",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "South Africa. 2nd Division",
-   "home": "Durban Knights",
-   "away": "Umshwathi United"
-  },
-  {
-   "eventId": "s9-99.780427293",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Spain. La Liga",
-   "home": "Rayo Vallecano",
-   "away": "Atletico Madrid"
-  },
-  {
-   "eventId": "s9-99.783577316",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Rayo Vallecano",
-   "away": "Julian Alvarez"
-  },
-  {
-   "eventId": "s9-99.783576370",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Rayo Vallecano",
-   "away": "Jonathan David"
-  },
-  {
-   "eventId": "s9-99.781542603",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Spain. Segunda Division",
-   "home": "Eibar",
-   "away": "Real Sociedad II"
-  },
-  {
-   "eventId": "s9-99.783612768",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Tanzania. Premier League",
-   "home": "Namungo",
-   "away": "Singida Black Stars"
-  },
-  {
-   "eventId": "s9-99.783862645",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Tunisia. Ligue 1",
-   "home": "AS Marsa",
-   "away": "Stade Tunisien"
-  },
-  {
-   "eventId": "s9-99.783863415",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Tunisia. Ligue 1",
-   "home": "Esperance de Tunis",
-   "away": "CA Bizertin"
-  },
-  {
-   "eventId": "s9-99.783862642",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Tunisia. Ligue 1",
-   "home": "Etoile sportive de Metlaoui",
-   "away": "Sakiet Eddaier"
-  },
-  {
-   "eventId": "s9-99.783862188",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Tunisia. Ligue 1",
-   "home": "Olympique Beja",
-   "away": "Club Africain"
-  },
-  {
-   "eventId": "s9-99.782871796",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "UAE. Division 3",
-   "home": "Al Jazira Abu Dhabi II",
-   "away": "PASS"
-  },
-  {
-   "eventId": "s9-99.784039760",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Uganda. Premier League",
-   "home": "Kampala Capital City Authority",
-   "away": "Uganda People's Defence Force"
-  },
-  {
-   "eventId": "s9-99.784040239",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Uganda. Premier League",
-   "home": "Kitara",
-   "away": "Uganda Revenue Authority"
-  },
-  {
-   "eventId": "s9-99.783875479",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Zambia. Super League",
-   "home": "Napsa Stars",
-   "away": "Kansanshi Dynamos"
-  },
-  {
-   "eventId": "s9-99.783875476",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Zambia. Super League",
-   "home": "Nkana",
-   "away": "Power Dynamos"
-  },
-  {
-   "eventId": "s9-99.783888554",
-   "time": "2027-01-02T13:00:00+00:00",
-   "league": "Zambia. Super League",
-   "home": "Zanaco",
-   "away": "Trident"
-  },
-  {
-   "eventId": "s9-99.784064052",
-   "time": "2027-01-02T13:15:00+00:00",
-   "league": "Qatar Emir Cup",
-   "home": "Lusail",
-   "away": "Al Bidda SC"
-  },
-  {
-   "eventId": "s9-99.783337598",
-   "time": "2027-01-02T13:30:00+00:00",
+   "eventId": "s9-99.783318876",
+   "time": "2027-01-03T11:30:00+00:00",
    "league": "Italy. Serie C. Group A",
-   "home": "Novara",
-   "away": "Juventus U23"
+   "home": "Lumezzane",
+   "away": "Ospitaletto"
   },
   {
-   "eventId": "s9-99.783324238",
-   "time": "2027-01-02T13:30:00+00:00",
-   "league": "Italy. Serie C. Group B",
-   "home": "Forlì",
-   "away": "Sambenedettese"
-  },
-  {
-   "eventId": "s9-99.783324244",
-   "time": "2027-01-02T13:30:00+00:00",
-   "league": "Italy. Serie C. Group B",
-   "home": "Pianese A.S.D",
-   "away": "S.S.D. Citta di Campobasso"
-  },
-  {
-   "eventId": "s9-99.783338094",
-   "time": "2027-01-02T13:30:00+00:00",
-   "league": "Italy. Serie C. Group B",
-   "home": "S.E.F. Sassari Torres 1903",
-   "away": "Livorno"
-  },
-  {
-   "eventId": "s9-99.783324235",
-   "time": "2027-01-02T13:30:00+00:00",
-   "league": "Italy. Serie C. Group B",
-   "home": "Spezia Calcio",
-   "away": "Grosseto"
-  },
-  {
-   "eventId": "s9-99.783349116",
-   "time": "2027-01-02T13:30:00+00:00",
+   "eventId": "s9-99.783347140",
+   "time": "2027-01-03T11:30:00+00:00",
    "league": "Italy. Serie C. Group C",
-   "home": "Sorrento Calcio",
-   "away": "Salernitana 1919"
+   "home": "Foggia Calcio",
+   "away": "Crotone"
   },
   {
-   "eventId": "s9-99.782840692",
-   "time": "2027-01-02T13:30:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Al-Madina",
-   "away": "Asswehly"
+   "eventId": "s9-99.783347137",
+   "time": "2027-01-03T11:30:00+00:00",
+   "league": "Italy. Serie C. Group C",
+   "home": "U.S.D. Cavese 1919",
+   "away": "Bari"
   },
   {
-   "eventId": "s9-99.782662498",
-   "time": "2027-01-02T13:30:00+00:00",
-   "league": "Saudi Arabia. Saudi Professional League",
-   "home": "Al-Faisaly Harmah",
-   "away": "Al-Riyadh SC"
+   "eventId": "s9-99.783906567",
+   "time": "2027-01-03T11:30:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 9",
+   "home": "Churriana De La Vega",
+   "away": "Torre del Mar"
   },
   {
-   "eventId": "s9-99.782895230",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Djibouti. Division 1",
-   "home": "SDC Group Hopital",
-   "away": "Garde Cotes"
-  },
-  {
-   "eventId": "s9-99.783995636",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Israel Cup U19",
-   "home": "Hapoel Tel Aviv U19",
-   "away": "Hapoel Be'er Sheva U19"
-  },
-  {
-   "eventId": "s9-99.783420846",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Italy. Campionato Nazionale Primavera",
-   "home": "AlbinoLeffe U20",
-   "away": "Inter U20"
-  },
-  {
-   "eventId": "s9-99.783420847",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Italy. Campionato Nazionale Primavera",
-   "home": "Cesena U20",
-   "away": "Parma U20"
-  },
-  {
-   "eventId": "s9-99.779261691",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Italy. Serie A",
-   "home": "Fiorentina",
-   "away": "Lazio"
-  },
-  {
-   "eventId": "s9-99.779261695",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Italy. Serie A",
-   "home": "Torino",
-   "away": "Unione Venezia"
-  },
-  {
-   "eventId": "s9-99.784068619",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Northern Ireland. National Conference League. Premier Division",
-   "home": "St. James Swifts",
-   "away": "Dollingstown"
-  },
-  {
-   "eventId": "s9-99.783392390",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Bala Town",
-   "away": "Porthmadog"
-  },
-  {
-   "eventId": "s9-99.783392396",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Bangor 1876",
-   "away": "Denbigh Town"
-  },
-  {
-   "eventId": "s9-99.783476058",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Caersws",
-   "away": "Penrhyncoch"
-  },
-  {
-   "eventId": "s9-99.783392393",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Gresford Athletic",
-   "away": "Llanuwchllyn"
-  },
-  {
-   "eventId": "s9-99.783392399",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Holyhead Hotspur",
-   "away": "Rhyl"
-  },
-  {
-   "eventId": "s9-99.783391233",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Mold Alexandra",
-   "away": "Brickfield Rangers"
-  },
-  {
-   "eventId": "s9-99.783392387",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. North",
-   "home": "Ruthin Town",
-   "away": "Buckley Town"
-  },
-  {
-   "eventId": "s9-99.783415093",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Baglan Dragons",
-   "away": "Llantwit Major"
-  },
-  {
-   "eventId": "s9-99.783414056",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Cardiff Draconians",
-   "away": "Caerphilly Athletic"
-  },
-  {
-   "eventId": "s9-99.783417622",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Pontardawe Town",
-   "away": "Llanelli Town"
-  },
-  {
-   "eventId": "s9-99.783415090",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Pontypridd United",
-   "away": "Treowen Stars"
-  },
-  {
-   "eventId": "s9-99.783417011",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Pure Swansea",
-   "away": "Afan Lido"
-  },
-  {
-   "eventId": "s9-99.783414053",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Trethomas Bluebirds",
-   "away": "Newport City"
-  },
-  {
-   "eventId": "s9-99.783414554",
-   "time": "2027-01-02T14:00:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Ynyshir Albions",
-   "away": "Caerau Ely"
-  },
-  {
-   "eventId": "s9-99.783349480",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Cameroon. Elite One",
-   "home": "Aigle Royal Moungo",
-   "away": "Colombe du Dja et Lobo"
-  },
-  {
-   "eventId": "s9-99.783826254",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Chad. Premier League",
-   "home": "AS Sante",
-   "away": "AS PSI"
-  },
-  {
-   "eventId": "s9-99.783826253",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Chad. Premier League",
-   "home": "Aiglons HL",
-   "away": "Aigle Abeche"
-  },
-  {
-   "eventId": "s9-99.783826004",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Chad. Premier League",
-   "home": "Aiglons Ndjamena",
-   "away": "Eland Derby"
-  },
-  {
-   "eventId": "s9-99.783826553",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Chad. Premier League",
-   "home": "Elephant Am-Timan",
-   "away": "Yves N'Djamena"
-  },
-  {
-   "eventId": "s9-99.783827550",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Chad. Premier League",
-   "home": "Espoir Bongor",
-   "away": "UDM Moundou"
-  },
-  {
-   "eventId": "s9-99.784034584",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Jordan Championship. Women",
-   "home": "Nashama Al-Mustaqbal (Women)",
-   "away": "Al Isteklal (Women)"
-  },
-  {
-   "eventId": "s9-99.783605750",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Morocco. Botola 2",
-   "home": "Chabab Mohammedia",
-   "away": "Olympique Dcheira"
-  },
-  {
-   "eventId": "s9-99.783611447",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Morocco. Botola 2",
-   "home": "Olympique Khouribga",
-   "away": "USM Oujda"
-  },
-  {
-   "eventId": "s9-99.783602918",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Morocco. Botola 2",
-   "home": "Stade Marocain",
-   "away": "Yacoub Al Mansour"
-  },
-  {
-   "eventId": "s9-99.783601442",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Qatar. Division 3",
-   "home": "Al Riffa FC",
-   "away": "Al-Shahaniya II"
-  },
-  {
-   "eventId": "s9-99.783761810",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Qatar. Division 3",
-   "home": "Al-Duhail II",
-   "away": "Al Jsra"
-  },
-  {
-   "eventId": "s9-99.783417625",
-   "time": "2027-01-02T14:30:00+00:00",
-   "league": "Wales. Championship. South",
-   "home": "Aberystwyth Town",
-   "away": "Carmarthen Town"
-  },
-  {
-   "eventId": "s9-99.782686341",
-   "time": "2027-01-02T14:55:00+00:00",
-   "league": "Saudi Arabia. Saudi Professional League",
-   "home": "Al Draih",
-   "away": "Al Shabab Riyadh"
-  },
-  {
-   "eventId": "s9-99.784099555",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Algeria Super Cup",
-   "home": "MC Alger",
-   "away": "USM Alger"
-  },
-  {
-   "eventId": "s9-99.783849338",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Bahrain. Second Division",
-   "home": "Budaiya",
-   "away": "Al-Ittihad Bahrain"
-  },
-  {
-   "eventId": "s9-99.783849675",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Bahrain. Second Division",
-   "home": "Isa Town",
-   "away": "Etehad Al Reef"
-  },
-  {
-   "eventId": "s9-99.781515417",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Cyprus. First Division",
-   "home": "APOEL",
-   "away": "Anorthosis"
-  },
-  {
-   "eventId": "s9-99.783592664",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Aveley",
-   "away": "Stanway Rovers"
-  },
-  {
-   "eventId": "s9-99.783593772",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Burgess Hill Town",
-   "away": "Whitehawk"
-  },
-  {
-   "eventId": "s9-99.783591300",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Carshalton Athletic",
-   "away": "Three Bridges"
-  },
-  {
-   "eventId": "s9-99.783601000",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Chatham Town",
-   "away": "Dartford"
-  },
-  {
-   "eventId": "s9-99.783590290",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Dulwich Hamlet",
-   "away": "Leatherhead"
-  },
-  {
-   "eventId": "s9-99.783599773",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Eastbourne Borough",
-   "away": "Lewes"
-  },
-  {
-   "eventId": "s9-99.783594444",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Enfield Town",
-   "away": "Wingate & Finchley"
-  },
-  {
-   "eventId": "s9-99.783593769",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Maldon & Tiptree",
-   "away": "Brentwood Town"
-  },
-  {
-   "eventId": "s9-99.783598716",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "St Albans City",
-   "away": "Cheshunt"
-  },
-  {
-   "eventId": "s9-99.783591764",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Welling United",
-   "away": "Cray Wanderers"
-  },
-  {
-   "eventId": "s9-99.783593091",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League",
-   "home": "Whyteleafe",
-   "away": "Ramsgate"
-  },
-  {
-   "eventId": "s9-99.783843187",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League. 1st Division. South Central",
-   "home": "Moneyfields",
-   "away": "Bognor Regis Town"
-  },
-  {
-   "eventId": "s9-99.783852809",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Isthmian League. 1st Division. South-East",
-   "home": "Crowborough",
-   "away": "Hastings United"
-  },
-  {
-   "eventId": "s9-99.782714413",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Cambridge United",
-   "away": "Mansfield Town"
-  },
-  {
-   "eventId": "s9-99.782714404",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Plymouth Argyle",
-   "away": "Luton Town"
-  },
-  {
-   "eventId": "s9-99.782714407",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. League One",
-   "home": "Stockport County",
-   "away": "Burton Albion"
-  },
-  {
-   "eventId": "s9-99.782693862",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Gillingham",
-   "away": "Exeter City"
-  },
-  {
-   "eventId": "s9-99.782693859",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. League Two",
-   "home": "Northampton Town",
-   "away": "Bristol Rovers"
-  },
-  {
-   "eventId": "s9-99.782705769",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Altrincham",
-   "away": "Yeovil Town"
-  },
-  {
-   "eventId": "s9-99.782707464",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Boston United",
-   "away": "Eastleigh"
-  },
-  {
-   "eventId": "s9-99.782707461",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Carlisle United",
-   "away": "Solihull Moors"
-  },
-  {
-   "eventId": "s9-99.782705775",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Fylde",
-   "away": "Boreham Wood"
-  },
-  {
-   "eventId": "s9-99.782707467",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Halifax Town",
-   "away": "Southend United"
-  },
-  {
-   "eventId": "s9-99.782705003",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Sutton United",
-   "away": "Harrogate Town"
-  },
-  {
-   "eventId": "s9-99.782705006",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Tamworth",
-   "away": "Gateshead"
-  },
-  {
-   "eventId": "s9-99.782707470",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Woking",
-   "away": "Scunthorpe United"
-  },
-  {
-   "eventId": "s9-99.782706265",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League",
-   "home": "Worthing",
-   "away": "Kidderminster Harriers"
-  },
-  {
-   "eventId": "s9-99.783394974",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Bedford Town",
-   "away": "Brackley Town"
-  },
-  {
-   "eventId": "s9-99.783394458",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Buxton",
-   "away": "Darlington"
-  },
-  {
-   "eventId": "s9-99.783394452",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Hednesford Town",
-   "away": "Macclesfield"
-  },
-  {
-   "eventId": "s9-99.783394968",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Merthyr Town",
-   "away": "Harborough Town"
-  },
-  {
-   "eventId": "s9-99.783395511",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Morecambe",
-   "away": "Hebburn Town"
-  },
-  {
-   "eventId": "s9-99.783394971",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Oxford City",
-   "away": "King's Lynn Town"
-  },
-  {
-   "eventId": "s9-99.783394467",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Scarborough Athletic",
-   "away": "Chester"
-  },
-  {
-   "eventId": "s9-99.783394977",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "South Shields",
-   "away": "Radcliffe"
-  },
-  {
-   "eventId": "s9-99.783394464",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Southport",
-   "away": "Chorley"
-  },
-  {
-   "eventId": "s9-99.783394461",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Spalding United",
-   "away": "Hereford"
-  },
-  {
-   "eventId": "s9-99.783394965",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Spennymoor Town",
-   "away": "Worksop Town"
-  },
-  {
-   "eventId": "s9-99.783394455",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League North",
-   "home": "Telford United",
-   "away": "Marine"
-  },
-  {
-   "eventId": "s9-99.783584855",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Billericay Town",
-   "away": "Folkestone Invicta"
-  },
-  {
-   "eventId": "s9-99.783579919",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Braintree Town",
-   "away": "Ebbsfleet United"
-  },
-  {
-   "eventId": "s9-99.783590281",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Chesham United",
-   "away": "Dorking Wanderers"
-  },
-  {
-   "eventId": "s9-99.783590284",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Dagenham & Redbridge",
-   "away": "Chelmsford City"
-  },
-  {
-   "eventId": "s9-99.783579916",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Dover Athletic",
-   "away": "Maidstone United"
-  },
-  {
-   "eventId": "s9-99.783582784",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Farnham",
-   "away": "Walton & Hersham"
-  },
-  {
-   "eventId": "s9-99.783580996",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Hampton & Richmond Borough",
-   "away": "Tonbridge Angels"
-  },
-  {
-   "eventId": "s9-99.783580993",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Horsham",
-   "away": "Hemel Hempstead Town"
-  },
-  {
-   "eventId": "s9-99.783592661",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Maidenhead United",
-   "away": "Salisbury"
-  },
-  {
-   "eventId": "s9-99.783600997",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Torquay United",
-   "away": "Farnborough"
-  },
-  {
-   "eventId": "s9-99.783590278",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Totton",
-   "away": "Truro City"
-  },
-  {
-   "eventId": "s9-99.783590785",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. National League South",
-   "home": "Weston-super-Mare",
-   "away": "Slough Town"
-  },
-  {
-   "eventId": "s9-99.783853773",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Bradford Park Avenue",
-   "away": "Ossett United"
-  },
-  {
-   "eventId": "s9-99.783851230",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Consett AFC",
-   "away": "Guisborough Town"
-  },
-  {
-   "eventId": "s9-99.783845626",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Grimsby Borough",
-   "away": "Lincoln United"
-  },
-  {
-   "eventId": "s9-99.783841858",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Loughborough University",
-   "away": "Mickleover Sports"
-  },
-  {
-   "eventId": "s9-99.783872221",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Mossley AFC",
-   "away": "Wythenshawe"
-  },
-  {
-   "eventId": "s9-99.783852793",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Nuneaton Borough",
-   "away": "Sutton Coldfield Town"
-  },
-  {
-   "eventId": "s9-99.783855111",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Stafford Rangers",
-   "away": "Padiham"
-  },
-  {
-   "eventId": "s9-99.783863412",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "Vauxhall Motors",
-   "away": "Northwich 1874"
-  },
-  {
-   "eventId": "s9-99.784057646",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern League Div One",
-   "home": "West Auckland Town",
-   "away": "Dunston UTS"
-  },
-  {
-   "eventId": "s9-99.783681214",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Ashton United",
-   "away": "Curzon Ashton"
-  },
-  {
-   "eventId": "s9-99.783680373",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Avro",
-   "away": "United of Manchester"
-  },
-  {
-   "eventId": "s9-99.783681217",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Bamber Bridge",
-   "away": "Rylands"
-  },
-  {
-   "eventId": "s9-99.783690717",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Bury",
-   "away": "Hyde United"
-  },
-  {
-   "eventId": "s9-99.783682630",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Cleethorpes Town",
-   "away": "Gainsborough Trinity"
-  },
-  {
-   "eventId": "s9-99.783698400",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Guiseley",
-   "away": "Emley"
-  },
-  {
-   "eventId": "s9-99.783683473",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Quorn",
-   "away": "Ilkeston"
-  },
-  {
-   "eventId": "s9-99.783687337",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Redcar Athletic",
-   "away": "Stockton Town"
-  },
-  {
-   "eventId": "s9-99.783682150",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Warrington Town",
-   "away": "Leek Town"
-  },
-  {
-   "eventId": "s9-99.783682153",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Northern Premier League",
-   "home": "Workington",
-   "away": "Lancaster City"
-  },
-  {
-   "eventId": "s9-99.782718912",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League",
-   "home": "Arsenal",
-   "away": "Ipswich Town"
-  },
-  {
-   "eventId": "s9-99.782717560",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League",
-   "home": "Brentford",
-   "away": "Crystal Palace"
-  },
-  {
-   "eventId": "s9-99.782717010",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League",
-   "home": "Liverpool",
-   "away": "Coventry City"
-  },
-  {
-   "eventId": "s9-99.782711006",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League",
-   "home": "Nottingham Forest",
-   "away": "Fulham"
-  },
-  {
-   "eventId": "s9-99.780608931",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League",
-   "home": "Sunderland",
-   "away": "Hull City"
-  },
-  {
-   "eventId": "s9-99.784030406",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Alexander Isak",
-   "away": "Coventry City"
-  },
-  {
-   "eventId": "s9-99.784030408",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Bradley Barcola",
-   "away": "Coventry City"
-  },
-  {
-   "eventId": "s9-99.784028526",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Bukayo Saka",
-   "away": "Ipswich Town"
-  },
-  {
-   "eventId": "s9-99.784034615",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Chris Wood",
-   "away": "Fulham"
-  },
-  {
-   "eventId": "s9-99.784030407",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Cody Gakpo",
-   "away": "Coventry City"
-  },
-  {
-   "eventId": "s9-99.784030409",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Florian Wirtz",
-   "away": "Coventry City"
-  },
-  {
-   "eventId": "s9-99.784034323",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Igor Jesus Maciel da Cruz",
-   "away": "Fulham"
-  },
-  {
-   "eventId": "s9-99.784030147",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Igor Thiago Nascimento Rodrigues",
-   "away": "Crystal Palace"
-  },
-  {
-   "eventId": "s9-99.784028524",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Kai Havertz",
-   "away": "Ipswich Town"
-  },
-  {
-   "eventId": "s9-99.784034614",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Liam Delap",
-   "away": "Fulham"
-  },
-  {
-   "eventId": "s9-99.784028527",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Martin Odegaard",
-   "away": "Ipswich Town"
-  },
-  {
-   "eventId": "s9-99.784028525",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Premier League. Team vs Player",
-   "home": "Viktor Gyokeres",
-   "away": "Ipswich Town"
-  },
-  {
-   "eventId": "s9-99.783847546",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. South Division 1. South",
-   "home": "Worcester Raiders",
-   "away": "Hartpury"
-  },
-  {
-   "eventId": "s9-99.783602397",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Alvechurch",
-   "away": "Rushall Olympic"
-  },
-  {
-   "eventId": "s9-99.783599294",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Banbury United",
-   "away": "Anstey Nomads"
-  },
-  {
-   "eventId": "s9-99.783602400",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Bromsgrove",
-   "away": "Worcester City"
-  },
-  {
-   "eventId": "s9-99.783602903",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Halesowen Town",
-   "away": "Redditch United"
-  },
-  {
-   "eventId": "s9-99.783602909",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Hitchin Town",
-   "away": "Bishop's Stortford"
-  },
-  {
-   "eventId": "s9-99.783602906",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Leamington",
-   "away": "Stourbridge"
-  },
-  {
-   "eventId": "s9-99.783598224",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Leighton Town",
-   "away": "Real Bedford"
-  },
-  {
-   "eventId": "s9-99.783602912",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Leiston",
-   "away": "Bury Town"
-  },
-  {
-   "eventId": "s9-99.783597169",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Peterborough Sports",
-   "away": "Needham Market"
-  },
-  {
-   "eventId": "s9-99.783606455",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Stamford",
-   "away": "Kettering Town"
-  },
-  {
-   "eventId": "s9-99.783592222",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. Central",
-   "home": "Stratford Town",
-   "away": "Racing Club Warwick"
-  },
-  {
-   "eventId": "s9-99.783618978",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Bath City",
-   "away": "Frome Town"
-  },
-  {
-   "eventId": "s9-99.783618966",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Bracknell Town",
-   "away": "Basingstoke Town"
-  },
-  {
-   "eventId": "s9-99.783619552",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Chertsey Town",
-   "away": "Hanworth Villa"
-  },
-  {
-   "eventId": "s9-99.783620090",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Chippenham Town",
-   "away": "Malvern Town"
-  },
-  {
-   "eventId": "s9-99.783618975",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Evesham United",
-   "away": "Gloucester City"
-  },
-  {
-   "eventId": "s9-99.783619558",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Gosport Borough",
-   "away": "Sholing"
-  },
-  {
-   "eventId": "s9-99.783618972",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Hanwell Town",
-   "away": "Berkhamsted"
-  },
-  {
-   "eventId": "s9-99.783619555",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Havant & Waterlooville",
-   "away": "Chichester City"
-  },
-  {
-   "eventId": "s9-99.783618969",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Poole Town",
-   "away": "Plymouth Parkway"
-  },
-  {
-   "eventId": "s9-99.783625195",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Taunton Town",
-   "away": "Yate Town"
-  },
-  {
-   "eventId": "s9-99.783619561",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "England. Southern Premier League. South",
-   "home": "Wimborne Town",
-   "away": "Uxbridge"
-  },
-  {
-   "eventId": "s9-99.783996135",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Israel Cup U19",
-   "home": "Maccabi Netanya U19",
-   "away": "Maccabi Haifa U19"
-  },
-  {
-   "eventId": "s9-99.783582397",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. Championship",
-   "home": "Annagh United",
-   "away": "Dundela"
-  },
-  {
-   "eventId": "s9-99.783583802",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. Championship",
-   "home": "Moyola Park",
-   "away": "Institute"
-  },
-  {
-   "eventId": "s9-99.783460902",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Bangor",
-   "away": "Portadown"
-  },
-  {
-   "eventId": "s9-99.783656090",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Coleraine",
-   "away": "Carrick Rangers"
-  },
-  {
-   "eventId": "s9-99.783460908",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Crusaders",
-   "away": "Linfield"
-  },
-  {
-   "eventId": "s9-99.783460899",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Dungannon Swifts",
-   "away": "Limavady United"
-  },
-  {
-   "eventId": "s9-99.783460905",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Larne",
-   "away": "Ballymena United"
-  },
-  {
-   "eventId": "s9-99.782686351",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Championship",
-   "home": "Greenock Morton",
-   "away": "Livingston"
-  },
-  {
-   "eventId": "s9-99.782686348",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Championship",
-   "home": "Inverness",
-   "away": "Dunfermline Athletic"
-  },
-  {
-   "eventId": "s9-99.782686357",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Championship",
-   "home": "Queen's Park",
-   "away": "Ayr United"
-  },
-  {
-   "eventId": "s9-99.782686345",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Championship",
-   "home": "Raith Rovers",
-   "away": "Arbroath"
-  },
-  {
-   "eventId": "s9-99.782686354",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Championship",
-   "home": "Stenhousemuir",
-   "away": "Partick Thistle"
-  },
-  {
-   "eventId": "s9-99.783862185",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Highland League",
-   "home": "Forres Mechanics",
-   "away": "Lossiemouth"
-  },
-  {
-   "eventId": "s9-99.782726642",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League One",
-   "home": "Airdrieonians",
-   "away": "East Kilbride"
-  },
-  {
-   "eventId": "s9-99.782726235",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League One",
-   "home": "East Fife",
-   "away": "Hamilton Academical"
-  },
-  {
-   "eventId": "s9-99.782722736",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League One",
-   "home": "Montrose",
-   "away": "Cove Rangers"
-  },
-  {
-   "eventId": "s9-99.782726238",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League One",
-   "home": "Peterhead",
-   "away": "Ross County"
-  },
-  {
-   "eventId": "s9-99.782726241",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League One",
-   "home": "Queen of the South",
-   "away": "Alloa Athletic"
-  },
-  {
-   "eventId": "s9-99.782707479",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League Two",
-   "home": "Annan Athletic",
-   "away": "Spartans"
-  },
-  {
-   "eventId": "s9-99.782706278",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League Two",
-   "home": "Clyde",
-   "away": "Stranraer"
-  },
-  {
-   "eventId": "s9-99.782708122",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League Two",
-   "home": "Edinburgh FC",
-   "away": "Elgin City"
-  },
-  {
-   "eventId": "s9-99.782705790",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League Two",
-   "home": "Forfar Athletic",
-   "away": "Kelty Hearts"
-  },
-  {
-   "eventId": "s9-99.782706795",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. League Two",
-   "home": "Stirling Albion",
-   "away": "Dumbarton"
-  },
-  {
-   "eventId": "s9-99.783866242",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Lowland League",
-   "home": "Pollok",
-   "away": "Clydebank"
-  },
-  {
-   "eventId": "s9-99.782699936",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Premier League",
-   "home": "Falkirk",
-   "away": "Hibernian"
-  },
-  {
-   "eventId": "s9-99.782699927",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Premier League",
-   "home": "Heart of Midlothian",
-   "away": "Kilmarnock"
-  },
-  {
-   "eventId": "s9-99.782699933",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Scotland. Premier League",
-   "home": "Motherwell",
-   "away": "St. Johnstone"
-  },
-  {
-   "eventId": "s9-99.783599779",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Spain. Tercera Division RFEF. Group 3",
-   "home": "Torina",
-   "away": "Tropezon"
-  },
-  {
-   "eventId": "s9-99.784053836",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "Togo. Championnat National",
-   "home": "JCA",
-   "away": "ASC Kara"
-  },
-  {
-   "eventId": "s9-99.783873627",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "UAE. Division 2",
-   "home": "Al Ittihad Abu Dhabi",
-   "away": "Masfut"
-  },
-  {
-   "eventId": "s9-99.783593775",
-   "time": "2027-01-02T15:00:00+00:00",
-   "league": "UAE. Division 2",
-   "home": "Fursan Hispania",
-   "away": "Precision"
-  },
-  {
-   "eventId": "s9-99.782871797",
-   "time": "2027-01-02T15:00:00+00:00",
+   "eventId": "s9-99.782872575",
+   "time": "2027-01-03T11:30:00+00:00",
    "league": "UAE. Division 3",
-   "home": "Red Castle",
-   "away": "Olympic Dubai"
+   "home": "Stallions",
+   "away": "Al Madinah Wanderers"
   },
   {
-   "eventId": "s9-99.780427933",
-   "time": "2027-01-02T15:15:00+00:00",
-   "league": "Spain. La Liga",
-   "home": "Levante UD",
-   "away": "Valencia"
+   "eventId": "s9-99.783420850",
+   "time": "2027-01-03T12:00:00+00:00",
+   "league": "Italy. Campionato Nazionale Primavera",
+   "home": "Hellas Verona U20",
+   "away": "Atalanta Bergamo U20"
   },
   {
-   "eventId": "s9-99.783578394",
-   "time": "2027-01-02T15:15:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Karl Etta",
-   "away": "Valencia"
+   "eventId": "s9-99.782706275",
+   "time": "2027-01-03T12:00:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "Rangers",
+   "away": "Celtic"
   },
   {
-   "eventId": "s9-99.783578070",
-   "time": "2027-01-02T15:15:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Petar Ratkov",
-   "away": "Valencia"
+   "eventId": "s9-99.783357580",
+   "time": "2027-01-03T12:00:00+00:00",
+   "league": "Spain. Segunda Division RFEF. Group 4",
+   "home": "Real Betis II",
+   "away": "Tenerife II"
   },
   {
-   "eventId": "s9-99.781543116",
-   "time": "2027-01-02T15:15:00+00:00",
-   "league": "Spain. Segunda Division",
-   "home": "Girona",
-   "away": "Sabadell"
+   "eventId": "s9-99.783391230",
+   "time": "2027-01-03T12:00:00+00:00",
+   "league": "Thailand. Thai Premier League",
+   "home": "BG Pathum United",
+   "away": "Ratchaburi"
   },
   {
-   "eventId": "s9-99.783970455",
-   "time": "2027-01-02T15:30:00+00:00",
-   "league": "Burkina Faso. League 2",
-   "home": "AS Ouagadougou",
-   "away": "AS de Tema"
+   "eventId": "s9-99.782872576",
+   "time": "2027-01-03T12:05:00+00:00",
+   "league": "UAE. Division 3",
+   "home": "Al-Wahda II",
+   "away": "Arabian Falcons II"
   },
   {
-   "eventId": "s9-99.783676644",
-   "time": "2027-01-02T15:30:00+00:00",
-   "league": "Israel. Premier League",
-   "home": "Maccabi Netanya",
-   "away": "Hapoel Ramat Gan Giv'atayim"
+   "eventId": "s9-99.781880446",
+   "time": "2027-01-03T12:30:00+00:00",
+   "league": "Cyprus Championship U19",
+   "home": "Nea Salamis U19",
+   "away": "Anorthosis U19"
   },
   {
-   "eventId": "s9-99.783990594",
-   "time": "2027-01-02T15:30:00+00:00",
-   "league": "Ivory Coast Championship",
-   "home": "Mouna",
-   "away": "Inova SCA"
-  },
-  {
-   "eventId": "s9-99.783420684",
-   "time": "2027-01-02T15:30:00+00:00",
-   "league": "Spain. Primera Division RFEF. Group 2",
-   "home": "Real Madrid II",
-   "away": "CE Europa"
-  },
-  {
-   "eventId": "s9-99.783597717",
-   "time": "2027-01-02T15:45:00+00:00",
-   "league": "Spain. Tercera Division RFEF. Group 3",
-   "home": "Selaya",
-   "away": "Solares"
-  },
-  {
-   "eventId": "s9-99.783374665",
-   "time": "2027-01-02T15:45:00+00:00",
+   "eventId": "s9-99.783651293",
+   "time": "2027-01-03T12:55:00+00:00",
    "league": "UAE. Pro League",
-   "home": "Al Wasl",
-   "away": "Al Nasr Dubai"
+   "home": "Baniyas",
+   "away": "Al Sharjah"
   },
   {
-   "eventId": "s9-99.781515420",
-   "time": "2027-01-02T16:00:00+00:00",
+   "eventId": "s9-99.783619564",
+   "time": "2027-01-03T12:55:00+00:00",
+   "league": "UAE. Pro League",
+   "home": "Khor Fakkan",
+   "away": "Al Ittihad Kalba"
+  },
+  {
+   "eventId": "s9-99.781901662",
+   "time": "2027-01-03T13:00:00+00:00",
    "league": "Cyprus. First Division",
-   "home": "Pafos",
-   "away": "AEK Larnaca"
+   "home": "Omonia Aradippou",
+   "away": "Karmiotissa Pano Polemidion"
   },
   {
-   "eventId": "s9-99.782895231",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Djibouti. Division 1",
-   "home": "Arta Solar",
-   "away": "Tadjourah"
+   "eventId": "s9-99.783606938",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Malaysia. SuperLeague",
+   "home": "Kuala Lumpur",
+   "away": "Negeri Sembilan"
   },
   {
-   "eventId": "s9-99.777579928",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "France. Ligue 1",
-   "home": "Stade Brestois 29",
-   "away": "Olympique de Marseille"
+   "eventId": "s9-99.780427299",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Villarreal",
+   "away": "Sevilla"
   },
   {
-   "eventId": "s9-99.783676641",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Israel. Premier League",
-   "home": "Bnei Sakhnin",
-   "away": "Hapoel Haifa"
+   "eventId": "s9-99.783586806",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Georges Mikautadze",
+   "away": "Sevilla"
   },
   {
-   "eventId": "s9-99.783427368",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Israel. Premier League",
-   "home": "Hapoel Jerusalem",
-   "away": "Ironi Tiberias"
+   "eventId": "s9-99.783588433",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Gerard Moreno",
+   "away": "Sevilla"
   },
   {
-   "eventId": "s9-99.782841469",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Libya. Premier League",
-   "home": "Al Ittihad Al Asskary",
-   "away": "Al-Afreeki"
+   "eventId": "s9-99.781543113",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Spain. Segunda Division",
+   "home": "Cordoba",
+   "away": "Andorra Andorra la Vella"
   },
   {
-   "eventId": "s9-99.783862639",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Mali. Premiere Division",
-   "home": "AS Bakaridjan",
-   "away": "Stade Malien"
-  },
-  {
-   "eventId": "s9-99.783862636",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Mali. Premiere Division",
-   "home": "Onze Createurs",
-   "away": "AS Real Bamako"
-  },
-  {
-   "eventId": "s9-99.783300479",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Morocco. Botola",
-   "home": "Hassania Agadir",
-   "away": "Amal Tiznit"
-  },
-  {
-   "eventId": "s9-99.784033288",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Qatar Emir Cup",
-   "home": "Al-Markhiya Sports Club",
-   "away": "Al-Khor"
-  },
-  {
-   "eventId": "s9-99.784037070",
-   "time": "2027-01-02T16:00:00+00:00",
-   "league": "Senegal. Premier League",
-   "home": "Academie Generation Foot",
-   "away": "US Goree"
-  },
-  {
-   "eventId": "s9-99.782872188",
-   "time": "2027-01-02T16:00:00+00:00",
+   "eventId": "s9-99.782877323",
+   "time": "2027-01-03T13:00:00+00:00",
    "league": "UAE. Division 3",
-   "home": "Phoenix United",
-   "away": "Al-Shahama"
+   "home": "Madenat",
+   "away": "Al Hiyar"
   },
   {
-   "eventId": "s9-99.783602915",
-   "time": "2027-01-02T16:15:00+00:00",
-   "league": "Sierra Leone. Premier League",
-   "home": "Kamboi Eagles",
-   "away": "East End Lions"
+   "eventId": "s9-99.783318882",
+   "time": "2027-01-03T13:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "AlbinoLeffe",
+   "away": "Giana Erminio"
   },
   {
-   "eventId": "s9-99.783597714",
-   "time": "2027-01-02T16:15:00+00:00",
-   "league": "Sierra Leone. Premier League",
-   "home": "Ports Authority",
-   "away": "Bo Rangers"
+   "eventId": "s9-99.783318879",
+   "time": "2027-01-03T13:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Arzignano Valchiampo",
+   "away": "Calcio Lecco 1912"
   },
   {
-   "eventId": "s9-99.783593757",
-   "time": "2027-01-02T16:15:00+00:00",
-   "league": "Sierra Leone. Premier League",
-   "home": "Star Sport Academy",
-   "away": "Bhantal"
+   "eventId": "s9-99.783319441",
+   "time": "2027-01-03T13:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Dolomiti Bellunesi",
+   "away": "Folgore Caratese A.S.D."
   },
   {
-   "eventId": "s9-99.783870100",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Bahrain. Second Division",
-   "home": "Bahrain SC",
-   "away": "Qalali Club"
-  },
-  {
-   "eventId": "s9-99.783338097",
-   "time": "2027-01-02T16:30:00+00:00",
+   "eventId": "s9-99.783324247",
+   "time": "2027-01-03T13:30:00+00:00",
    "league": "Italy. Serie C. Group B",
-   "home": "A.S.D. Pineto Calcio",
-   "away": "Latina Calcio"
+   "home": "A.S. Gubbio 1910",
+   "away": "Guidonia Montecelio"
   },
   {
-   "eventId": "s9-99.783346269",
-   "time": "2027-01-02T16:30:00+00:00",
+   "eventId": "s9-99.783338103",
+   "time": "2027-01-03T13:30:00+00:00",
+   "league": "Italy. Serie C. Group B",
+   "home": "Atalanta Bergamo U23",
+   "away": "Vado"
+  },
+  {
+   "eventId": "s9-99.783347143",
+   "time": "2027-01-03T13:30:00+00:00",
    "league": "Italy. Serie C. Group C",
-   "home": "Cosenza Calcio",
-   "away": "Audace Cerignola"
+   "home": "Internazionale Milano U23",
+   "away": "Catania"
   },
   {
-   "eventId": "s9-99.783348657",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Italy. Serie C. Group C",
-   "home": "Monopoli",
-   "away": "Altamura"
-  },
-  {
-   "eventId": "s9-99.783347146",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Italy. Serie C. Group C",
-   "home": "Savoia 1908",
-   "away": "AZ Picerno ASD"
-  },
-  {
-   "eventId": "s9-99.782841777",
-   "time": "2027-01-02T16:30:00+00:00",
+   "eventId": "s9-99.782842674",
+   "time": "2027-01-03T13:30:00+00:00",
    "league": "Libya. Premier League",
-   "home": "Al Majd Tripoli",
-   "away": "Al-Ittihad Misurata"
+   "home": "Al-Ahly Tripoli",
+   "away": "Olympic Azzaweya"
   },
   {
-   "eventId": "s9-99.782705781",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Saudi Arabia. Saudi Professional League",
-   "home": "Al-Qadsiah Khobar",
-   "away": "Al-Khaleej"
+   "eventId": "s9-99.783932668",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "Championship Congo DR. League 1",
+   "home": "MK Etancheite",
+   "away": "AS Vita Club"
   },
   {
-   "eventId": "s9-99.784050734",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Senegal. Ligue 2",
-   "home": "AS Douanes Dakar",
-   "away": "Guelwaars Academie"
-  },
-  {
-   "eventId": "s9-99.783861674",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Senegal. Premier League",
-   "home": "AS Pikine",
-   "away": "ASC Diambars"
-  },
-  {
-   "eventId": "s9-99.783861677",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Senegal. Premier League",
-   "home": "Dakar Sacre-Coeur",
-   "away": "Stade de Mbour"
-  },
-  {
-   "eventId": "s9-99.783417014",
-   "time": "2027-01-02T16:30:00+00:00",
-   "league": "Spain. Primera Division RFEF. Group 2",
-   "home": "Gimnastic de Tarragona",
-   "away": "Rayo Majadahonda"
-  },
-  {
-   "eventId": "s9-99.781514621",
-   "time": "2027-01-02T17:00:00+00:00",
-   "league": "Cyprus. First Division",
-   "home": "Nea Salamis",
-   "away": "AEL Limassol"
-  },
-  {
-   "eventId": "s9-99.779273243",
-   "time": "2027-01-02T17:00:00+00:00",
-   "league": "Italy. Serie A",
-   "home": "Roma",
-   "away": "Frosinone Calcio"
-  },
-  {
-   "eventId": "s9-99.783607548",
-   "time": "2027-01-02T17:00:00+00:00",
-   "league": "Morocco. Botola 2",
-   "home": "Ittihad Khemisset",
-   "away": "Jeunesse d'El Massira"
-  },
-  {
-   "eventId": "s9-99.782876826",
-   "time": "2027-01-02T17:00:00+00:00",
-   "league": "UAE. Division 3",
-   "home": "AFC Athletic",
-   "away": "Frank Academy"
-  },
-  {
-   "eventId": "s9-99.782872189",
-   "time": "2027-01-02T17:00:00+00:00",
-   "league": "UAE. Division 3",
-   "home": "G Reds",
-   "away": "Emerald Dubai"
-  },
-  {
-   "eventId": "s9-99.782879750",
-   "time": "2027-01-02T17:00:00+00:00",
-   "league": "UAE. Division 3",
-   "home": "Golden Star Dubai",
-   "away": "Al Ain Academy"
-  },
-  {
-   "eventId": "s9-99.780615856",
-   "time": "2027-01-02T17:30:00+00:00",
+   "eventId": "s9-99.782717557",
+   "time": "2027-01-03T14:00:00+00:00",
    "league": "England. Premier League",
-   "home": "Bournemouth",
-   "away": "Aston Villa"
+   "home": "Chelsea",
+   "away": "Newcastle United"
   },
   {
-   "eventId": "s9-99.784034945",
-   "time": "2027-01-02T17:30:00+00:00",
+   "eventId": "s9-99.784036360",
+   "time": "2027-01-03T14:00:00+00:00",
    "league": "England. Premier League. Team vs Player",
-   "home": "Bournemouth",
-   "away": "Nicolas Jackson"
+   "home": "Cole Palmer",
+   "away": "Newcastle United"
   },
   {
-   "eventId": "s9-99.784034946",
-   "time": "2027-01-02T17:30:00+00:00",
+   "eventId": "s9-99.784036110",
+   "time": "2027-01-03T14:00:00+00:00",
    "league": "England. Premier League. Team vs Player",
-   "home": "Bournemouth",
-   "away": "Tammy Abraham"
+   "home": "Danny Welbeck",
+   "away": "Newcastle United"
   },
   {
-   "eventId": "s9-99.783967101",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Israel. Liga Bet. South",
-   "home": "Hakoah Amidar Ramat Gan",
-   "away": "Hapoel Kiryat Ono"
+   "eventId": "s9-99.784036109",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Joao Pedro Junqueira de Jesus",
+   "away": "Newcastle United"
   },
   {
-   "eventId": "s9-99.783433923",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Israel. Premier League",
-   "home": "Maccabi Petah Tikva",
-   "away": "Beitar Jerusalem"
+   "eventId": "s9-99.784036359",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Morgan Rogers",
+   "away": "Newcastle United"
   },
   {
-   "eventId": "s9-99.780427287",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Spain. La Liga",
-   "home": "Real Sociedad",
-   "away": "Osasuna"
+   "eventId": "s9-99.777574724",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "France. Ligue 1",
+   "home": "Le Mans",
+   "away": "Lyon"
   },
   {
-   "eventId": "s9-99.783581835",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Goncalo Guedes",
-   "away": "Osasuna"
+   "eventId": "s9-99.783421345",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "Italy. Campionato Nazionale Primavera",
+   "home": "Fiorentina U20",
+   "away": "Torino U20"
   },
   {
-   "eventId": "s9-99.783580043",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Mikel Oyarzabal",
-   "away": "Osasuna"
+   "eventId": "s9-99.783421346",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "Italy. Campionato Nazionale Primavera",
+   "home": "Monza U20",
+   "away": "Sassuolo Calcio U20"
   },
   {
-   "eventId": "s9-99.783579256",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Orri Steinn Oskarsson",
-   "away": "Osasuna"
-  },
-  {
-   "eventId": "s9-99.781504053",
-   "time": "2027-01-02T17:30:00+00:00",
-   "league": "Spain. Segunda Division",
-   "home": "Real Valladolid",
-   "away": "Burgos"
-  },
-  {
-   "eventId": "s9-99.783398422",
-   "time": "2027-01-02T17:45:00+00:00",
-   "league": "Spain. Primera Division RFEF. Group 1",
-   "home": "Deportivo de A Coruna II",
-   "away": "Pontevedra"
-  },
-  {
-   "eventId": "s9-99.783394474",
-   "time": "2027-01-02T17:45:00+00:00",
-   "league": "Spain. Primera Division RFEF. Group 1",
-   "home": "Unionistas de Salamanca CF",
-   "away": "UD Logrones"
-  },
-  {
-   "eventId": "s9-99.784049653",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Brazil. Copa Sao Paulo de Futebol Youth",
-   "home": "Gremio Porto Alegrense U20",
-   "away": "Araucaria U20"
-  },
-  {
-   "eventId": "s9-99.783826552",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Chad. Premier League",
-   "home": "Elect-Sport",
-   "away": "Unisport Doba"
-  },
-  {
-   "eventId": "s9-99.781458193",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "France. Ligue 2",
-   "home": "Clermont Foot",
-   "away": "Pau"
-  },
-  {
-   "eventId": "s9-99.781458199",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "France. Ligue 2",
-   "home": "Dijon FCO",
-   "away": "Nantes"
-  },
-  {
-   "eventId": "s9-99.781458205",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "France. Ligue 2",
-   "home": "Grenoble Foot 38",
-   "away": "Sochaux-Montbeliard"
-  },
-  {
-   "eventId": "s9-99.781458202",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "France. Ligue 2",
-   "home": "Montpellier HSC",
-   "away": "En Avant de Guingamp"
-  },
-  {
-   "eventId": "s9-99.781457607",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "France. Ligue 2",
-   "home": "Rodez Aveyron",
-   "away": "Red Star Saint-Ouen"
-  },
-  {
-   "eventId": "s9-99.781457613",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "France. Ligue 2",
-   "home": "USL Dunkerque",
-   "away": "Boulogne"
-  },
-  {
-   "eventId": "s9-99.783951865",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Israel. Liga Alef. South",
-   "home": "Hapoel Mahane Yehuda",
-   "away": "Tzeirey Tira"
-  },
-  {
-   "eventId": "s9-99.783951862",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Israel. Liga Alef. South",
-   "home": "Maccabi Ironi Kiryat Malachi",
-   "away": "Hapoel Nir Ramat HaSharon"
-  },
-  {
-   "eventId": "s9-99.783970468",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Maccabi Bnei Abu Snan",
-   "away": "Hapoel Yarka"
-  },
-  {
-   "eventId": "s9-99.783293780",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Morocco. Botola",
-   "home": "Renaissance Zemamra",
-   "away": "Moghreb Tetouan"
-  },
-  {
-   "eventId": "s9-99.783975594",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Morocco. Botola",
-   "home": "Widad Temara",
-   "away": "Difaa El Jadida"
-  },
-  {
-   "eventId": "s9-99.783654685",
-   "time": "2027-01-02T18:00:00+00:00",
-   "league": "Northern Ireland. IFA Premiership",
-   "home": "Glentoran",
-   "away": "Cliftonville"
-  },
-  {
-   "eventId": "s9-99.783974955",
-   "time": "2027-01-02T18:15:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Tzeirey Haifa",
-   "away": "Maccabi Ironi Kfar Yona"
-  },
-  {
-   "eventId": "s9-99.783957731",
-   "time": "2027-01-02T18:30:00+00:00",
-   "league": "Israel. Liga Alef. North",
-   "home": "Hapoel Beit Shean Mesilot",
-   "away": "Hapoel Umm al-Fahm"
-  },
-  {
-   "eventId": "s9-99.783966740",
-   "time": "2027-01-02T18:30:00+00:00",
-   "league": "Israel. Liga Bet. North",
-   "home": "Kolet Netanya",
-   "away": "Beitar Haifa Jacob"
-  },
-  {
-   "eventId": "s9-99.783861680",
-   "time": "2027-01-02T18:30:00+00:00",
-   "league": "Mali. Premiere Division",
-   "home": "Korofina",
-   "away": "AS Kayes"
-  },
-  {
-   "eventId": "s9-99.784050101",
-   "time": "2027-01-02T19:30:00+00:00",
-   "league": "Brazil. Campeonato Pernambucano",
-   "home": "Sport Club do Recife",
-   "away": "Decisao"
-  },
-  {
-   "eventId": "s9-99.779277473",
-   "time": "2027-01-02T19:45:00+00:00",
+   "eventId": "s9-99.779273240",
+   "time": "2027-01-03T14:00:00+00:00",
    "league": "Italy. Serie A",
-   "home": "Monza 1912",
-   "away": "Milan"
+   "home": "Como",
+   "away": "Lecce"
   },
   {
-   "eventId": "s9-99.780427272",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "France. Ligue 1",
-   "home": "AS Monaco",
-   "away": "Nice"
+   "eventId": "s9-99.779263169",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "Italy. Serie A",
+   "home": "Udinese Calcio",
+   "away": "Atalanta"
   },
   {
-   "eventId": "s9-99.780427284",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "France. Ligue 1",
-   "home": "Lorient",
-   "away": "Auxerre"
+   "eventId": "s9-99.783894796",
+   "time": "2027-01-03T14:00:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "Atletico Clube de Portugal",
+   "away": "Os Belenenses"
   },
   {
-   "eventId": "s9-99.780427275",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "France. Ligue 1",
-   "home": "Toulouse",
-   "away": "Angers SCO"
+   "eventId": "s9-99.783830519",
+   "time": "2027-01-03T14:30:00+00:00",
+   "league": "Chad. Premier Division N'Djamena",
+   "home": "AS Cotonchad",
+   "away": "As DGSSIE"
   },
   {
-   "eventId": "s9-99.780427278",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "France. Ligue 1",
-   "home": "Troyes AC",
-   "away": "Stade Rennais"
+   "eventId": "s9-99.782705784",
+   "time": "2027-01-03T14:30:00+00:00",
+   "league": "Scotland. Premier League",
+   "home": "St. Mirren",
+   "away": "Aberdeen"
   },
   {
-   "eventId": "s9-99.783294099",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "Morocco. Botola",
-   "home": "Ittihad Riadhi de Tanger",
-   "away": "COD Meknes"
+   "eventId": "s9-99.782877324",
+   "time": "2027-01-03T14:40:00+00:00",
+   "league": "UAE. Division 3",
+   "home": "City FC Dubai II",
+   "away": "Alesa"
   },
   {
-   "eventId": "s9-99.780427296",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "Spain. La Liga",
-   "home": "Espanyol",
-   "away": "Barcelona"
+   "eventId": "s9-99.781515414",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Cyprus. First Division",
+   "home": "Omonia 29th May",
+   "away": "Olympiakos Nicosia"
   },
   {
-   "eventId": "s9-99.783582991",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Espanyol",
-   "away": "Gabriel Jesus"
+   "eventId": "s9-99.783894793",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "GD Vitoria de Sernache",
+   "away": "Caldas da Rainha"
   },
   {
-   "eventId": "s9-99.783583524",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Espanyol",
-   "away": "Karim Adeyemi"
+   "eventId": "s9-99.783894787",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "Vianense",
+   "away": "Varzim"
   },
   {
-   "eventId": "s9-99.783582374",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Espanyol",
-   "away": "Raphael Dias Belloli"
+   "eventId": "s9-99.783396918",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 1",
+   "home": "CD Coria",
+   "away": "Racing de Ferrol"
   },
   {
-   "eventId": "s9-99.783583272",
-   "time": "2027-01-02T20:00:00+00:00",
-   "league": "Spain. La Liga. Team vs Player",
-   "home": "Espanyol",
-   "away": "Anthony Gordon"
+   "eventId": "s9-99.783396489",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 1",
+   "home": "Real Aviles CF",
+   "away": "CP Cacereno"
   },
   {
-   "eventId": "s9-99.783421792",
-   "time": "2027-01-02T20:00:00+00:00",
+   "eventId": "s9-99.783396486",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 1",
+   "home": "SD Ponferradina",
+   "away": "Arenas Club de Getxo"
+  },
+  {
+   "eventId": "s9-99.783420137",
+   "time": "2027-01-03T15:00:00+00:00",
    "league": "Spain. Primera Division RFEF. Group 2",
-   "home": "Hercules",
-   "away": "AD Alcorcon"
+   "home": "Algeciras",
+   "away": "Real Zaragoza"
   },
   {
-   "eventId": "s9-99.781501816",
-   "time": "2027-01-02T20:00:00+00:00",
+   "eventId": "s9-99.783417628",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 2",
+   "home": "Teruel",
+   "away": "Antequera"
+  },
+  {
+   "eventId": "s9-99.783834207",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 3",
+   "home": "CDE Atletico Mineros",
+   "away": "Vimenor"
+  },
+  {
+   "eventId": "s9-99.783337415",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 3",
+   "home": "Laredo",
+   "away": "Revilla"
+  },
+  {
+   "eventId": "s9-99.782872921",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "UAE. Division 3",
+   "home": "Fursan Hispania II",
+   "away": "Al Ittifaq Dubai II"
+  },
+  {
+   "eventId": "s9-99.780294949",
+   "time": "2027-01-03T15:15:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Real Madrid",
+   "away": "Getafe"
+  },
+  {
+   "eventId": "s9-99.783590801",
+   "time": "2027-01-03T15:15:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Carlos Espi",
+   "away": "Getafe"
+  },
+  {
+   "eventId": "s9-99.783592363",
+   "time": "2027-01-03T15:15:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Jude Bellingham",
+   "away": "Getafe"
+  },
+  {
+   "eventId": "s9-99.783590130",
+   "time": "2027-01-03T15:15:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Kylian Mbappe",
+   "away": "Getafe"
+  },
+  {
+   "eventId": "s9-99.783591788",
+   "time": "2027-01-03T15:15:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Vinicius Junior",
+   "away": "Getafe"
+  },
+  {
+   "eventId": "s9-99.781542600",
+   "time": "2027-01-03T15:15:00+00:00",
    "league": "Spain. Segunda Division",
-   "home": "Granada",
-   "away": "UD Almeria"
+   "home": "Cadiz",
+   "away": "Albacete Balompie"
   },
   {
-   "eventId": "s9-99.782850565",
-   "time": "2027-01-02T20:30:00+00:00",
+   "eventId": "s9-99.782233205",
+   "time": "2027-01-03T15:30:00+00:00",
    "league": "Portugal. Primeira Liga",
-   "home": "Sporting Clube de Portugal",
-   "away": "Santa Clara"
+   "home": "Moreirense",
+   "away": "Academico de Viseu"
+  },
+  {
+   "eventId": "s9-99.782935833",
+   "time": "2027-01-03T15:30:00+00:00",
+   "league": "Portugal. Segunda Liga",
+   "home": "Porto II",
+   "away": "S.C.U. Torreense"
+  },
+  {
+   "eventId": "s9-99.784119950",
+   "time": "2027-01-03T15:30:00+00:00",
+   "league": "Portugal. Taca de Portugal",
+   "home": "Farense",
+   "away": "Academica de Coimbra OAF"
+  },
+  {
+   "eventId": "s9-99.783651296",
+   "time": "2027-01-03T15:45:00+00:00",
+   "league": "UAE. Pro League",
+   "home": "Al-Wahda Abu Dhabi",
+   "away": "Al Jazira Abu Dhabi"
+  },
+  {
+   "eventId": "s9-99.783620095",
+   "time": "2027-01-03T15:45:00+00:00",
+   "league": "UAE. Pro League",
+   "home": "Hatta Club",
+   "away": "Shabab Al-Ahli Dubai"
+  },
+  {
+   "eventId": "s9-99.783975591",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "Morocco. Botola",
+   "home": "MAS Fez",
+   "away": "UTS Rabat"
+  },
+  {
+   "eventId": "s9-99.783976351",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "Morocco. Botola",
+   "home": "Renaissance Sportive de Berkane",
+   "away": "Wydad Casablanca"
+  },
+  {
+   "eventId": "s9-99.783895432",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "UD Santarem",
+   "away": "Louletano D.C."
+  },
+  {
+   "eventId": "s9-99.783901772",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 10",
+   "home": "Racing Portuense",
+   "away": "Xerez Deportivo"
+  },
+  {
+   "eventId": "s9-99.783907435",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 9",
+   "home": "Marbelli",
+   "away": "Atletico Mancha Real"
+  },
+  {
+   "eventId": "s9-99.782877325",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "UAE. Division 3",
+   "home": "Stryx",
+   "away": "Al Fath"
+  },
+  {
+   "eventId": "s9-99.777575387",
+   "time": "2027-01-03T16:15:00+00:00",
+   "league": "France. Ligue 1",
+   "home": "Lille OSC",
+   "away": "Strasbourg"
+  },
+  {
+   "eventId": "s9-99.777583684",
+   "time": "2027-01-03T16:15:00+00:00",
+   "league": "France. Ligue 1",
+   "home": "Paris",
+   "away": "Le Havre"
+  },
+  {
+   "eventId": "s9-99.782719354",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "England. Premier League",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur"
+  },
+  {
+   "eventId": "s9-99.784036984",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Antoine Semenyo",
+   "away": "Tottenham Hotspur"
+  },
+  {
+   "eventId": "s9-99.784036983",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Enzo Fernandez",
+   "away": "Tottenham Hotspur"
+  },
+  {
+   "eventId": "s9-99.784037322",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Erling Braut Haaland",
+   "away": "Tottenham Hotspur"
+  },
+  {
+   "eventId": "s9-99.784036985",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Phil Foden",
+   "away": "Tottenham Hotspur"
+  },
+  {
+   "eventId": "s9-99.784036729",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "England. Premier League. Team vs Player",
+   "home": "Rayan Cherki",
+   "away": "Tottenham Hotspur"
+  },
+  {
+   "eventId": "s9-99.783318891",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Calcio Desenzano",
+   "away": "Pro Vercelli 1892"
+  },
+  {
+   "eventId": "s9-99.783318888",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Carpi 1909",
+   "away": "Union Brescia"
+  },
+  {
+   "eventId": "s9-99.783337131",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Pergolettese 1932",
+   "away": "Cittadella"
+  },
+  {
+   "eventId": "s9-99.783318873",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Renate",
+   "away": "Alcione Milano"
+  },
+  {
+   "eventId": "s9-99.783318885",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Italy. Serie C. Group A",
+   "home": "Treviso",
+   "away": "Trento"
+  },
+  {
+   "eventId": "s9-99.783324241",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Italy. Serie C. Group B",
+   "home": "Ravenna",
+   "away": "Reggiana 1919"
+  },
+  {
+   "eventId": "s9-99.784051455",
+   "time": "2027-01-03T16:30:00+00:00",
+   "league": "Senegal. Premier League",
+   "home": "ASC HLM",
+   "away": "AJEL de Rufisque"
+  },
+  {
+   "eventId": "s9-99.781514624",
+   "time": "2027-01-03T17:00:00+00:00",
+   "league": "Cyprus. First Division",
+   "home": "Apollon Limassol",
+   "away": "AC Omonia"
+  },
+  {
+   "eventId": "s9-99.779269458",
+   "time": "2027-01-03T17:00:00+00:00",
+   "league": "Italy. Serie A",
+   "home": "Parma",
+   "away": "Napoli"
+  },
+  {
+   "eventId": "s9-99.783907915",
+   "time": "2027-01-03T17:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 9",
+   "home": "Motril",
+   "away": "Huetor Vega"
+  },
+  {
+   "eventId": "s9-99.783400395",
+   "time": "2027-01-03T17:15:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 1",
+   "home": "Extremadura",
+   "away": "UD Ourense"
+  },
+  {
+   "eventId": "s9-99.783403793",
+   "time": "2027-01-03T17:15:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 1",
+   "home": "Zamora",
+   "away": "Real Union"
+  },
+  {
+   "eventId": "s9-99.783417017",
+   "time": "2027-01-03T17:15:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 2",
+   "home": "Aguilas",
+   "away": "Atletico Madrid II"
+  },
+  {
+   "eventId": "s9-99.783417631",
+   "time": "2027-01-03T17:15:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 2",
+   "home": "Sant Andreu",
+   "away": "Real Jaen"
+  },
+  {
+   "eventId": "s9-99.780294940",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Malaga",
+   "away": "Elche"
+  },
+  {
+   "eventId": "s9-99.780294937",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Racing de Santander",
+   "away": "Athletic Bilbao"
+  },
+  {
+   "eventId": "s9-99.783593454",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Adrian Nino",
+   "away": "Elche"
+  },
+  {
+   "eventId": "s9-99.783594629",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Carlos Ruiz Rubio",
+   "away": "Elche"
+  },
+  {
+   "eventId": "s9-99.783598979",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Racing de Santander",
+   "away": "Nico Williams"
+  },
+  {
+   "eventId": "s9-99.783598602",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Racing de Santander",
+   "away": "Maroan Sannadi Harrouch"
+  },
+  {
+   "eventId": "s9-99.781505680",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. Segunda Division",
+   "home": "Las Palmas",
+   "away": "Tenerife"
+  },
+  {
+   "eventId": "s9-99.781504050",
+   "time": "2027-01-03T17:30:00+00:00",
+   "league": "Spain. Segunda Division",
+   "home": "Real Oviedo",
+   "away": "Castellon"
+  },
+  {
+   "eventId": "s9-99.783976348",
+   "time": "2027-01-03T18:00:00+00:00",
+   "league": "Morocco. Botola",
+   "home": "Raja Casablanca",
+   "away": "KAC Marrakech"
+  },
+  {
+   "eventId": "s9-99.783899009",
+   "time": "2027-01-03T18:00:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "Leca",
+   "away": "Trofense"
+  },
+  {
+   "eventId": "s9-99.783946473",
+   "time": "2027-01-03T18:00:00+00:00",
+   "league": "Portugal. Taca de Portugal",
+   "home": "Gil Vicente",
+   "away": "Braga"
+  },
+  {
+   "eventId": "s9-99.783684273",
+   "time": "2027-01-03T18:15:00+00:00",
+   "league": "Israel. Premier League",
+   "home": "Hapoel Be'er Sheva",
+   "away": "Hapoel Petah Tikva"
+  },
+  {
+   "eventId": "s9-99.783396912",
+   "time": "2027-01-03T19:30:00+00:00",
+   "league": "Spain. Primera Division RFEF. Group 1",
+   "home": "Barakaldo",
+   "away": "Merida"
+  },
+  {
+   "eventId": "s9-99.780427281",
+   "time": "2027-01-03T19:45:00+00:00",
+   "league": "France. Ligue 1",
+   "home": "RC Lens",
+   "away": "Paris Saint-Germain"
+  },
+  {
+   "eventId": "s9-99.779267927",
+   "time": "2027-01-03T19:45:00+00:00",
+   "league": "Italy. Serie A",
+   "home": "Bologna 1909",
+   "away": "Juventus"
+  },
+  {
+   "eventId": "s9-99.783976669",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Morocco. Botola",
+   "home": "FUS de Rabat",
+   "away": "FAR Rabat"
+  },
+  {
+   "eventId": "s9-99.780294931",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Spain. La Liga",
+   "home": "Celta",
+   "away": "Deportivo de A Coruna"
+  },
+  {
+   "eventId": "s9-99.783600792",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Ferran Jutgla",
+   "away": "Deportivo de A Coruna"
+  },
+  {
+   "eventId": "s9-99.783600123",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Spain. La Liga. Team vs Player",
+   "home": "Pablo Duran",
+   "away": "Deportivo de A Coruna"
+  },
+  {
+   "eventId": "s9-99.781506194",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Spain. Segunda Division",
+   "home": "Mallorca",
+   "away": "Sporting de Gijon"
+  },
+  {
+   "eventId": "s9-99.783895429",
+   "time": "2027-01-03T20:30:00+00:00",
+   "league": "Portugal. Liga 3",
+   "home": "CD Mafra",
+   "away": "Oliveirense"
+  },
+  {
+   "eventId": "s9-99.782252614",
+   "time": "2027-01-03T20:30:00+00:00",
+   "league": "Portugal. Primeira Liga",
+   "home": "Vitoria Guimaraes",
+   "away": "Rio Ave"
   }
  ]
 }
