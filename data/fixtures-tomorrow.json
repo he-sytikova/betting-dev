@@ -1,6 +1,6 @@
 {
  "date": "2027-01-03",
- "generatedAt": "2027-01-02T11:22:00.573865+00:00",
+ "generatedAt": "2027-01-02T13:44:43.049381+00:00",
  "fixtures": [
   {
    "eventId": "s9-99.784074286",
@@ -101,7 +101,7 @@
    "away": "Garuda Yaksa (Women)"
   },
   {
-   "eventId": "s9-99.784230263",
+   "eventId": "s9-99.784258246",
    "time": "2027-01-03T09:00:00+00:00",
    "league": "Cyprus. First Division. Women",
    "home": "APOEL (Women)",
@@ -115,11 +115,18 @@
    "away": "Xylofagou (Women)"
   },
   {
-   "eventId": "s9-99.784230267",
+   "eventId": "s9-99.784246624",
    "time": "2027-01-03T09:00:00+00:00",
-   "league": "Cyprus. First Division. Women",
-   "home": "Lakatamia (Women)",
-   "away": "Pegeia Akamas (Women)"
+   "league": "Myanmar. Premier League",
+   "home": "Yadanarbon",
+   "away": "Chinland"
+  },
+  {
+   "eventId": "s9-99.784257531",
+   "time": "2027-01-03T09:30:00+00:00",
+   "league": "Myanmar. Premier League",
+   "home": "Myawady",
+   "away": "Thitsar Arman"
   },
   {
    "eventId": "s9-99.784150753",
@@ -325,6 +332,27 @@
    "away": "UD San Pedro"
   },
   {
+   "eventId": "s9-99.784247568",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Spain. Tercera Division RFEF. Group 9",
+   "home": "UD Almería II",
+   "away": "Malaga Juniors"
+  },
+  {
+   "eventId": "s9-99.784238506",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Vietnamese National Cup",
+   "home": "Ninh Binh",
+   "away": "Hung Yen"
+  },
+  {
+   "eventId": "s9-99.784245900",
+   "time": "2027-01-03T11:00:00+00:00",
+   "league": "Vietnamese National Cup",
+   "home": "SHB Da Nang",
+   "away": "Thep Can Tho"
+  },
+  {
    "eventId": "s9-99.782897244",
    "time": "2027-01-03T11:30:00+00:00",
    "league": "India. Super League",
@@ -360,6 +388,13 @@
    "away": "Bari"
   },
   {
+   "eventId": "s9-99.784256588",
+   "time": "2027-01-03T11:30:00+00:00",
+   "league": "Spain. Regional League",
+   "home": "Huetor Tajar",
+   "away": "Malaga 1903"
+  },
+  {
    "eventId": "s9-99.783906567",
    "time": "2027-01-03T11:30:00+00:00",
    "league": "Spain. Tercera Division RFEF. Group 9",
@@ -374,6 +409,13 @@
    "away": "Al Madinah Wanderers"
   },
   {
+   "eventId": "s9-99.784257720",
+   "time": "2027-01-03T11:45:00+00:00",
+   "league": "Brazil. Copa Sao Paulo de Futebol Youth",
+   "home": "Jose Bonifacio U20",
+   "away": "Olimpico EC U20"
+  },
+  {
    "eventId": "s9-99.784161564",
    "time": "2027-01-03T12:00:00+00:00",
    "league": "Indonesia Championship. Women",
@@ -381,7 +423,7 @@
    "away": "Persikad Depok (Women)"
   },
   {
-   "eventId": "s9-99.783420850",
+   "eventId": "s9-99.784246621",
    "time": "2027-01-03T12:00:00+00:00",
    "league": "Italy. Campionato Nazionale Primavera",
    "home": "Hellas Verona U20",
@@ -416,6 +458,13 @@
    "away": "Arabian Falcons II"
   },
   {
+   "eventId": "s9-99.784240149",
+   "time": "2027-01-03T12:15:00+00:00",
+   "league": "Vietnamese National Cup",
+   "home": "Ho Chi Minh City Police",
+   "away": "Becamex Ho Chi Minh City"
+  },
+  {
    "eventId": "s9-99.781880446",
    "time": "2027-01-03T12:30:00+00:00",
    "league": "Cyprus Championship U19",
@@ -435,6 +484,62 @@
    "league": "Republic of Malawi. Premier League. Women",
    "home": "MDF Lioness (Women)",
    "away": "Civil Service (Women)"
+  },
+  {
+   "eventId": "s9-99.784255531",
+   "time": "2027-01-03T12:50:00+00:00",
+   "league": "Oman Professional League",
+   "home": "Al-Shabab Barka",
+   "away": "Al-Nasr S.C."
+  },
+  {
+   "eventId": "s9-99.784249216",
+   "time": "2027-01-03T12:50:00+00:00",
+   "league": "UAE Championship U21",
+   "home": "Al Fujairah U21",
+   "away": "Al Arabi Umm Al Quwain U21"
+  },
+  {
+   "eventId": "s9-99.784234955",
+   "time": "2027-01-03T12:50:00+00:00",
+   "league": "UAE. Division 1",
+   "home": "Al Jazira Al Hamra",
+   "away": "Fujairah"
+  },
+  {
+   "eventId": "s9-99.784252713",
+   "time": "2027-01-03T12:55:00+00:00",
+   "league": "UAE Championship U23",
+   "home": "Ajman Club U23",
+   "away": "Al Dhafra U23"
+  },
+  {
+   "eventId": "s9-99.784252716",
+   "time": "2027-01-03T12:55:00+00:00",
+   "league": "UAE Championship U23",
+   "home": "Al Ain U23",
+   "away": "United FC U23"
+  },
+  {
+   "eventId": "s9-99.784252719",
+   "time": "2027-01-03T12:55:00+00:00",
+   "league": "UAE Championship U23",
+   "home": "Al Nasr Dubai U23",
+   "away": "Al Wasl U23"
+  },
+  {
+   "eventId": "s9-99.784234952",
+   "time": "2027-01-03T12:55:00+00:00",
+   "league": "UAE. Division 1",
+   "home": "Al Arabi Umm Al Quwain",
+   "away": "Palm City"
+  },
+  {
+   "eventId": "s9-99.784234949",
+   "time": "2027-01-03T12:55:00+00:00",
+   "league": "UAE. Division 1",
+   "home": "Al Hamriah",
+   "away": "Dibba Al-Hisn"
   },
   {
    "eventId": "s9-99.783651293",
@@ -528,11 +633,60 @@
    "away": "Andorra Andorra la Vella"
   },
   {
+   "eventId": "s9-99.784257537",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Tanzania. Premier League",
+   "home": "Young Africans",
+   "away": "Fountain Gate"
+  },
+  {
+   "eventId": "s9-99.784245415",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Tunisia. Ligue 1",
+   "home": "CS Sfaxien",
+   "away": "US Monastir"
+  },
+  {
+   "eventId": "s9-99.784254351",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Tunisia. Ligue 1",
+   "home": "Etoile du Sahel",
+   "away": "Ben Guerdane"
+  },
+  {
+   "eventId": "s9-99.784240156",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Tunisia. Ligue 1",
+   "home": "Hammam-Lif",
+   "away": "ES Hammam-Sousse"
+  },
+  {
+   "eventId": "s9-99.784240159",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Tunisia. Ligue 1",
+   "home": "JS Omrane",
+   "away": "ES Zarzis"
+  },
+  {
+   "eventId": "s9-99.784245406",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "UAE. Division 2",
+   "home": "Forte Virtus II",
+   "away": "Royal Dubai"
+  },
+  {
    "eventId": "s9-99.782877323",
    "time": "2027-01-03T13:00:00+00:00",
    "league": "UAE. Division 3",
    "home": "Madenat",
    "away": "Al Hiyar"
+  },
+  {
+   "eventId": "s9-99.784257534",
+   "time": "2027-01-03T13:00:00+00:00",
+   "league": "Zambia. Super League",
+   "home": "ZESCO United",
+   "away": "Nkwazi"
   },
   {
    "eventId": "s9-99.784176086",
@@ -640,7 +794,7 @@
    "away": "KVK Tienen"
   },
   {
-   "eventId": "s9-99.784229704",
+   "eventId": "s9-99.784242728",
    "time": "2027-01-03T14:00:00+00:00",
    "league": "Brazil. Campeonato Paranaense",
    "home": "Independente FSJ",
@@ -780,6 +934,13 @@
    "away": "Boujaad"
   },
   {
+   "eventId": "s9-99.784257521",
+   "time": "2027-01-03T14:30:00+00:00",
+   "league": "Qatar. Division 3",
+   "home": "Al-Wakrah II",
+   "away": "Lusail II"
+  },
+  {
    "eventId": "s9-99.782705784",
    "time": "2027-01-03T14:30:00+00:00",
    "league": "Scotland. Premier League",
@@ -899,6 +1060,20 @@
    "away": "Revilla"
   },
   {
+   "eventId": "s9-99.784237595",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Togo. Championnat National",
+   "home": "ASKO Kara",
+   "away": "Unisport de Sokode"
+  },
+  {
+   "eventId": "s9-99.784236909",
+   "time": "2027-01-03T15:00:00+00:00",
+   "league": "Togo. Championnat National",
+   "home": "Sara",
+   "away": "AC Semassi"
+  },
+  {
    "eventId": "s9-99.782872921",
    "time": "2027-01-03T15:00:00+00:00",
    "league": "UAE. Division 3",
@@ -955,7 +1130,7 @@
    "away": "Oman Club"
   },
   {
-   "eventId": "s9-99.784197964",
+   "eventId": "s9-99.784253549",
    "time": "2027-01-03T15:30:00+00:00",
    "league": "Burkina Faso. League 2",
    "home": "Kiko FC",
@@ -1067,6 +1242,20 @@
    "away": "Atletico Mancha Real"
   },
   {
+   "eventId": "s9-99.784250698",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "Tanzania. Premier League",
+   "home": "Azam",
+   "away": "Polisi Tanzania"
+  },
+  {
+   "eventId": "s9-99.784245409",
+   "time": "2027-01-03T16:00:00+00:00",
+   "league": "UAE. Division 2",
+   "home": "Baynounah",
+   "away": "Gulf United II"
+  },
+  {
    "eventId": "s9-99.782877325",
    "time": "2027-01-03T16:00:00+00:00",
    "league": "UAE. Division 3",
@@ -1086,6 +1275,27 @@
    "league": "France. Ligue 1",
    "home": "Paris",
    "away": "Le Havre"
+  },
+  {
+   "eventId": "s9-99.784246618",
+   "time": "2027-01-03T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Kallon",
+   "away": "Wusum Stars of Bombali"
+  },
+  {
+   "eventId": "s9-99.784246615",
+   "time": "2027-01-03T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Old Edwardians",
+   "away": "Bullom Stars"
+  },
+  {
+   "eventId": "s9-99.784245412",
+   "time": "2027-01-03T16:15:00+00:00",
+   "league": "Sierra Leone. Premier League",
+   "home": "Waterloo Sierra Leone",
+   "away": "BAI Bureh Warriors"
   },
   {
    "eventId": "s9-99.784175227",
@@ -1221,6 +1431,13 @@
    "away": "Napoli"
   },
   {
+   "eventId": "s9-99.784232263",
+   "time": "2027-01-03T17:00:00+00:00",
+   "league": "Morocco. Botola 2",
+   "home": "OC Safi",
+   "away": "KAC Kenitra"
+  },
+  {
    "eventId": "s9-99.783907915",
    "time": "2027-01-03T17:00:00+00:00",
    "league": "Spain. Tercera Division RFEF. Group 9",
@@ -1333,6 +1550,13 @@
    "away": "Braga"
   },
   {
+   "eventId": "s9-99.784245418",
+   "time": "2027-01-03T18:30:00+00:00",
+   "league": "Portugal Championship. Women",
+   "home": "Benfica (Women)",
+   "away": "Vitoria Guimaraes (Women)"
+  },
+  {
    "eventId": "s9-99.784179581",
    "time": "2027-01-03T19:00:00+00:00",
    "league": "Algeria. Ligue 1",
@@ -1340,11 +1564,32 @@
    "away": "CR Belouizdad"
   },
   {
+   "eventId": "s9-99.784234053",
+   "time": "2027-01-03T19:00:00+00:00",
+   "league": "Bermuda. Premier League",
+   "home": "Devonshire Colts",
+   "away": "PHC Zebras"
+  },
+  {
    "eventId": "s9-99.784230200",
    "time": "2027-01-03T19:00:00+00:00",
    "league": "Brazil. Campeonato Paranaense",
    "home": "Parana Clube Curitiba",
    "away": "AC Paranavai"
+  },
+  {
+   "eventId": "s9-99.784243238",
+   "time": "2027-01-03T19:00:00+00:00",
+   "league": "Brazil. Campeonato Pernambucano",
+   "home": "Petrolina",
+   "away": "Santa Cruz PE"
+  },
+  {
+   "eventId": "s9-99.784257723",
+   "time": "2027-01-03T19:00:00+00:00",
+   "league": "Brazil. Copa Sao Paulo de Futebol Youth",
+   "home": "Clube Atletico Votuporanguense U20",
+   "away": "Paulistano U20"
   },
   {
    "eventId": "s9-99.784146040",
@@ -1361,6 +1606,13 @@
    "away": "Merida"
   },
   {
+   "eventId": "s9-99.784234959",
+   "time": "2027-01-03T19:45:00+00:00",
+   "league": "Brazil. Copa Sao Paulo de Futebol Youth",
+   "home": "Coritiba U20",
+   "away": "Botafogo Ribeirao Preto U20"
+  },
+  {
    "eventId": "s9-99.780427281",
    "time": "2027-01-03T19:45:00+00:00",
    "league": "France. Ligue 1",
@@ -1373,6 +1625,34 @@
    "league": "Italy. Serie A",
    "home": "Bologna 1909",
    "away": "Juventus"
+  },
+  {
+   "eventId": "s9-99.784244797",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Brazil. Campeonato Cearense",
+   "home": "Icasa",
+   "away": "Maranguape"
+  },
+  {
+   "eventId": "s9-99.784239554",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Brazil. Campeonato Pernambucano",
+   "home": "Retro Brasil",
+   "away": "AAD Vitoria das Tabocas"
+  },
+  {
+   "eventId": "s9-99.784242725",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Chapelton Maroons",
+   "away": "Humble Lions"
+  },
+  {
+   "eventId": "s9-99.784242216",
+   "time": "2027-01-03T20:00:00+00:00",
+   "league": "Jamaica. National Premier League",
+   "home": "Molynes United",
+   "away": "Dunbeholden"
   },
   {
    "eventId": "s9-99.784155159",
@@ -1422,6 +1702,13 @@
    "league": "Spain. Segunda Division",
    "home": "Mallorca",
    "away": "Sporting de Gijon"
+  },
+  {
+   "eventId": "s9-99.784245904",
+   "time": "2027-01-03T20:15:00+00:00",
+   "league": "Brazil. Copa Sao Paulo de Futebol Youth",
+   "home": "America RN U20",
+   "away": "Sertaozinho U20"
   },
   {
    "eventId": "s9-99.783895429",
