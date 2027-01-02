@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at_utc": "2027-01-02T04:02:10.152170Z",
+  "results": [
+    {
+      "event_id": "s9-99.784145555",
+      "time": "2027-01-02T01:00:01.000Z",
+      "league": "China. Championship Chongqing U19",
+      "home": "Xiyang County Sports Development Center U19",
+      "away": "Tongliang District Sports Bureau U19",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 2,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    },
+    {
+      "event_id": "s9-99.784147171",
+      "time": "2027-01-02T01:00:01.000Z",
+      "league": "China. Championship Chongqing U19. Women",
+      "home": "Liangping District Sports Development Center U19 (Women)",
+      "away": "Pengshui Miao and Tujia Autonomous County Culture U19 (Women)",
+      "source": "Euro365",
+      "status": "finished",
+      "home_goals": 3,
+      "away_goals": 0,
+      "total_corners": null,
+      "evidence": "scores_endpoint"
+    }
+  ]
+}
